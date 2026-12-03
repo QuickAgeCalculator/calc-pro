@@ -4,32 +4,38 @@ import path from 'path';
 
 async function generateCritical() {
   try {
-    // Project ka main root directory
     const rootDir = path.resolve('.');
-    const distDir = path.join(rootDir, 'dist'); // dist folder ka path
+    const distDir = path.join(rootDir, 'dist');
+    
+    // 1. Jin HTML files ki critical CSS banani hai, unki list banayein
+    const pages = ['index.html', 'work-days-calculator665.html'];
 
-    const { html, report } = await critical({
-      base: rootDir,          // Root folder set kiya
-      src: 'index.html',      // Root ki index.html
-      inline: true,
-      dimensions: [
-        { width: 390, height: 844 } // Mobile Viewport
-      ],
-      minify: true,
-      // Yahan ignore rules add kiye gaye hain
-      ignore: [
-        'svg',          // SVG elements ya rules ko ignore karne ke liye
-        '@font-face',   // Agar aapko fonts inline nahi chahiye toh yeh bhi add kar sakte hain
-        // /my-class/  // Agar kisi regular expression se match hone wale rules hatane hon
-      ]
-    });
+    // 2. Har page ke liye loop chalayein
+    for (const page of pages) {
+      const { html, report } = await critical({
+        base: rootDir,
+        src: page, // Yahan 'index.html' ki jagah dynamic 'page' variable aayega
+        inline: true,
+        dimensions: [
+          { width: 390, height: 844 },   // Base Mobile (< 40rem / 640px)
+          { width: 640, height: 960 },   // Large Mobile / Small Tablet (sm: 40rem)
+          { width: 768, height: 1024 },  // Tablet Portrait (md: 48rem)
+          { width: 1280, height: 900 }   // Desktop & Laptop (lg: 64rem + max-w-7xl 80rem
+        ],
+        minify: true,
+        ignore: [
+          'svg',
+          
+        ]
+      });
 
-    // Root wali index.html ko hi update karna
-    await writeFile(path.join(distDir, 'index.html'), html);
+      // 3. Output ko dist folder mein usi naam se save karein
+      await writeFile(path.join(distDir, page), html);
+      
+      console.log(`✅ Critical CSS generated for ${page}!`);
+      console.log(`   Size: ${report.bytes?.critical} bytes`);
+    }
 
-    console.log('✅ Critical CSS generated successfully!');
-    console.log('Critical CSS size:', report.bytes?.critical, 'bytes');
-    console.log('Engine:', report.engine);
   } catch (err) {
     console.error('❌ Error generating critical CSS:', err);
   }

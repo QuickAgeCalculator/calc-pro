@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compound Interest Calculator - Calculator Pro</title>
+    <meta name="description"
+        content="Free Online Compound Interest Calculator with monthly deposits, inflation adjustment, APY calculator, year-by-year growth chart, and rule of 72 summary.">
+    <meta name="keywords"
+        content="Compound interest calculator, compound interest formula, online compound interest calculator, free compound interest calculator, compound interest calculator with monthly deposits, future value calculator, investment growth calculator, compounding calculator, APY calculator">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://calculator-pro.com/compound-interest-calculator">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Compound Interest Calculator - Calculator Pro">
+    <meta property="og:description"
+        content="Calculate your wealth growth over time with compound interest, regular contributions, inflation adjustments, and visual charts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://calculator-pro.com/compound-interest-calculator">
+    <meta property="og:image" content="https://placehold.co/1200x630/2563eb/ffffff?text=Compound+Interest+Calculator+Pro">
+    
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Compound Interest Calculator - Calculator Pro">
+    <meta name="twitter:description"
+        content="Free, fast, and precise online Compound Interest Calculator with charts and schedule breakdowns.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/2563eb/ffffff?text=Compound+Interest+Calculator+Pro">
+    
+    <!-- Fonts & Icons -->
+    
+    <style>
+        :root{--font-sans: "Inter", sans-serif;--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--color-amber-50: oklch(98.7% .022 95.277);--color-amber-100: oklch(96.2% .059 95.617);--color-amber-200: oklch(92.4% .12 95.746);--color-amber-500: oklch(76.9% .188 70.08);--color-amber-600: oklch(66.6% .179 58.318);--color-amber-700: oklch(55.5% .163 48.998);--color-amber-800: oklch(47.3% .137 46.201);--color-emerald-50: oklch(97.9% .021 166.113);--color-emerald-100: oklch(95% .052 163.051);--color-emerald-300: oklch(84.5% .143 164.978);--color-emerald-400: oklch(76.5% .177 163.223);--color-emerald-500: oklch(69.6% .17 162.48);--color-emerald-600: oklch(59.6% .145 163.225);--color-emerald-700: oklch(50.8% .118 165.612);--color-emerald-800: oklch(43.2% .095 166.913);--color-teal-50: oklch(98.4% .014 180.72);--color-teal-600: oklch(60% .118 184.704);--color-blue-50: oklch(97% .014 254.604);--color-blue-100: oklch(93.2% .032 255.585);--color-blue-600: oklch(54.6% .245 262.881);--color-blue-700: oklch(48.8% .243 264.376);--color-blue-800: oklch(42.4% .199 265.638);--color-indigo-50: oklch(96.2% .018 272.314);--color-indigo-100: oklch(93% .034 272.788);--color-indigo-200: oklch(87% .065 274.039);--color-indigo-300: oklch(78.5% .115 274.713);--color-indigo-400: oklch(67.3% .182 276.935);--color-indigo-500: oklch(58.5% .233 277.117);--color-indigo-600: oklch(51.1% .262 276.966);--color-indigo-700: oklch(45.7% .24 277.023);--color-indigo-800: oklch(39.8% .195 277.366);--color-indigo-900: oklch(35.9% .144 278.697);--color-indigo-950: oklch(25.7% .09 281.288);--color-purple-50: oklch(97.7% .014 308.299);--color-purple-100: oklch(94.6% .033 307.174);--color-purple-600: oklch(55.8% .288 302.321);--color-rose-50: oklch(96.9% .015 12.422);--color-rose-100: oklch(94.1% .03 12.58);--color-rose-600: oklch(58.6% .253 17.585);--color-slate-50: oklch(98.4% .003 247.858);--color-slate-100: oklch(96.8% .007 247.896);--color-slate-200: oklch(92.9% .013 255.508);--color-slate-300: oklch(86.9% .022 252.894);--color-slate-400: oklch(70.4% .04 256.788);--color-slate-500: oklch(55.4% .046 257.417);--color-slate-600: oklch(44.6% .043 257.281);--color-slate-700: oklch(37.2% .044 257.287);--color-slate-800: oklch(27.9% .041 260.031);--color-slate-900: oklch(20.8% .042 265.755);--color-white: #fff;--spacing:.25rem;--c3xl:48rem;--c4xl:56rem;--c7xl:80rem;--tx:.75rem;--tsm:.875rem;--tbase:1rem;--tlg:1.125rem;--txl:1.25rem;--t2xl:1.5rem;--t3xl:1.875rem;--t4xl:2.25rem;--t5xl:3rem;--t6xl:3.75rem;--fwm:500;--fws:600;--fwb:700;--fwe:800;--fwbl:900;--tt:-.025em;--tw:.05em;--lt:1.25;--lr:1.625;--rm:.375rem;--rl:.5rem;--rx:.75rem;--r2:1rem;--r3:1.5rem;--eo:cubic-bezier(0,0,.2,1);--brand-50:#f0f7ff;--brand-100:#e0effe;--brand-300:#7cd0f9;--brand-500:#2563eb;--brand-600:#1d4ed8;--brand-700:#1e40af;--brand-800:#1e3a8a*,::after,::before{box-sizing:border-box;border:0 solid;margin:0;padding:0html{-webkit-text-size-adjust:100%;line-height:1.5;font-family:var(--font-sans),system-ui,sans-serif;-webkit-tap-highlight-color:transparenth1,h2,h3{font-size:inherit;font-weight:inherita{color:inherit;text-decoration:inheritstrong{font-weight:boldercode{font-family:var(--font-mono);font-size:1emtable{text-indent:0;border-collapse:collapseul{list-style:nonesvg{vertical-align:middle;display:blockbutton,input,select{font:inherit;color:inherit;opacity:1;background:0 0;border-radius:0button{appearance:button.invisible{visibility:hidden.absolute{position:absolute.relative{position:relative.sticky{position:sticky.inset-y-0{inset-block:0.top-0{top:0}.right-0{right:0}.left-0{left:0.z-10{z-index:10}.z-50{z-index:50.col-span-2{grid-column:span 2/span 2.mx-auto{margin-inline:auto.my-2{margin-block:calc(var(--spacing)*2)}.my-3{margin-block:calc(var(--spacing)*3).mt-0\.5{margin-top:calc(var(--spacing)*.5)}.mt-1{margin-top:var(--spacing)}.mt-2{margin-top:calc(var(--spacing)*2)}.mt-2\.5{margin-top:calc(var(--spacing)*2.5)}.mt-6{margin-top:calc(var(--spacing)*6)}.mt-10{margin-top:calc(var(--spacing)*10).mb-1{margin-bottom:var(--spacing)}.mb-1\.5{margin-bottom:calc(var(--spacing)*1.5)}.mb-2{margin-bottom:calc(var(--spacing)*2)}.mb-3{margin-bottom:calc(var(--spacing)*3)}.mb-4{margin-bottom:calc(var(--spacing)*4)}.mb-6{margin-bottom:calc(var(--spacing)*6)}.mb-8{margin-bottom:calc(var(--spacing)*8)}.mb-16{margin-bottom:calc(var(--spacing)*16).ml-1{margin-left:var(--spacing).icon-chevron-down,.icon-chart-line,.icon-arrow-right{background-color:currentColor;width:1em;height:1em;display:inline-block;-webkit-mask-position:50%;mask-position:50%;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat.icon-chevron-down{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 9l-7 7-7-7'/%3E%3C/svg%3E").icon-chart-line{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M18 17V9'/%3E%3Cpath d='M13 17V5'/%3E%3Cpath d='M8 17v-3'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M18 17V9'/%3E%3Cpath d='M13 17V5'/%3E%3Cpath d='M8 17v-3'/%3E%3C/svg%3E").icon-arrow-right{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='M12 5l7 7-7 7'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='M12 5l7 7-7 7'/%3E%3C/svg%3E").block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.inline-block{display:inline-block}.inline-flex{display:inline-flex.h-3{height:calc(var(--spacing)*3)}.h-3\.5{height:calc(var(--spacing)*3.5)}.h-4{height:calc(var(--spacing)*4)}.h-5{height:calc(var(--spacing)*5)}.h-6{height:calc(var(--spacing)*6)}.h-7{height:calc(var(--spacing)*7)}.h-8{height:calc(var(--spacing)*8)}.h-9{height:calc(var(--spacing)*9)}.h-16{height:calc(var(--spacing)*16)}.h-full{height:100%.max-h-80{max-height:calc(var(--spacing)*80)}.min-h-screen{min-height:100vh.w-3{width:calc(var(--spacing)*3)}.w-3\.5{width:calc(var(--spacing)*3.5)}.w-4{width:calc(var(--spacing)*4)}.w-5{width:calc(var(--spacing)*5)}.w-6{width:calc(var(--spacing)*6)}.w-7{width:calc(var(--spacing)*7)}.w-8{width:calc(var(--spacing)*8)}.w-9{width:calc(var(--spacing)*9)}.w-52{width:calc(var(--spacing)*52)}.w-full{width:100%.max-w-3xl{max-width:var(--c3xl)}.max-w-4xl{max-width:var(--c4xl)}.max-w-7xl{max-width:var(--c7xl).flex-shrink-0,.shrink-0{flex-shrink:0}.grow{flex-grow:1.border-collapse{border-collapse:collapse.origin-top-left{transform-origin:0 0}.origin-top-right{transform-origin:100% 0.-translate-x-1{translate:-0.25rem 0.translate-y-1{translate:0 0.25rem.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr)).flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap.items-center{align-items:center}.items-start{align-items:flex-start.justify-between{justify-content:space-between}.justify-center{justify-content:center.gap-1{gap:var(--spacing)}.gap-1\.5{gap:calc(var(--spacing)*1.5)}.gap-2{gap:calc(var(--spacing)*2)}.gap-2\.5{gap:calc(var(--spacing)*2.5)}.gap-3{gap:calc(var(--spacing)*3)}.gap-4{gap:calc(var(--spacing)*4)}.gap-6{gap:calc(var(--spacing)*6)}.gap-8{gap:calc(var(--spacing)*8).space-y-0\.5>:not(:last-child){margin-block-end:calc(var(--spacing)*.5).space-y-1>:not(:last-child){margin-block-end:var(--spacing).space-y-2>:not(:last-child){margin-block-end:calc(var(--spacing)*2).space-y-3>:not(:last-child){margin-block-end:calc(var(--spacing)*3).space-y-4>:not(:last-child){margin-block-end:calc(var(--spacing)*4).space-y-6>:not(:last-child){margin-block-end:calc(var(--spacing)*6).space-y-12>:not(:last-child){margin-block-end:calc(var(--spacing)*12).divide-y>:not(:last-child){border-bottom-width:1px;border-color:var(--color-slate-100).overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto.scroll-smooth{scroll-behavior:smooth.rounded{border-radius:.25rem}.rounded-2xl{border-radius:var(--r2)}.rounded-3xl{border-radius:var(--r3)}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:var(--rl)}.rounded-md{border-radius:var(--rm)}.rounded-xl{border-radius:var(--rx).rounded-l-full{border-top-left-radius:9999px;border-bottom-left-radius:9999px}.rounded-r-full{border-top-right-radius:9999px;border-bottom-right-radius:9999px.border{border-width:1px;border-style:solid}.border-t{border-top-width:1px;border-style:solid}.border-b{border-bottom-width:1px;border-style:solid.border-brand-700{border-color:var(--brand-700)}.border-indigo-100{border-color:var(--color-indigo-100)}.border-slate-100{border-color:var(--color-slate-100)}.border-slate-200{border-color:var(--color-slate-200)}.border-slate-200\/70{border-color:#e2e8f0b3}.border-slate-200\/80{border-color:#e2e8f0cc}.border-slate-800{border-color:var(--color-slate-800).bg-brand-100{background-color:var(--brand-100)}.bg-brand-600{background-color:var(--brand-600)}.bg-brand-700{background-color:var(--brand-700).bg-emerald-500{background-color:var(--color-emerald-500)}.bg-indigo-50\/60{background-color:#eef2ff99}.bg-indigo-50\/70{background-color:#eef2ffb3}.bg-indigo-600{background-color:var(--color-indigo-600).bg-slate-50{background-color:var(--color-slate-50)}.bg-slate-50\/70{background-color:#f8fafcb3}.bg-slate-100{background-color:var(--color-slate-100)}.bg-slate-200\/70{background-color:#e2e8f0b3}.bg-slate-900{background-color:var(--color-slate-900).bg-white{background-color:#fff}.bg-white\/95{background-color:#fffffff2.bg-gradient-to-b{background-image:linear-gradient(to bottom,#eef2ff80,#fff,var(--color-slate-50)).fill-current{fill:currentColor.p-0\.5{padding:calc(var(--spacing)*.5)}.p-1{padding:var(--spacing)}.p-1\.5{padding:calc(var(--spacing)*1.5)}.p-2{padding:calc(var(--spacing)*2)}.p-3{padding:calc(var(--spacing)*3)}.p-4{padding:calc(var(--spacing)*4)}.p-5{padding:calc(var(--spacing)*5)}.p-6{padding:calc(var(--spacing)*6).px-2{padding-inline:calc(var(--spacing)*2)}.px-2\.5{padding-inline:calc(var(--spacing)*2.5)}.px-3{padding-inline:calc(var(--spacing)*3)}.px-3\.5{padding-inline:calc(var(--spacing)*3.5)}.px-4{padding-inline:calc(var(--spacing)*4)}.px-5{padding-inline:calc(var(--spacing)*5).py-0\.5{padding-block:calc(var(--spacing)*.5)}.py-1{padding-block:var(--spacing)}.py-1\.5{padding-block:calc(var(--spacing)*1.5)}.py-2{padding-block:calc(var(--spacing)*2)}.py-2\.5{padding-block:calc(var(--spacing)*2.5)}.py-3{padding-block:calc(var(--spacing)*3)}.py-4{padding-block:calc(var(--spacing)*4)}.py-8{padding-block:calc(var(--spacing)*8)}.py-12{padding-block:calc(var(--spacing)*12).pt-1{padding-top:var(--spacing)}.pt-2{padding-top:calc(var(--spacing)*2)}.pt-3{padding-top:calc(var(--spacing)*3)}.pt-6{padding-top:calc(var(--spacing)*6)}.pt-8{padding-top:calc(var(--spacing)*8)}.pt-12{padding-top:calc(var(--spacing)*12).pr-3{padding-right:calc(var(--spacing)*3)}.pr-3\.5{padding-right:calc(var(--spacing)*3.5)}.pr-4{padding-right:calc(var(--spacing)*4)}.pr-8{padding-right:calc(var(--spacing)*8)}.pr-10{padding-right:calc(var(--spacing)*10)}.pr-16{padding-right:calc(var(--spacing)*16).pb-3{padding-bottom:calc(var(--spacing)*3)}.pb-4{padding-bottom:calc(var(--spacing)*4)}.pb-6{padding-bottom:calc(var(--spacing)*6)}.pb-8{padding-bottom:calc(var(--spacing)*8).pl-3\.5{padding-left:calc(var(--spacing)*3.5)}.pl-4{padding-left:calc(var(--spacing)*4)}.pl-9{padding-left:calc(var(--spacing)*9).pointer-events-none{pointer-events:none.text-center{text-align:center}.text-left{text-align:left}.text-right{text-align:right.font-mono{font-family:var(--font-mono)}.font-sans{font-family:var(--font-sans).text-xs{font-size:var(--tx);line-height:1.33}.text-sm{font-size:var(--tsm);line-height:1.43}.text-base{font-size:var(--tbase);line-height:1.5}.text-lg{font-size:var(--tlg);line-height:1.55}.text-xl{font-size:var(--txl);line-height:1.4}.text-2xl{font-size:var(--t2xl);line-height:1.33}.text-4xl{font-size:var(--t4xl);line-height:1.11.leading-relaxed{line-height:var(--lr)}.leading-tight{line-height:var(--lt).font-medium{font-weight:var(--fwm)}.font-semibold{font-weight:var(--fws)}.font-bold{font-weight:var(--fwb)}.font-extrabold{font-weight:var(--fwe)}.font-black{font-weight:var(--fwbl).tracking-tight{letter-spacing:var(--tt)}.tracking-wider{letter-spacing:var(--tw).text-brand-100{color:var(--brand-100)}.text-brand-300{color:var(--brand-300)}.text-brand-600{color:var(--brand-600)}.text-brand-700{color:var(--brand-700).text-emerald-300{color:var(--color-emerald-300)}.text-emerald-600{color:var(--color-emerald-600)}.text-emerald-700{color:var(--color-emerald-700).text-indigo-400{color:var(--color-indigo-400)}.text-indigo-600{color:var(--color-indigo-600)}.text-indigo-700{color:var(--color-indigo-700)}.text-indigo-900{color:var(--color-indigo-900)}.text-indigo-950{color:var(--color-indigo-950).text-slate-300{color:var(--color-slate-300)}.text-slate-400{color:var(--color-slate-400)}.text-slate-500{color:var(--color-slate-500)}.text-slate-600{color:var(--color-slate-600)}.text-slate-700{color:var(--color-slate-700)}.text-slate-800{color:var(--color-slate-800)}.text-slate-900{color:var(--color-slate-900).text-white{color:#fff}.uppercase{text-transform:uppercase}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale.opacity-0{opacity:0.shadow-sm{box-shadow:0 1px 3px 0 #0000001a,0 1px 2px -1px #0000001a}.shadow-md{box-shadow:0 4px 6px -1px #0000001a,0 2px 4px -2px #0000001a}.shadow-lg{box-shadow:0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a}.shadow-xl{box-shadow:0 20px 25px -5px #0000001a,0 8px 10px -6px #0000001a}.shadow-xs{box-shadow:0 1px 2px 0 #0000000d.shadow-slate-200\/60{box-shadow:0 20px 25px -5px #e2e8f099,0 8px 10px -6px #e2e8f099.transition-all{transition:all .15s cubic-bezier(.4,0,.2,1)}.transition-colors{transition:color .15s,background-color .15s,border-color .15s}.transition-shadow{transition:box-shadow .15s}.transition-transform{transition:transform .15s,translate .15s,scale .15s,rotate .15s.duration-200{transition-duration:.2s}.duration-300{transition-duration:.3s}.ease-out{transition-timing-function:var(--eo).backdrop-blur-sm{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)@media(hover:hover).group:hover .group-hover\:visible{visibility:visible.group:hover .group-hover\:translate-y-0{translate:0 0.group:hover .group-hover\:scale-105{scale:1.05.group:hover .group-hover\:rotate-180{rotate:180deg.group:hover .group-hover\:bg-brand-700{background-color:var(--brand-700).group:hover .group-hover\:text-brand-600{color:var(--brand-600).group:hover .group-hover\:text-indigo-600{color:var(--color-indigo-600).group:hover .group-hover\:opacity-100{opacity:1.group\/item:hover .group-hover\/item\:translate-x-0{translate:0 0.group\/item:hover .group-hover\/item\:opacity-100{opacity:1.hover\:border-brand-300:hover{border-color:var(--brand-300)}.hover\:border-indigo-500:hover{border-color:var(--color-indigo-500).hover\:bg-brand-100\/60:hover{background-color:#e0effe99}.hover\:bg-indigo-700:hover{background-color:var(--color-indigo-700).hover\:bg-slate-50:hover{background-color:var(--color-slate-50)}.hover\:bg-slate-100:hover{background-color:var(--color-slate-100)}.hover\:bg-slate-200:hover{background-color:var(--color-slate-200).hover\:text-brand-300:hover{color:var(--brand-300)}.hover\:text-brand-600:hover{color:var(--brand-600)}.hover\:text-brand-700:hover{color:var(--brand-700).hover\:text-slate-900:hover{color:var(--color-slate-900)}.hover\:text-white:hover{color:#fff.hover\:shadow-md:hover{box-shadow:0 4px 6px -1px #0000001a,0 2px 4px -2px #0000001a.selection\:bg-brand-500::selection{background-color:var(--brand-500)}.selection\:text-white::selection{color:#fff.focus\:border-brand-500:focus{border-color:var(--brand-500).focus\:ring-2:focus{box-shadow:0 0 0 2px var(--brand-500).focus\:outline-none:focus{outline:none@media(width>=40rem).sm\:col-span-1{grid-column:span 1/span 1}.sm\:col-span-2{grid-column:span 2/span 2.sm\:mb-10{margin-bottom:calc(var(--spacing)*10).sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr)).sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center.sm\:p-7{padding:calc(var(--spacing)*7)}.sm\:p-8{padding:calc(var(--spacing)*8)}.sm\:px-6{padding-inline:calc(var(--spacing)*6)}.sm\:py-16{padding-block:calc(var(--spacing)*16).sm\:text-2xl{font-size:var(--t2xl)}.sm\:text-3xl{font-size:var(--t3xl)}.sm\:text-5xl{font-size:var(--t5xl)}.sm\:text-base{font-size:var(--tbase)}.sm\:text-lg{font-size:var(--tlg)}.sm\:text-sm{font-size:var(--tsm)}.sm\:text-xl{font-size:var(--txl)@media(width>=48rem).md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr)).md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:p-10{padding:calc(var(--spacing)*10)@media(width>=64rem).lg\:col-span-2{grid-column:span 2/span 2}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7.lg\:flex{display:flex}.lg\:hidden{display:none.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr)).lg\:items-center{align-items:center}.lg\:gap-1{gap:var(--spacing)}.lg\:gap-10{gap:calc(var(--spacing)*10)}.lg\:px-8{padding-inline:calc(var(--spacing)*8)}.lg\:text-6xl{font-size:var(--t6xl)@media print.print\:rounded-xl{border-radius:var(--rx)}.print\:border{border-width:1px;border-style:solid}.print\:border-slate-300{border-color:var(--color-slate-300)}.print\:py-2{padding-block:calc(var(--spacing)*2)#btn-export-csv,#btn-print-calc,footer,header,input[type=range]{display:none!importantbody{background:#fff!importantinput[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;cursor:pointer;background:#4f46e5;border:2px solid #fff;border-radius:50%;width:18px;height:18px;transition:background .15s,transform .15s;box-shadow:0 1px 3px #00000040input[type=range]::-webkit-slider-thumb:hover{background:#4338ca;transform:scale(1.1)input[type=range]::-moz-range-thumb{cursor:pointer;background:#4f46e5;border:2px solid #fff;border-radius:50%;width:18px;height:18px;box-shadow:0 1px 3px #00000040 
+    </style>
+        
+    
+    <!-- Tailwind CSS CDN -->
+    
+    
+    <link rel="stylesheet" href="./css/styles.css">
+    
+    <!-- FAQ Schema Markup -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does daily compound interest work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Daily compounding calculates interest every single day on the current account balance. The accrued interest is credited daily, increasing the principal balance for the next day's calculation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use this compound interest calculator with monthly deposits?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! Enter your recurring monthly deposit amount in the form field. The calculator automatically combines initial principal growth with ongoing monthly annuity deposits."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does inflation affect my future value?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Inflation reduces purchasing power over time. Our calculator includes a real purchasing power metric that discounts nominal returns by your projected annual inflation rate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is APY vs Nominal Interest Rate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nominal interest rate is the stated annual rate. Annual Percentage Yield (APY) reflects the true annual return earned after accounting for compounding frequency during the year."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this compound interest calculator free to use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, Calculator Pro provides 100% free financial calculators without registration, subscriptions, or hidden fees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I export my investment growth schedule?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simply click the "Export to CSV" button above the year-by-year schedule to download a full spreadsheet breakdown for Excel or Google Sheets."
+              }
+            }
+          ]
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+    
+                <!-- Logo -->
+                <a href="index.html" class="group flex items-center gap-2.5 focus:outline-none">
+                    <span class="flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-600 text-white transition-colors duration-200 ease-out group-hover:bg-brand-700">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </span>
+                    <span class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                        Calculator <span class="text-brand-600">Pro</span>
+                    </span>
+                </a>
+    
+                <!-- Desktop Navigation (Only Chevron Down with rotate-180) -->
+                <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-1 lg:gap-2">
+    
+                    <!-- Age -->
+                    <div class="relative group">
+                        <button type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-brand-600 hover:bg-slate-50 group-hover:text-brand-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 transition-all duration-200 ease-out">
+                            <span>Age</span>
+                            <svg class="w-4 h-4 text-slate-400 group-hover:text-brand-600 group-hover:rotate-180 transition-all duration-200 ease-out" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 absolute right-0 top-full pt-2 z-50 transition-all duration-200 ease-out">
+                            <div class="bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-52">
+                                <a href="age-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                    <span>Age Calculator</span>
+                                </a>
+                                <a href="birthday-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                    <span>Birthday Calculator</span>
+                                </a>
+                                <a href="age-difference-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                    <span>Age Difference Calculator</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Time -->
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 rounded-lg transition-colors duration-200 ease-out hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                            <span>Time & Date</span>
+                            <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-hover:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 ease-out absolute right-0 mt-1 w-48 bg-white border border-slate-200 rounded-xl shadow-lg py-1.5 z-50">
+                            <a href="time-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Time Calculator</span>
+                            </a>
+                            <a href="date-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Date Calculator</span>
+                            </a>
+                            <a href="work-days-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Work Days Calculator</span>
+                            </a>
+                            <a href="time-zone-converter.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Time Zone Converter</span>
+                            </a>
+                        </div>
+                    </div>
+    
+                    <!-- Converter -->
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 rounded-lg transition-colors duration-200 ease-out hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                            <span>Converter</span>
+                            <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-hover:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 ease-out absolute right-0 mt-1 w-48 bg-white border border-slate-200 rounded-xl shadow-lg py-1.5 z-50">
+                            <a href="unit-converter.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Unit Converter</span>
+                            </a>
+                            <a href="cgpa-to-percentage-converter.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>CGPA to Percentage Converter</span>
+                            </a>
+                            <a href="sgpa-to-percentage-converter.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>SGPA to Percentage Converter</span>
+                            </a>
+                            <a href="sgpa-to-cgpa-converter.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>SGPA to CGPA Calculator</span>
+                            </a>
+                            <a href="marks-to-percentage-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Marks to Percentage Calculator</span>
+                            </a>
+                        </div>
+                    </div>
+    
+                    <!-- Financial -->
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 rounded-lg transition-colors duration-200 ease-out hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                            <span>Financial</span>
+                            <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-hover:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 ease-out absolute right-0 mt-1 w-48 bg-white border border-slate-200 rounded-xl shadow-lg py-1.5 z-50">
+                            <a href="sip-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>SIP Calculator</span>
+                            </a>
+                            <a href="emi-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>EMI Calculator</span>
+                            </a>
+                            <a href="gst-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>GST Calculator</span>
+                            </a>
+                            <a href="Compound-Interest-Calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Compound Interest Calculator</span>
+                            </a>
+                            <a href="discount-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>Discount Calculator</span>
+                            </a>
+                        </div>
+                    </div>
+    
+                    <!-- Health -->
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 rounded-lg transition-colors duration-200 ease-out hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                            <span>Health</span>
+                            <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-hover:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 ease-out absolute right-0 mt-1 w-48 bg-white border border-slate-200 rounded-xl shadow-lg py-1.5 z-50">
+                            <a href="bmi-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>BMI Calculator</span>
+                            </a>
+                            <a href="waist-to-hip-ratio-calculator.html" class="group/item flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-600 hover:bg-brand-100/50 hover:text-brand-600 transition-all duration-200 ease-out">
+                                <span>WHR Calculator</span>
+                            </a>
+                        </div>
+                    </div>
+    
+                </nav>
+    
+                <!-- Mobile Hamburger Button -->
+                <button id="calc-mobile-menu-btn" type="button" aria-controls="calc-mobile-menu" aria-expanded="false" aria-label="Toggle Menu" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 transition-colors duration-200 ease-out hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                    <svg id="calc-menu-icon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="calc-close-icon" class="hidden w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+    
+            </div>
+        </div>
+    
+        <!-- Mobile Dropdown Menu -->
+        <div id="calc-mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-5 space-y-2">
+    
+            <details class="group border-b border-slate-100 pb-2">
+                <summary class="flex items-center justify-between py-2 text-sm font-semibold text-slate-800 cursor-pointer list-none transition-colors duration-200 ease-out hover:text-brand-600">
+                    <span>Age</span>
+                    <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-open:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <div class="pl-3 pt-1 space-y-1">
+                    <a href="age-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Age Calculator</a>
+                    <a href="birthday-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Birthday Calculator</a>
+                    <a href="age-difference-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Age Difference Calculator</a>
+                </div>
+            </details>
+    
+            <details class="group border-b border-slate-100 pb-2">
+                <summary class="flex items-center justify-between py-2 text-sm font-semibold text-slate-800 cursor-pointer list-none transition-colors duration-200 ease-out hover:text-brand-600">
+                    <span>Time & Date</span>
+                    <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-open:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <div class="pl-3 pt-1 space-y-1">
+                    <a href="time-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Time Calculator</a>
+                    <a href="date-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Date Calculator</a>
+                    <a href="work-days-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Work Days Calculator</a>
+                    <a href="time-zone-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Time Zone Converter</a>
+                </div>
+            </details>
+    
+            <details class="group border-b border-slate-100 pb-2">
+                <summary class="flex items-center justify-between py-2 text-sm font-semibold text-slate-800 cursor-pointer list-none transition-colors duration-200 ease-out hover:text-brand-600">
+                    <span>Converter</span>
+                    <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-open:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <div class="pl-3 pt-1 space-y-1">
+                    <a href="unit-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Unit Converter</a>
+                    <a href="cgpa-to-percentage-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">CGPA to Percentage Converter</a>
+                    <a href="cgpa-to-percentage-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SGPA to Percentage Converter</a>
+                    <a href="sgpa-to-cgpa-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SGPA to CGPA Calculator</a>
+                    <a href="marks-to-percentage-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Marks to Percentage</a>
+                </div>
+            </details>
+    
+            <details class="group border-b border-slate-100 pb-2">
+                <summary class="flex items-center justify-between py-2 text-sm font-semibold text-slate-800 cursor-pointer list-none transition-colors duration-200 ease-out hover:text-brand-600">
+                    <span>Financial</span>
+                    <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-open:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <div class="pl-3 pt-1 space-y-1">
+                    <a href="sip-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SIP Calculator</a>
+                    <a href="emi-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">EMI Calculator</a>
+                    <a href="gst-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">GST Calculator</a>
+                    <a href="Compound-Interest-Calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Compound Interest Calculator</a>
+                    <a href="discount-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Discount Calculator</a>
+                </div>
+            </details>
+    
+            <details class="group pb-1">
+                <summary class="flex items-center justify-between py-2 text-sm font-semibold text-slate-800 cursor-pointer list-none transition-colors duration-200 ease-out hover:text-brand-600">
+                    <span>Health</span>
+                    <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 ease-out group-open:rotate-180 group-hover:text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                    </svg>
+                </summary>
+                <div class="pl-3 pt-1 space-y-1">
+                    <a href="bmi-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">BMI Calculator</a>
+                    <a href="waist-to-hip-ratio-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">WHR Calculator</a>
+                </div>
+            </details>
+    
+        </div>
+    </header>
+
+
+
+    <!-- Hero Section -->
+    <main class="grow">
+        <section
+            class="relative pt-12 pb-8 bg-gradient-to-b from-indigo-50/50 via-white to-slate-50 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold uppercase tracking-wider mb-6 shadow-sm">
+                    <span class="icon-chart-line"></span> Financial Intelligence Tool
+                </div>
+                <h1
+                    class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
+                    <span class="text-indigo-600">Compound Interest Calculator</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                    Use our free <strong class="text-slate-800">Compound Interest Calculator</strong> to simulate investment growth,
+                    calculate future balances with monthly contributions, account for inflation, and see the true power of long-term
+                    compounding.
+                </p>
+
+            </div>
+        </section>
+        <!-- CALCULATOR TOOL SECTION -->
+        <section id="calculator-tool" class="py-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 print:py-2 print:border print:border-slate-300 print:rounded-xl">
+            <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 border border-slate-100 p-6 sm:p-8 md:p-10 transition-all">
+        
+                <div id="calculator-app" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        
+                    <!-- LEFT PANEL: INPUT CONTROLS -->
+                    <div class="lg:col-span-5 bg-slate-50/70 rounded-2xl border border-slate-200/70 p-6 sm:p-7 space-y-6">
+                        <div class="flex items-center justify-between pb-4 border-b border-slate-200/80">
+                            <h2 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                                <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                                </svg>
+                                Investment Parameters
+                            </h2>
+                            <!-- Currency Switcher -->
+                            <div class="flex items-center bg-slate-200/70 p-1 rounded-xl">
+                                <button type="button" id="curr-usd" class="curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all bg-white text-brand-600 shadow-sm" onclick="setCurrency('USD')">$ USD</button>
+                                <button type="button" id="curr-inr" class="curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900" onclick="setCurrency('INR')">₹ INR</button>
+                            </div>
+                        </div>
+        
+                        <!-- Input 1: Initial Investment -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1.5">
+                                <label for="initial-investment" class="text-sm font-semibold text-slate-700">Initial Investment</label>
+                                <span class="text-xs font-medium text-slate-500">Starting balance</span>
+                            </div>
+                            <div class="relative rounded-xl shadow-xs">
+                                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold currency-symbol">$</div>
+                                <input type="number" id="initial-investment" value="10000" min="0" step="100" class="block w-full pl-9 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-base transition-all">
+                            </div>
+                            <input type="range" id="slider-initial" aria-label="Initial Investment Slider" min="0" max="100000" step="1000" value="10000" class="w-full mt-2.5 cursor-pointer">
+                        </div>
+        
+                        <!-- Input 2: Regular Contribution -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1.5">
+                                <label for="regular-contribution" class="text-sm font-semibold text-slate-700">Regular Contribution</label>
+                                <div class="flex items-center gap-1 bg-slate-200/70 p-0.5 rounded-lg text-xs font-medium text-slate-600">
+                                    <button type="button" id="contrib-monthly" class="contrib-freq-btn px-2.5 py-0.5 rounded-md bg-white text-brand-600 font-bold shadow-xs" onclick="setContribFreq('monthly')">Monthly</button>
+                                    <button type="button" id="contrib-annual" class="contrib-freq-btn px-2.5 py-0.5 rounded-md" onclick="setContribFreq('annual')">Annual</button>
+                                </div>
+                            </div>
+                            <div class="relative rounded-xl shadow-xs">
+                                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold currency-symbol">$</div>
+                                <input type="number" id="regular-contribution" value="500" min="0" step="50" class="block w-full pl-9 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-base transition-all">
+                            </div>
+                            <input type="range" id="slider-contribution" aria-label="Regular Contribution Slider" min="0" max="5000" step="50" value="500" class="w-full mt-2.5 cursor-pointer">
+                        </div>
+        
+                        <!-- Input 3: Interest Rate -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1.5">
+                                <label for="interest-rate" class="text-sm font-semibold text-slate-700">Annual Interest Rate (%)</label>
+                                <span class="text-xs font-medium text-slate-500">Expected return</span>
+                            </div>
+                            <div class="relative rounded-xl shadow-xs">
+                                <input type="number" id="interest-rate" value="8" min="0" max="50" step="0.1" class="block w-full pl-4 pr-10 py-2.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-base transition-all">
+                                <div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-400 font-bold">%</div>
+                            </div>
+                            <input type="range" id="slider-rate" aria-label="Interest Rate Slider" min="1" max="25" step="0.25" value="8" class="w-full mt-2.5 cursor-pointer">
+                        </div>
+        
+                        <!-- Input 4: Investment Term -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1.5">
+                                <label for="investment-term" class="text-sm font-semibold text-slate-700">Investment Term (Years)</label>
+                                <span class="text-xs font-medium text-slate-500">Time horizon</span>
+                            </div>
+                            <div class="relative rounded-xl shadow-xs">
+                                <input type="number" id="investment-term" value="10" min="1" max="50" step="1" class="block w-full pl-4 pr-16 py-2.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-base transition-all">
+                                <div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-400 font-medium text-sm">Years</div>
+                            </div>
+                            <input type="range" id="slider-term" aria-label="Investment Term Slider" min="1" max="40" step="1" value="10" class="w-full mt-2.5 cursor-pointer">
+                        </div>
+        
+                        <!-- Input 5: Compounding Frequency & Inflation -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="compounding-frequency" class="block text-sm font-semibold text-slate-700 mb-1.5">Compounding</label>
+                                <select id="compounding-frequency" class="block w-full py-2.5 px-3.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-sm transition-all">
+                                    <option value="365">Daily (365/yr)</option>
+                                    <option value="12" selected>Monthly (12/yr)</option>
+                                    <option value="4">Quarterly (4/yr)</option>
+                                    <option value="1">Annually (1/yr)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="inflation-rate" class="block text-sm font-semibold text-slate-700 mb-1.5">Inflation Rate (%)</label>
+                                <div class="relative rounded-xl shadow-xs">
+                                    <input type="number" id="inflation-rate" value="2.5" min="0" max="25" step="0.1" class="block w-full pl-3.5 pr-8 py-2.5 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 font-semibold text-slate-800 text-sm transition-all">
+                                    <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-slate-400 font-bold text-xs">%</div>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Action Buttons -->
+                        <div class="pt-2 flex items-center gap-3">
+                            <button type="button" id="btn-calculate" onclick="calculateCompoundInterest()" class="w-full py-3 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md shadow-indigo-200 transition-colors cursor-pointer">
+                                Calculate Growth
+                            </button>
+                            <button type="button" id="btn-reset" onclick="resetCalculator()" class="py-3 px-4 rounded-xl bg-white hover:bg-slate-100 text-slate-700 font-semibold text-sm border border-slate-200 transition-colors cursor-pointer">
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+        
+                    <!-- RIGHT PANEL: RESULTS & BREAKDOWN -->
+                    <div class="lg:col-span-7 space-y-6">
+        
+                        <!-- Main Future Value Highlight Card (Solid brand-800 surface, no gradient) -->
+                        <div class="bg-indigo-600 text-white rounded-2xl p-6 sm:p-8 shadow-lg">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-brand-100 text-xs font-bold tracking-wider uppercase">Estimated Future Value</span>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-brand-700 text-brand-100">
+                                    Effective APY: <strong id="res-apy" class="ml-1 text-white">8.30%</strong>
+                                </span>
+                            </div>
+                            <div id="res-future-value" class="text-4xl sm:text-5xl font-black text-white tracking-tight my-2">
+                                $113,572
+                            </div>
+                            <p class="text-xs text-brand-100">
+                                Inflation-Adjusted Purchasing Power: <strong id="res-real-value" class="text-white font-bold">$88,722</strong>
+                            </p>
+        
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6 pt-6 border-t border-brand-700">
+                                <div>
+                                    <span class="text-xs text-brand-100 font-medium block">Total Principal Invested</span>
+                                    <span id="res-total-principal" class="text-lg sm:text-2xl font-bold text-white">$70,000</span>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-brand-100 font-medium block">Total Interest Earned</span>
+                                    <span id="res-total-interest" class="text-lg sm:text-2xl font-bold text-emerald-300">$43,572</span>
+                                </div>
+                                <div class="col-span-2 sm:col-span-1">
+                                    <span class="text-xs text-brand-100 font-medium block">Rule of 72 Doubling</span>
+                                    <span id="res-rule-72" class="text-lg sm:text-2xl font-bold text-brand-300">9.0 Yrs</span>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Wealth Breakdown Ratio Card -->
+                        <div class="bg-white rounded-2xl border border-slate-200/80 p-6 space-y-4">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h3 class="text-base font-bold text-slate-800">Wealth Breakdown Ratio</h3>
+                                <div class="flex items-center gap-4 text-xs font-semibold">
+                                    <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-brand-600 inline-block"></span> Principal (<span id="ratio-principal-pct">62%</span>)</span>
+                                    <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span> Interest (<span id="ratio-interest-pct">38%</span>)</span>
+                                </div>
+                            </div>
+        
+                            <!-- Visual Progress Stacked Bar -->
+                            <div class="w-full h-5 bg-slate-100 rounded-full overflow-hidden flex p-0.5">
+                                <div id="bar-principal" class="h-full bg-brand-600 rounded-l-full transition-all duration-300" style="width: 62%;"></div>
+                                <div id="bar-interest" class="h-full bg-emerald-500 rounded-r-full transition-all duration-300" style="width: 38%;"></div>
+                            </div>
+        
+                            <p id="interest-multiplier-text" class="text-xs text-slate-500 text-center pt-1">
+                                Your total investment grows by <strong class="text-brand-600 font-bold" id="multiplier-val">1.62x</strong> over <span id="term-val-text">10</span> years thanks to compounding interest.
+                            </p>
+                        </div>
+        
+                        <!-- Year-by-Year Schedule Table Card -->
+                        <div class="bg-white rounded-2xl border border-slate-200/80 p-6 space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-800">Year-by-Year Growth Schedule</h3>
+                                    <p class="text-xs text-slate-500">Detailed annual accumulation projection</p>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <button type="button" id="btn-export-csv" class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer">
+                                        <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                                            <path d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32v242.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64v-32c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352zm368 56a24 24 0 1 1 0 48a24 24 0 1 1 0-48" />
+                                        </svg>
+                                        Export CSV
+                                    </button>
+                                    <button type="button" id="btn-print-calc" onclick="window.print()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl transition-colors cursor-pointer">
+                                        Print
+                                    </button>
+                                </div>
+                            </div>
+        
+                            <div class="overflow-x-auto max-h-80 overflow-y-auto border border-slate-200/80 rounded-xl">
+                                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                    <thead class="bg-slate-50 sticky top-0 border-b border-slate-200 text-slate-600 font-semibold">
+                                        <tr>
+                                            <th class="py-3 px-4">Year</th>
+                                            <th class="py-3 px-4">Deposits</th>
+                                            <th class="py-3 px-4">Total Invested</th>
+                                            <th class="py-3 px-4">Interest Earned</th>
+                                            <th class="py-3 px-4 text-right">End Balance</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="schedule-tbody" class="divide-y divide-slate-100 font-medium text-slate-700">
+                                        <!-- Populated dynamically by JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+        
+                    </div>
+                </div>
+        
+            </div>
+        </section>
+        
+        <!-- LIVE FORMULA BREAKDOWN SECTION -->
+        <section class="py-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200/70 p-6 sm:p-8">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Compound Interest Formula Breakdown</h2>
+                        <p class="text-sm text-slate-500 mt-1">Live mathematical variables mapped from your active inputs: <code class="px-2 py-0.5 bg-brand-100 text-brand-700 rounded font-mono font-semibold">A = P(1 + r/n)^(nt) + Contributions</code></p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-4 mt-6">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <span class="text-xs font-semibold text-slate-500 block">Future Value (A)</span>
+                        <span id="formula-val-A" class="text-base sm:text-lg font-bold text-brand-600 mt-1 block">$113,572</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <span class="text-xs font-semibold text-slate-500 block">Initial Principal (P)</span>
+                        <span id="formula-val-P" class="text-base sm:text-lg font-bold text-slate-800 mt-1 block">$10,000</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <span class="text-xs font-semibold text-slate-500 block">Annual Rate (r)</span>
+                        <span id="formula-val-r" class="text-base sm:text-lg font-bold text-slate-800 mt-1 block">0.080 (8.0%)</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <span class="text-xs font-semibold text-slate-500 block">Compounds/Yr (n)</span>
+                        <span id="formula-val-n" class="text-base sm:text-lg font-bold text-slate-800 mt-1 block">12</span>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <span class="text-xs font-semibold text-slate-500 block">Time Horizon (t)</span>
+                        <span id="formula-val-t" class="text-base sm:text-lg font-bold text-slate-800 mt-1 block">10 Yrs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN CONTENT & SEO GUIDE SECTIONS -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
+
+            <!-- SECTION 1:What Is Compound Interest? -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 border-b border-slate-200 pb-3">What Is Compound
+                    Interest?</h2>
+                <p class="text-base text-slate-600">
+                    Compound interest is often referred to as "interest on interest." Unlike simple interest, which is calculated
+                    only on your starting capital, compounding calculates returns on both your initial deposit and the interest
+                    accumulated from preceding periods.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center mb-3">1</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Initial Deposit</h3>
+                        <p class="text-sm text-slate-600">Your principal investment serves as the baseline for all subsequent
+                            interest calculations.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center mb-3">2</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Interest Addition</h3>
+                        <p class="text-sm text-slate-600">At the end of each period, earned interest is added back into your capital
+                            balance.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center mb-3">3</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Compounded Cycle</h3>
+                        <p class="text-sm text-slate-600">Subsequent calculations evaluate interest on the expanded sum, creating
+                            exponential snowball growth.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: FORMULA VISUALIZATION SECTION -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">Compound Interest Formula Explained</h2>
+                <p class="mb-4">
+                    To accurately calculate future values manually or programmatically, financial analysts rely on standardized
+                    compounding equations.
+                </p>
+            
+                <div class="space-y-6">
+                    <div class="bg-indigo-50/60 p-5 rounded-xl border border-indigo-100">
+                        <h3 class="text-lg font-bold text-indigo-950 mb-2">Basic Formula: A = P(1 + r/n)^(nt)</h3>
+                        <p class="text-sm mb-3">Used to calculate the future value of an initial lump sum without recurring
+                            deposits:</p>
+                        <ul class="list-disc list-inside text-sm space-y-1 font-mono text-indigo-900">
+                            <li><strong>A</strong> = Final balance (Future Value)</li>
+                            <li><strong>P</strong> = Principal investment amount</li>
+                            <li><strong>r</strong> = Annual interest rate (decimal)</li>
+                            <li><strong>n</strong> = Compounding frequency per year</li>
+                            <li><strong>t</strong> = Time in years</li>
+                        </ul>
+                    </div>
+            
+                    <div class="bg-indigo-50/60 p-5 rounded-xl border border-indigo-100">
+                        <h3 class="text-lg font-bold text-indigo-950 mb-2">Formula with Monthly Contributions</h3>
+                        <p class="text-sm text-slate-700">
+                            When making regular recurring deposits (PMT), the total future value combines the initial principal
+                            compounding formula with the future value of a series of annuity contributions:
+                        </p>
+                        <div
+                            class="bg-white p-3 rounded-lg font-mono text-xs sm:text-sm text-indigo-700 overflow-x-auto my-3 border border-indigo-100">
+                            A = P(1 + r/n)^(nt) + PMT * [((1 + r/n)^(nt) - 1) / (r/n)]
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Section: How to Use -->
+
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">How to Use the
+                    Compound Interest Calculator</h2>
+                <p class="text-slate-600">Our online compound interest calculator with monthly contributions makes evaluating future
+                    wealth straightforward:</p>
+            
+                <div class="space-y-4">
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 flex items-center justify-center font-bold text-sm mt-0.5">
+                            1</div>
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-800">Principal</h3>
+                            <p class="text-sm text-slate-600">The starting balance in your investment account.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 flex items-center justify-center font-bold text-sm mt-0.5">
+                            2</div>
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-800">Monthly Deposit</h3>
+                            <p class="text-sm text-slate-600">The recurring amount added every month</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 flex items-center justify-center font-bold text-sm mt-0.5">
+                            3</div>
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-800">Input Interest Rate</h3>
+                            <p class="text-sm text-slate-600">Enter your expected annual return percentage based on historical
+                                market trends or fixed deposit rates.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 flex items-center justify-center font-bold text-sm mt-0.5">
+                            4</div>
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-800">Investment Period</h3>
+                            <p class="text-sm text-slate-600">Duration in years.</p>
+                        </div>
+                    </div>
+            
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Understanding Compounding Frequency</h3>
+                        <p class="text-sm leading-relaxed">
+                            Compounding frequency defines how often accrued interest is added to your principal balance. Options
+                            range from annual compounding to monthly or daily compounding.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Content Section: Compound Interest vs Simple Interest -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">Compound Interest vs
+                    Simple Interest</h2>
+                <p class="text-slate-600">Understanding the difference between simple and compound interest can significantly impact
+                    your long-term financial planning:</p>
+            
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl bg-white shadow-sm">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
+                            <tr>
+                                <th class="py-3 px-4">Feature</th>
+                                <th class="py-3 px-4">Simple Interest</th>
+                                <th class="py-3 px-4 text-indigo-700">Compound Interest</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr>
+                                <td class="py-3 px-4 font-semibold text-slate-800">Calculation Basis</td>
+                                <td class="py-3 px-4 text-slate-600">Principal balance only</td>
+                                <td class="py-3 px-4 font-semibold text-indigo-600">Principal + Accumulated Interest</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-semibold text-slate-800">Growth Pattern</td>
+                                <td class="py-3 px-4 text-slate-600">Linear (constant equal steps)</td>
+                                <td class="py-3 px-4 font-semibold text-indigo-600">Exponential (accelerating upward)</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-semibold text-slate-800">Long-term Yield</td>
+                                <td class="py-3 px-4 text-slate-600">Lower total returns</td>
+                                <td class="py-3 px-4 font-semibold text-indigo-600">Significantly higher wealth accumulation</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-semibold text-slate-800">Common Use Cases</td>
+                                <td class="py-3 px-4 text-slate-600">Short-term personal loans, car loans</td>
+                                <td class="py-3 px-4 font-semibold text-indigo-600">Savings accounts, mutual funds, stocks</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+
+            <!-- Content Section: Features & Benefits of Compound Growth -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">
+                    Features & Benefits of Compound Growth
+                </h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-1">How Monthly Contributions Boost Your Returns</h3>
+                        <p class="text-sm">
+                            Adding small, consistent monthly contributions accelerates compounding because each new deposit immediately
+                            starts earning interest alongside your core principal.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-1">Year-by-Year Growth Breakdown</h3>
+                        <p class="text-sm">
+                            A detailed breakdown enables investors to visualize the exact point where interest earned begins to surpass
+                            annual personal contributions.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: What Affects Compound Interest -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">What Affects Compound
+                    Interest?</h2>
+                <p class="text-slate-600">Six core variables determine how rapidly your money compounds over time:</p>
+            
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">1. Initial Investment</h3>
+                        <p class="text-xs text-slate-600">A larger starting balance gives the compounding snowball a substantial
+                            initial head start.</p>
+                    </div>
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">2. Interest Rate</h3>
+                        <p class="text-xs text-slate-600">Higher annual rate of return exponentially accelerates total wealth
+                            creation over long durations.</p>
+                    </div>
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">3. Time Horizon</h3>
+                        <p class="text-xs text-slate-600">Time is the most critical factor in compounding; doubling duration often
+                            quadruples interest earnings.</p>
+                    </div>
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">4. Compounding Frequency</h3>
+                        <p class="text-xs text-slate-600">More frequent compounding periods yield slightly higher effective annual
+                            percentage yields (APY).</p>
+                    </div>
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">5. Regular Contributions</h3>
+                        <p class="text-xs text-slate-600">Consistent monthly or yearly additions build strong financial discipline
+                            and larger balance bases.</p>
+                    </div>
+                    <div class="p-4 bg-white border border-slate-200/80 rounded-xl">
+                        <h3 class="font-bold text-slate-800 text-base mb-1">6. Fees & Taxes</h3>
+                        <p class="text-xs text-slate-600">Expense ratios and capital gain taxes reduce net yields, so tax-advantaged
+                            accounts are ideal.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!--  Compounding Frequency Cards -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">How Does Compounding
+                    Frequency Affect Your Money?</h2>
+                <p class="text-sm leading-relaxed mb-3">
+                    The frequency at which interest is compounded determines your <strong>Effective Annual Rate (EAR)</strong> or
+                    <strong>Annual Percentage Yield (APY)</strong>.
+                </p>
+                <p class="text-sm leading-relaxed">
+                    For instance, a nominal interest rate of 10% compounded annually gives an effective rate of 10.00%, whereas 10%
+                    compounded daily results in an effective yield of 10.52%. Over decades, this difference yields substantial added
+                    wealth.
+                </p>
+            
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-1">Annually</h3>
+                        <p class="text-xs text-slate-500 mb-2">1 time per year</p>
+                        <p class="text-sm text-slate-600">Interest compounds once per year. Standard for long-term government bonds
+                            and fixed securities.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-1">Semi-Annually</h3>
+                        <p class="text-xs text-slate-500 mb-2">2 times per year</p>
+                        <p class="text-sm text-slate-600">Interest compounds twice per year (every six months). Typical for
+                            corporate bonds.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-1">Quarterly</h3>
+                        <p class="text-xs text-slate-500 mb-2">4 times per year</p>
+                        <p class="text-sm text-slate-600">Interest compounds four times per year. Common for bank certificates of
+                            deposit (CDs).</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-1">Monthly</h3>
+                        <p class="text-xs text-slate-500 mb-2">12 times per year</p>
+                        <p class="text-sm text-slate-600">Interest compounds twelve times per year. Most high-yield savings accounts
+                            and mortgages use monthly compounding.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm sm:col-span-2 lg:col-span-2">
+                        <h3 class="text-lg font-bold text-slate-800 mb-1">Daily</h3>
+                        <p class="text-xs text-slate-500 mb-2">365 times per year</p>
+                        <p class="text-sm text-slate-600">Interest compounds approximately every day. Note: Don't claim daily is
+                            always dramatically better; actual difference depends on rate, period, contributions, and calculation
+                            convention.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Compound Interest With Monthly Contributions -->
+
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">Compound Interest With
+                    Monthly Contributions</h2>
+                <p class="text-slate-600">
+                    While a single initial lump sum benefits from compounding, regular monthly deposits dramatically amplify your
+                    wealth creation curve. By making recurring contributions, you continuously expand the principal baseline on
+                    which future interest is calculated.
+                </p>
+            
+                <div class="bg-indigo-50/70 border border-indigo-100 rounded-2xl p-6 space-y-3">
+                    <h3 class="text-lg font-bold text-indigo-900">Compound Interest Worked Example</h3>
+                    <p class="text-sm text-slate-700">
+                        Consider an initial investment of <strong>$10,000</strong> at an annual return rate of <strong>8%</strong>
+                        compounded monthly over <strong>10 years</strong> with additional deposits of <strong>$500 per
+                            month</strong>:
+                    </p>
+                    <ul class="list-disc list-inside text-sm text-slate-700 space-y-1">
+                        <li><strong>Initial Principal:</strong> $10,000</li>
+                        <li><strong>Total Monthly Deposits (10 yrs):</strong> $60,000 ($500 × 120 months)</li>
+                        <li><strong>Total Capital Invested:</strong> $70,000</li>
+                        <li><strong>Estimated Future Value:</strong> <span class="text-indigo-700 font-bold">$114,366</span></li>
+                        <li><strong>Total Profit from Interest:</strong> <span class="text-emerald-700 font-bold">$44,366</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!--  Compound Interest Calculator for India -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 space-y-6">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 flex items-center gap-3 tracking-tight">Compound Interest
+                    Calculator for India</h2>
+                <p class="text-slate-600">In India, compound interest powers several popular government-backed and market-linked
+                    investment vehicles:</p>
+            
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-2">Public Provident Fund (PPF)</h3>
+                        <p class="text-xs text-slate-600">PPF interest is compounded annually with a 15-year lock-in period. It
+                            offers tax-exempt returns under Section 80C.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-2">Fixed Deposits (FD)</h3>
+                        <p class="text-xs text-slate-600">Indian banks typically offer quarterly compounding on Fixed Deposits,
+                            maximizing effective annual yields for depositors.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200/80 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-2">Mutual Fund SIPs</h3>
+                        <p class="text-xs text-slate-600">Systematic Investment Plans (SIPs) in equity mutual funds leverage
+                            dollar-cost averaging along with compounding growth over 10+ years.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Frequently Asked Questions -->
+            <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8 sm:mb-12">
+          <h2 id="faq-heading" class="mt-1.5 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Frequently Asked Questions</h2>
+          <p class="mt-2 text-sm sm:text-base text-slate-600">Clear answers about how Calculator Pro processes your inputs and formulas.</p>
+        </div>
+
+        <div class="space-y-3 sm:space-y-4">
+          
+          <!-- FAQ 1 -->
+          <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+              <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                Are all calculators on Calculator Pro free to use?
+              </span>
+              <span class="icon-chevron-down w-4 h-4"></span>
+            </button>
+            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+              <div class="overflow-hidden">
+                <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                  Yes. Every calculator—including SIP, GST, Age, BMI, and Unit Converters—is 100% free with unlimited calculations and zero account registration required.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+              <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                Is my personal or financial data stored on your servers?
+              </span>
+              <span class="icon-chevron-down w-4 h-4"></span>
+            </button>
+            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+              <div class="overflow-hidden">
+                <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                  No. All mathematical operations execute locally inside your browser using client-side JavaScript. None of your dates, financial figures, or health measurements are transmitted or logged.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+              <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                How accurate are the financial and unit conversion formulas?
+              </span>
+              <span class="icon-chevron-down w-4 h-4"></span> 
+            </button>
+            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+              <div class="overflow-hidden">
+                <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                  We use standard ISO conversion constants, leap-year-aware calendar arithmetic, and institutional compounding formulas with floating-point rounding safeguards for reliable results.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+              <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                Can I use Calculator Pro offline or on mobile devices?
+              </span>
+              <span class="icon-chevron-down w-4 h-4"></span>
+            </button>
+            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+              <div class="overflow-hidden">
+                <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                  Yes. Once loaded, each page functions smoothly on smartphones, tablets, and desktops without relying on external server round-trips for calculations.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+        </div>
+    </main>
+    <!-- Related Health Calculators (H2) -->
+    <section class="py-4 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Explore Related Calculators</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="bmi-calculator.html" class="p-5 rounded-2xl border border-slate-200 hover:border-indigo-500 hover:shadow-md transition-all group">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">BMI Calculator</span>
+                        <span class="icon icon-arrow-right text-xs text-slate-400 group-hover:text-indigo-600 transition-colors"></span>
+                    </div>
+                    <p class="text-xs text-slate-500">Check your Body Mass Index and healthy weight category.</p>
+                </a>
+                <a href="sgpa-to-cgpa-calculator.html" class="p-5 rounded-2xl border border-slate-200 hover:border-indigo-500 hover:shadow-md transition-all group">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">SGPA to CGPA
+                            Converter</span>
+                        <span class="icon icon-arrow-right text-xs text-slate-400 group-hover:text-indigo-600 transition-colors"></span>
+                    </div>
+                    <p class="text-xs text-slate-500">Convert semester grades into cumulative final CGPA.</p>
+                </a>
+                <a href="work-days-calculator.html" class="p-5 rounded-2xl border border-slate-200 hover:border-indigo-500 hover:shadow-md transition-all group">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">Work Days Calculator</span>
+                        <span class="icon icon-arrow-right text-xs text-slate-400 group-hover:text-indigo-600 transition-colors"></span>
+                    </div>
+                    <p class="text-xs text-slate-500">Count business days and exclude custom holidays easily.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-column Footer -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+    
+                <!-- Brand Column -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2 text-white font-bold text-lg">
+                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
+                        mathematical, and everyday conversion needs.
+                    </p>
+                </div>
+    
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Age &amp; Time</h3>
+                    <ul class="mt-3 space-y-2 text-sm">
+                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">GST Calculator</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">CGPA to
+                                Percentage</a></li>
+                        <li><a href="sgpa-to-cgpa-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">SGPA to
+                                CGPA</a></li>
+                        <li><a href="work-days-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Work Days
+                                Calculator</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Converter &amp; Financial</h3>
+                    <ul class="mt-3 space-y-2 text-sm">
+                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">GST Calculator</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">CGPA to
+                                Percentage</a></li>
+                        <li><a href="sgpa-to-cgpa-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">SGPA to
+                                CGPA</a></li>
+                        <li><a href="work-days-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Work Days
+                                Calculator</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 3: Tools & Resources -->
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Health &amp; Resources</h3>
+                    <ul class="mt-3 space-y-2 text-sm">
+                        <li><a href="age-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Age Calculator</a></li>
+                        <li><a href="time-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Time Calculator</a>
+                        </li>
+                        <li><a href="sip-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">SIP Financial
+                                Calculator</a></li>
+                        <li><a href="bmi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">BMI Health
+                                Calculator</a></li>
+                        <li><a href="percentage-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Percentage
+                                Calculator</a></li>
+                    </ul>
+                </div>
+    
+            </div>
+    
+            <!-- Bottom Copyright Bar -->
+            <div class="mt-10 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+                <p>&copy; <span id="current-year">2026</span> Calculator Pro. All rights reserved.</p>
+                <p>Built for speed, clarity, and everyday precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla JavaScript Application Logic -->
+   <script>
+        document.addEventListener('DOMContentLoaded', () => {
+                // 1. Dynamic Footer Year
+                const yearEl = document.getElementById('current-year');
+                if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+                // 2. Mobile Hamburger Menu Toggle
+                 const btn = document.getElementById('calc-mobile-menu-btn');
+            const menu = document.getElementById('calc-mobile-menu');
+            const menuIcon = document.getElementById('calc-menu-icon');
+            const closeIcon = document.getElementById('calc-close-icon');
+
+                if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+                    btn.setAttribute('aria-expanded', !isExpanded);
+                    menu.classList.toggle('hidden');
+                    menuIcon.classList.toggle('hidden');
+                    closeIcon.classList.toggle('hidden');
+                });
+            }
+            });
+        // State variables
+        let currentCurrency = 'USD';
+        let contribFrequency = 'monthly';
+        let calculatedSchedule = [];
+
+        // DOM Element references
+        const inputInitial = document.getElementById('initial-investment');
+        const sliderInitial = document.getElementById('slider-initial');
+        const inputContrib = document.getElementById('regular-contribution');
+        const sliderContrib = document.getElementById('slider-contribution');
+        const inputRate = document.getElementById('interest-rate');
+        const sliderRate = document.getElementById('slider-rate');
+        const inputTerm = document.getElementById('investment-term');
+        const sliderTerm = document.getElementById('slider-term');
+        const selectFreq = document.getElementById('compounding-frequency');
+        const inputInflation = document.getElementById('inflation-rate');
+
+        // Output DOM elements
+        const resFutureValue = document.getElementById('res-future-value');
+        const resRealValue = document.getElementById('res-real-value');
+        const resApy = document.getElementById('res-apy');
+        const resRule72 = document.getElementById('res-rule-72');
+        const resTotalPrincipal = document.getElementById('res-total-principal');
+        const resTotalInterest = document.getElementById('res-total-interest');
+        
+        const barPrincipal = document.getElementById('bar-principal');
+        const barInterest = document.getElementById('bar-interest');
+        const ratioPrincipalPct = document.getElementById('ratio-principal-pct');
+        const ratioInterestPct = document.getElementById('ratio-interest-pct');
+        const multiplierVal = document.getElementById('multiplier-val');
+        const termValText = document.getElementById('term-val-text');
+        const scheduleTbody = document.getElementById('schedule-tbody');
+
+        // Formula visualization output elements
+        const formulaA = document.getElementById('formula-val-A');
+        const formulaP = document.getElementById('formula-val-P');
+        const formulaR = document.getElementById('formula-val-r');
+        const formulaN = document.getElementById('formula-val-n');
+        const formulaT = document.getElementById('formula-val-t');
+
+        function formatMoney(amount) {
+            const symbol = currentCurrency === 'USD' ? '$' : '₹';
+            const formatted = new Intl.NumberFormat(currentCurrency === 'USD' ? 'en-US' : 'en-IN', {
+                maximumFractionDigits: 0
+            }).format(Math.round(amount));
+            return symbol + formatted;
+        }
+
+        function setCurrency(curr) {
+            currentCurrency = curr;
+            document.querySelectorAll('.currency-symbol').forEach(el => {
+                el.textContent = curr === 'USD' ? '$' : '₹';
+            });
+
+            const usdBtn = document.getElementById('curr-usd');
+            const inrBtn = document.getElementById('curr-inr');
+
+            if (curr === 'USD') {
+                usdBtn.className = 'curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all bg-white text-brand-600 shadow-sm';
+                inrBtn.className = 'curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900';
+            } else {
+                inrBtn.className = 'curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all bg-white text-brand-600 shadow-sm';
+                usdBtn.className = 'curr-btn px-3 py-1 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900';
+            }
+
+            calculateCompoundInterest();
+        }
+
+        function setContribFreq(freq) {
+            contribFrequency = freq;
+            const mBtn = document.getElementById('contrib-monthly');
+            const aBtn = document.getElementById('contrib-annual');
+
+            if (freq === 'monthly') {
+                mBtn.className = 'contrib-freq-btn px-2.5 py-0.5 rounded-md bg-white text-brand-600 font-bold shadow-xs';
+                aBtn.className = 'contrib-freq-btn px-2.5 py-0.5 rounded-md text-slate-600';
+            } else {
+                aBtn.className = 'contrib-freq-btn px-2.5 py-0.5 rounded-md bg-white text-brand-600 font-bold shadow-xs';
+                mBtn.className = 'contrib-freq-btn px-2.5 py-0.5 rounded-md text-slate-600';
+            }
+
+            calculateCompoundInterest();
+        }
+
+        function resetCalculator() {
+            inputInitial.value = 10000;
+            sliderInitial.value = 10000;
+            inputContrib.value = 500;
+            sliderContrib.value = 500;
+            inputRate.value = 8;
+            sliderRate.value = 8;
+            inputTerm.value = 10;
+            sliderTerm.value = 10;
+            selectFreq.value = '12';
+            inputInflation.value = 2.5;
+            setContribFreq('monthly');
+            setCurrency('USD');
+        }
+
+        function bindInputSlider(input, slider) {
+            input.addEventListener('input', () => {
+                slider.value = input.value;
+                calculateCompoundInterest();
+            });
+            slider.addEventListener('input', () => {
+                input.value = slider.value;
+                calculateCompoundInterest();
+            });
+        }
+
+        bindInputSlider(inputInitial, sliderInitial);
+        bindInputSlider(inputContrib, sliderContrib);
+        bindInputSlider(inputRate, sliderRate);
+        bindInputSlider(inputTerm, sliderTerm);
+        selectFreq.addEventListener('change', calculateCompoundInterest);
+        inputInflation.addEventListener('input', calculateCompoundInterest);
+
+        function calculateCompoundInterest() {
+            const P = Math.max(0, parseFloat(inputInitial.value) || 0);
+            const PMT = Math.max(0, parseFloat(inputContrib.value) || 0);
+            const rPercent = Math.max(0, parseFloat(inputRate.value) || 0);
+            const r = rPercent / 100;
+            const t = Math.max(1, Math.min(100, parseInt(inputTerm.value) || 1));
+            const n = parseInt(selectFreq.value) || 12;
+            const inflationRate = Math.max(0, parseFloat(inputInflation.value) || 0) / 100;
+
+            const isMonthlyContrib = contribFrequency === 'monthly';
+
+            calculatedSchedule = [];
+            let currentBalance = P;
+            let totalInvested = P;
+            let totalInterestCumulative = 0;
+
+            for (let year = 1; year <= t; year++) {
+                let yearStartBalance = currentBalance;
+                let yearDeposits = 0;
+
+                for (let period = 1; period <= n; period++) {
+                    if (isMonthlyContrib) {
+                        const pmtPerPeriod = PMT * (12 / n);
+                        currentBalance += pmtPerPeriod;
+                        yearDeposits += pmtPerPeriod;
+                    } else if (period === 1) {
+                        currentBalance += PMT;
+                        yearDeposits += PMT;
+                    }
+
+                    const ratePerPeriod = r / n;
+                    currentBalance += currentBalance * ratePerPeriod;
+                }
+
+                totalInvested += yearDeposits;
+                const yearInterest = currentBalance - yearStartBalance - yearDeposits;
+                totalInterestCumulative += yearInterest;
+
+                calculatedSchedule.push({
+                    year: year,
+                    deposits: yearDeposits,
+                    totalInvested: totalInvested,
+                    interestEarned: totalInterestCumulative,
+                    endBalance: currentBalance
+                });
+            }
+
+            const finalFutureValue = currentBalance;
+            const finalPrincipalInvested = totalInvested;
+            const finalTotalInterest = Math.max(0, finalFutureValue - finalPrincipalInvested);
+
+            // APY, Inflation-Adjusted Real Value & Rule of 72
+            const apy = (Math.pow(1 + r / n, n) - 1) * 100;
+            const realValue = finalFutureValue / Math.pow(1 + inflationRate, t);
+            const rule72 = rPercent > 0 ? (72 / rPercent).toFixed(1) + ' Yrs' : '—';
+
+            // Update UI Outputs
+            resFutureValue.textContent = formatMoney(finalFutureValue);
+            resRealValue.textContent = formatMoney(realValue);
+            resApy.textContent = `${apy.toFixed(2)}%`;
+            resRule72.textContent = rule72;
+            resTotalPrincipal.textContent = formatMoney(finalPrincipalInvested);
+            resTotalInterest.textContent = formatMoney(finalTotalInterest);
+
+            // Update Visual Progress Bar Ratios
+            const totalRatioSum = finalFutureValue > 0 ? finalFutureValue : 1;
+            const principalPct = Math.min(100, Math.max(0, (finalPrincipalInvested / totalRatioSum) * 100));
+            const interestPct = Math.min(100, Math.max(0, (finalTotalInterest / totalRatioSum) * 100));
+
+            barPrincipal.style.width = `${principalPct}%`;
+            barInterest.style.width = `${interestPct}%`;
+            ratioPrincipalPct.textContent = `${Math.round(principalPct)}%`;
+            ratioInterestPct.textContent = `${Math.round(interestPct)}%`;
+
+            const mult = finalPrincipalInvested > 0 ? (finalFutureValue / finalPrincipalInvested).toFixed(2) : '1.00';
+            multiplierVal.textContent = `${mult}x`;
+            termValText.textContent = t;
+
+            // Update Interactive Formula Cards
+            formulaA.textContent = formatMoney(finalFutureValue);
+            formulaP.textContent = formatMoney(P);
+            formulaR.textContent = `${r.toFixed(3)} (${(r * 100).toFixed(1)}%)`;
+            formulaN.textContent = n;
+            formulaT.textContent = `${t} Yrs`;
+
+            renderScheduleTable();
+        }
+
+        function renderScheduleTable() {
+            const fragment = document.createDocumentFragment();
+            calculatedSchedule.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 transition-colors';
+                tr.innerHTML = `
+                    <td class="py-3 px-4 font-bold text-slate-900">Year ${row.year}</td>
+                    <td class="py-3 px-4 text-slate-600">${formatMoney(row.deposits)}</td>
+                    <td class="py-3 px-4 text-slate-700">${formatMoney(row.totalInvested)}</td>
+                    <td class="py-3 px-4 text-emerald-600 font-semibold">+${formatMoney(row.interestEarned)}</td>
+                    <td class="py-3 px-4 text-right font-bold text-brand-700">${formatMoney(row.endBalance)}</td>
+                `;
+                fragment.appendChild(tr);
+            });
+            scheduleTbody.innerHTML = '';
+            scheduleTbody.appendChild(fragment);
+        }
+
+        // Export Schedule to CSV
+        document.getElementById('btn-export-csv').addEventListener('click', () => {
+            if (!calculatedSchedule.length) return;
+
+            let csvContent = "Year,Annual Deposits,Total Principal Invested,Total Interest Earned,Ending Balance\n";
+            calculatedSchedule.forEach(row => {
+                csvContent += `${row.year},${row.deposits.toFixed(2)},${row.totalInvested.toFixed(2)},${row.interestEarned.toFixed(2)},${row.endBalance.toFixed(2)}\n`;
+            });
+
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.setAttribute("href", url);
+            link.setAttribute("download", "compound_interest_schedule.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        });
+    
+    document.querySelectorAll('.faq-btn').forEach((faqBtn) => {
+            faqBtn.addEventListener('click', () => {
+                const isOpen = faqBtn.getAttribute('aria-expanded') === 'true';
+                const panel = faqBtn.nextElementSibling;
+                const icon = faqBtn.querySelector('.icon-chevron-down');
+
+                faqBtn.setAttribute('aria-expanded', !isOpen);
+                panel.classList.toggle('grid-rows-[0fr]', isOpen);
+                panel.classList.toggle('grid-rows-[1fr]', !isOpen);
+                if (icon) icon.classList.toggle('rotate-180', !isOpen);
+            });
+            
+        });
+
+        
+    </script>
+
+    <script src="js/faq.js"></script>
+</body>
+</html>
