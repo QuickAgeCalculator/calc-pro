@@ -613,15 +613,15 @@
             const json = JSON.stringify(object);
 
             try {
-              const response = await fetch('https://web3forms.com', {
+              const response = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
                 headers: {
                   'Content-Type': 'application/json',
                   'Accept': 'application/json'
                 },
-                body: json
+                body: JSON.stringify(payload)
               });
-
+              
               const result = await response.json();
 
               if (response.status === 200) {
