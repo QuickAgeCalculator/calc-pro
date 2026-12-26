@@ -26,57 +26,110 @@
     
 
     <!-- Structured Data: WebApplication & FAQPage Schema -->
+    <!-- Structured Data: WebApplication & FAQPage Schema -->
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "WebApplication",
-              "name": "Waist to Hip Ratio Calculator Pro",
-              "url": "https://calculatorpro.com/health/waist-to-hip-ratio-calculator",
-              "applicationCategory": "HealthApplication",
-              "operatingSystem": "All",
-              "description": "Calculate your Waist to Hip Ratio (WHR), body shape classification (Apple vs Pear), and WHO metabolic health risk level online."
-            },
-            {
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What is a good Waist to Hip Ratio for women?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "According to World Health Organization (WHO) cut-offs, an ideal Waist to Hip Ratio for women is 0.80 or lower. Ratios between 0.81 and 0.85 indicate moderate risk, while a ratio above 0.85 represents high health risk."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What is an ideal Waist to Hip Ratio for men?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "For men, an ideal WHR is 0.90 or lower. Ratios between 0.91 and 0.95 carry moderate risk, while a WHR greater than 0.96 indicates central obesity and elevated risk."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does WHR predict cardiovascular risk?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Abdominal fat surrounds internal organs and releases inflammatory fatty acids directly into the bloodstream, increasing blood pressure, arterial stiffness, and heart disease risks."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can you spot-reduce waist fat?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Spot-reduction is a myth. However, visceral abdominal fat is metabolically active and tends to burn faster than subcutaneous fat when you maintain a calorie deficit and consistent exercise routine."
-                  }
-                }
-              ]
-            }
-          ]
-        }
+    		{
+    		"@context": "https://schema.org",
+    		"@type": "FAQPage",
+    		"mainEntity": [
+    			{
+    				"@type": "Question",
+    				"name": "What is a good Waist to Hip Ratio for women according to WHO guidelines?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "According to World Health Organization (WHO) cut-offs, a healthy, low-risk Waist to Hip Ratio for adult women is 0.80 or lower. Ratios from 0.81 to 0.85 indicate moderate metabolic risk, while a ratio above 0.85 signals high risk from abdominal fat distribution."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "What is an ideal Waist to Hip Ratio for men, and how are the cut-offs set?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "For adult men, WHO guidelines define an ideal, low-risk Waist to Hip Ratio as 0.90 or lower. Ratios between 0.91 and 0.95 carry moderate health risk, and any score above 0.95 indicates central obesity and substantially elevated cardiometabolic risk."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "How does Waist to Hip Ratio predict cardiovascular and metabolic risk?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "An elevated WHR reflects excess visceral fat packed around internal abdominal organs. This tissue releases inflammatory cytokines and free fatty acids into the bloodstream, promoting insulin resistance, high blood pressure, elevated LDL cholesterol, Type 2 diabetes, and heart disease."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "What is the difference between Apple and Pear body shapes in WHR?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "An Apple shape (android distribution, higher WHR) stores more visceral fat around the midsection, which carries greater cardiometabolic risk. A Pear shape (gynoid distribution, lower WHR) stores subcutaneous fat around the hips and thighs, which is linked to lower health risk."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "What is the Waist to Hip Ratio formula, and do I need matching units?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "The formula is WHR = Waist Circumference ÷ Hip Circumference, and both values must share the same unit (cm or inches). For example, 28 in ÷ 36 in = 0.78; switching between Inches and Centimeters converts both sliders automatically using 2.54 cm per inch."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "Can you spot-reduce waist fat, or how do you lower WHR naturally?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "Spot-reduction is a myth, so you cannot target waist fat alone with ab exercises. However, visceral fat responds well to a sustainable calorie deficit, soluble fiber, lean protein, 150 minutes of weekly cardio or HIIT, strength training, and 7–8 hours of sleep."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "How does Waist to Hip Ratio compare to Waist-to-Height Ratio and BMI?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "BMI measures total weight relative to height and cannot separate muscle from fat. WHR directly tracks abdominal fat distribution, while pairing it with Waist-to-Height Ratio (ideally below 0.50) gives a fuller picture of central obesity and heart risk."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "How do healthy WHR ranges shift with age or menopause?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "WHO baseline cut-offs apply to general adults, but hormonal shifts—such as post-menopausal estrogen decline—and gradual gluteal muscle loss (sarcopenia) can raise WHR after age 50. Reference ranges shift modestly upward for adults aged 50–59 and 60+."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "Is Waist to Hip Ratio accurate during pregnancy, for teens, or for athletes?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "No. Standard WHR thresholds are not reliable during pregnancy, for individuals under 18, or in cases of severe abdominal bloating or ascites. Very short stature (under 5 feet) or heavily developed glutes in strength athletes can also skew results."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "How often should I measure my waist and hips to track progress?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "Measuring once every two to four weeks under consistent conditions gives the clearest trend without day-to-day bloating noise. Use a non-stretchable tape parallel to the floor over bare skin or thin clothing, and read it after a normal exhale."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "Are my measurements stored online, and can I print my WHR results?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "No personal data is stored or sent to a server—all calculations run privately inside your browser with no account required. Click Print WHR Report to save or print a summary, or use Share Tool to copy the page link."
+    				}
+    			},
+    			{
+    				"@type": "Question",
+    				"name": "Do WHO WHR cut-offs account for South Asian or Indian body composition?",
+    				"acceptedAnswer": {
+    					"@type": "Answer",
+    					"text": "This calculator applies standard global WHO adult thresholds (0.80/0.85 for women and 0.90/0.95 for men) rather than region-specific cut-offs. Because cardiometabolic risk can vary by ethnicity, discuss your waist circumference and WHR results with a qualified physician."
+    				}
+    			}
+    		]
+    	}
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
@@ -321,18 +374,19 @@
                     <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
-                    WHO 2026 Standards
+                    Based on WHO Guidelines
                 </div>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
                     Waist to Hip Ratio <span class="text-brand-600">Calculator</span>
                 </h1>
                 <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
                     Use our free <strong class="text-slate-900 font-semibold">Waist to Hip Ratio Calculator</strong> to
-                    instantly evaluate your body fat distribution, calculate waist to hip ratio accuracy, and determine
-                    your WHO health risk level (Apple shape vs Pear shape).
+                    instantly evaluate your body fat distribution, check your WHR score in inches or centimeters, and
+                    determine your WHO health risk level (Apple shape vs. Pear shape).
                 </p>
             </div>
         </section>
+
 
         <!-- CALCULATOR TOOL SECTION (LOCKED 2-COLUMN OUTER SHELL) -->
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
@@ -502,80 +556,79 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
             <!-- B. How to Use the Waist to Hip Ratio Calculator -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                <header class="space-y-2">
+                    <h2 id="how-to-use" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         How to Use the Waist to Hip Ratio Calculator
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
                         Follow these five steps to calculate your Waist to Hip Ratio and check your WHO metabolic health category.
                     </p>
-                </div>
+                </header>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <li class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
                         <div>
                             <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center mb-3">1</span>
                             <h3 class="font-bold text-slate-800 text-sm mb-1">Measure Waist</h3>
-                            <p class="text-xs text-slate-600">Measure your waist at the narrowest point (usually just above
-                                belly button).</p>
+                            <p class="text-xs text-slate-600">Measure your waist at the narrowest point—typically just above your belly button and midway between your lowest rib and hip bone.</p>
                         </div>
-                    </div>
-                    
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                    </li>
+            
+                    <li class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
                         <div>
                             <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center mb-3">2</span>
                             <h3 class="font-bold text-slate-800 text-sm mb-1">Measure Hips</h3>
                             <p class="text-xs text-slate-600">Measure your hips at the widest point around your buttocks.</p>
                         </div>
-                    </div>
-                    
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                    </li>
+            
+                    <li class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
                         <div>
                             <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center mb-3">3</span>
                             <h3 class="font-bold text-slate-800 text-sm mb-1">Enter Values</h3>
                             <p class="text-xs text-slate-600">Input both measurements in the calculator input fields above.</p>
                         </div>
-                    </div>
-                    
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                    </li>
+            
+                    <li class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
                         <div>
                             <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center mb-3">4</span>
                             <h3 class="font-bold text-slate-800 text-sm mb-1">Select Unit &amp; Gender</h3>
                             <p class="text-xs text-slate-600">Toggle between cm or inches and choose biological sex for WHO
                                 accuracy.</p>
                         </div>
-                    </div>
-                    
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                    </li>
+            
+                    <li class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
                         <div>
                             <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center mb-3">5</span>
-                            <h3 class="font-bold text-slate-800 text-sm mb-1">Get Result</h3>
-                            <p class="text-xs text-slate-600">Click Calculate to view your WHR value, health risk category, and
-                                guidance.</p>
+                            <h3 class="font-bold text-slate-800 text-sm mb-1">Review Your WHR &amp; Risk Level</h3>
+                            <p class="text-xs text-slate-600">View your WHR score, body shape classification, and WHO health risk gauge updated automatically in real time.</p>
                         </div>
-                    </div>
-                </div>
+                    </li>
+                </ol>
             </section>
+
             
             <!-- Educational Content: What is Waist-to-Hip Ratio (WHR)? -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-3">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is Waist-to-Hip Ratio (WHR)?</h2>
+                <header class="space-y-3">
+                    <h2 id="what-is-whr" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is Waist-to-Hip Ratio (WHR) and How Is It Calculated?</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        The <strong class="text-slate-900 font-semibold">Waist to Hip Ratio (WHR)</strong> is a quick, reliable health indicator that measures the proportion
-                        of fat stored around your waist relative to your hips. While traditional weight scales only show total body
-                        weight, calculating your waist to hip ratio reveals your overall <em class="text-slate-800">body fat distribution</em> and identifies
-                        central or abdominal obesity.
+                        The <strong class="text-slate-900 font-semibold">Waist-to-Hip Ratio (WHR)</strong> is a clinical anthropometric measurement that compares the circumference of your waist to that of your hips. Unlike a standard scale or <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>—which measures overall body mass—calculating your waist to hip ratio reveals your <em class="text-slate-800">body fat distribution</em> and helps identify central or <strong class="text-slate-900 font-semibold">abdominal obesity</strong>.
                     </p>
-                </div>
+                </header>
             
-                <div class="bg-brand-50 rounded-xl p-4 border border-brand-100 text-center space-y-1">
-                    <span class="text-xs font-bold uppercase tracking-wider text-brand-700 block">Mathematical Formula</span>
+                <figure class="bg-brand-50 rounded-xl p-4 border border-brand-100 text-center space-y-1" role="group" aria-label="Waist to Hip Ratio Formula">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-brand-700 block">Waist to Hip Ratio Formula &amp; Example</h3>
                     <div class="text-lg sm:text-2xl font-extrabold text-brand-950 font-mono">
                         WHR = Waist Circumference ÷ Hip Circumference
                     </div>
-                    <p class="text-xs text-brand-700">Both measurements must be in the same unit (cm or inches).</p>
-                </div>
+                    <p class="text-xs text-brand-700">Both measurements must use the same unit (cm or inches—convert units anytime with our <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Unit Converter</a>).</p>
+                    <p class="text-xs text-slate-700 pt-1">
+                        <strong class="text-slate-900 font-semibold">Example Calculation:</strong> If a woman has a waist circumference of 28 inches (71 cm) and a hip circumference of 36 inches (91.4 cm), her WHR is 28 &divide; 36 = <strong class="text-slate-900 font-semibold">0.78</strong>, placing her in the low-risk (Pear shape) category.
+                    </p>
+                </figure>
             
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <!-- Apple Shape -->
@@ -586,12 +639,10 @@
                                     <path d="M224 112c-8.8 0-16-7.2-16-16V80c0-44.2 35.8-80 80-80h16c8.8 0 16 7.2 16 16v16c0 44.2-35.8 80-80 80zM0 288c0-76.3 35.7-160 112-160c27.3 0 59.7 10.3 82.7 19.3c18.8 7.3 39.9 7.3 58.7 0c22.9-8.9 55.4-19.3 82.7-19.3c76.3 0 112 83.7 112 160c0 128-80 224-160 224c-16.5 0-38.1-6.6-51.5-11.3c-8.1-2.8-16.9-2.8-25 0c-13.4 4.7-35 11.3-51.5 11.3C80 512 0 416 0 288" />
                                 </svg>
                             </div>
-                            <h3 class="text-base font-bold text-slate-900">Apple Body Shape (Android Fat)</h3>
+                            <h3 class="text-base font-bold text-slate-900">Apple Body Shape (Android Fat Distribution)</h3>
                         </div>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Carrying more weight around the abdomen (visceral fat stored around vital organs) results in an "apple"
-                            shape. This distribution carries higher risks for cardiovascular conditions, hypertension, and Type 2
-                            diabetes.
+                            Storing excess weight around the midsection (<strong class="text-slate-800">visceral fat</strong> surrounding internal organs) creates an "apple" body shape (higher WHR). According to <a href="https://who.int" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">WHO Waist Circumference &amp; WHR Guidelines</a>, elevated abdominal fat increases risks for cardiovascular disease, hypertension, and Type 2 diabetes.
                         </p>
                     </div>
             
@@ -603,67 +654,69 @@
                                     <path d="M128 176a128 128 0 1 1 256 0a128 128 0 1 1-256 0M391.8 64C359.5 24.9 310.7 0 256 0S152.5 24.9 120.2 64H64C28.7 64 0 92.7 0 128v320c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V128c0-35.3-28.7-64-64-64zM296 224c0-10.6-4.1-20.2-10.9-27.4l33.6-78.3c3.5-8.1-.3-17.5-8.4-21s-17.5.3-21 8.4L255.7 184c-22 .1-39.7 18-39.7 40c0 22.1 17.9 40 40 40s40-17.9 40-40" />
                                 </svg>
                             </div>
-                            <h3 class="text-base font-bold text-slate-900">Pear Body Shape (Gynoid Fat)</h3>
+                            <h3 class="text-base font-bold text-slate-900">Pear Body Shape (Gynoid Fat Distribution)</h3>
                         </div>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Carrying weight around hips and thighs (subcutaneous fat) results in a "pear" shape. Subcutaneous fat is
-                            less metabolically active and associated with significantly lower health risks compared to visceral fat.
+                            Carrying weight primarily around the hips, glutes, and thighs (<strong class="text-slate-800">subcutaneous fat</strong>) results in a "pear" body shape (lower WHR). Subcutaneous fat beneath the skin is less metabolically active and is linked to significantly lower cardiometabolic risks than visceral abdominal fat.
                         </p>
                     </div>
                 </div>
             </section>
+
+
             
             <!-- Official WHO Guideline Chart -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                <header class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
                     <div class="space-y-1">
-                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                            Ideal Waist to Hip Ratio Chart for Men and Women
+                        <h2 id="whr-chart" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                            Normal &amp; Ideal Waist to Hip Ratio Chart for Men and Women (WHO)
                         </h2>
                         <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                            Standardized risk cut-offs for abdominal fat distribution across biological sex.
+                            Standardized <strong class="font-bold text-slate-900">World Health Organization (WHO)</strong> metabolic health risk cut-offs for abdominal fat distribution in adult women and men.
                         </p>
                     </div>
                     <span class="px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold shrink-0">
                         Based on WHO Guidelines
                     </span>
-                </div>
+                </header>
             
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">World Health Organization (WHO) Normal and Ideal Waist to Hip Ratio Health Risk Chart for Women and Men</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th scope="col" class="p-3 rounded-l-xl">Gender</th>
-                                <th scope="col" class="p-3 text-emerald-700">Low Risk (Ideal)</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Biological Sex</th>
+                                <th scope="col" class="p-3 text-emerald-700">Low Risk (Ideal / Pear)</th>
                                 <th scope="col" class="p-3 text-amber-600">Moderate Risk</th>
-                                <th scope="col" class="p-3 rounded-r-xl text-rose-700">High Risk</th>
+                                <th scope="col" class="p-3 rounded-r-xl text-rose-700">High Risk (Apple)</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">
+                                <th scope="row" class="p-3 font-bold text-slate-900">
                                     <span class="inline-flex items-center gap-2">
                                         <svg class="w-4 h-4 fill-current text-rose-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                             <path d="M80 176a112 112 0 1 1 224 0a112 112 0 1 1-224 0m144 173.1c81.9-15 144-86.8 144-173.1C368 78.8 289.2 0 192 0S16 78.8 16 176c0 86.3 62.1 158.1 144 173.1V384h-32c-17.7 0-32 14.3-32 32s14.3 32 32 32h32v32c0 17.7 14.3 32 32 32s32-14.3 32-32v-32h32c17.7 0 32-14.3 32-32s-14.3-32-32-32h-32z" />
                                         </svg>
-                                        <span>Women</span>
+                                        <span>Women (Adult Female)</span>
                                     </span>
-                                </td>
-                                <td class="p-3 font-bold text-emerald-700">&lt; 0.80</td>
-                                <td class="p-3 font-semibold text-slate-800">0.80 – 0.85</td>
+                                </th>
+                                <td class="p-3 font-bold text-emerald-700">&le; 0.80</td>
+                                <td class="p-3 font-semibold text-slate-800">0.81 – 0.85</td>
                                 <td class="p-3 font-bold text-rose-700">&gt; 0.85</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">
+                                <th scope="row" class="p-3 font-bold text-slate-900">
                                     <span class="inline-flex items-center gap-2">
                                         <svg class="w-4 h-4 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                             <path d="M289.8 46.8c3.7-9 12.5-14.8 22.2-14.8h112c13.3 0 24 10.7 24 24v112c0 9.7-5.8 18.5-14.8 22.2s-19.3 1.7-26.2-5.2l-33.4-33.4l-52.6 52.6c19.5 28.4 31 62.7 31 99.8c0 97.2-78.8 176-176 176S0 401.2 0 304s78.8-176 176-176c37 0 71.4 11.4 99.8 31l52.6-52.6L295 73c-6.9-6.9-8.9-17.2-5.2-26.2M176 416a112 112 0 1 0 0-224a112 112 0 1 0 0 224" />
                                         </svg>
-                                        <span>Men</span>
+                                        <span>Men (Adult Male)</span>
                                     </span>
-                                </td>
-                                <td class="p-3 font-bold text-emerald-700">&lt; 0.90</td>
-                                <td class="p-3 font-semibold text-slate-800">0.90 – 0.95</td>
+                                </th>
+                                <td class="p-3 font-bold text-emerald-700">&le; 0.90</td>
+                                <td class="p-3 font-semibold text-slate-800">0.91 – 0.95</td>
                                 <td class="p-3 font-bold text-rose-700">&gt; 0.95</td>
                             </tr>
                         </tbody>
@@ -671,147 +724,240 @@
                 </div>
             
                 <p class="text-xs text-slate-500">
-                    * Note: Based on WHO standard cutoff points for Waist Circumference and Waist-Hip Ratio in clinical evaluation.
+                    * Note: Cutoff thresholds are adapted from the <a href="https://who.int" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">World Health Organization (WHO)</a> consultation on waist circumference and waist–hip ratio for adults. Values at or below 0.80 (women) and 0.90 (men) are generally classified as low risk, while ratios exceeding 0.85 (women) and 0.95 (men) indicate substantially increased cardiometabolic risk. For a broader body composition check, combine your WHR score with our <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>. These thresholds are not intended for pregnant women or individuals under 18.
                 </p>
             </section>
+
+
             
             <!-- Step-by-Step Measurement Guide -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Measure Your Waist and Hips Accurately</h2>
+                <header class="space-y-2">
+                    <h2 id="how-to-measure" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Measure Waist and Hip Circumference Accurately</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Consistent tape placement and posture ensure reliable waist and hip circumference readings.
+                        Consistent measuring tape placement, level alignment, and relaxed posture ensure reliable <strong class="font-bold text-slate-900">waist and hip circumference</strong> readings for your <strong class="font-bold text-slate-900">Waist to Hip Ratio (WHR)</strong> calculation.
                     </p>
-                </div>
+                </header>
             
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <!-- Instructions Column -->
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
-                        <h3 class="text-base font-bold text-slate-900">Step-by-Step Instructions</h3>
-                        <ul class="space-y-3">
+                        <h3 class="text-base font-bold text-slate-900">Step-by-Step Measurement Instructions</h3>
+                        <ol class="space-y-3">
                             <li class="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
                                 <span class="shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-xs">1</span>
-                                <span><strong class="text-slate-900">Use a soft measuring tape:</strong> Select a non-stretchable, flexible measuring tape method for exact precision.</span>
+                                <span><strong class="text-slate-900">Prepare a flexible measuring tape:</strong> Select a non-stretchable cloth or fiberglass tape measure and stand upright in front of a mirror over bare skin or thin, form-fitting clothing.</span>
                             </li>
                             <li class="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
                                 <span class="shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-xs">2</span>
-                                <span><strong class="text-slate-900">Measure Waist Circumference:</strong> Locate the narrowest point of your torso (typically right above your navel). Relax and measure right after exhaling naturally.</span>
+                                <span><strong class="text-slate-900">Measure your natural waist circumference:</strong> Locate the narrowest part of your torso—midway between your lowest rib and the top of your hip bone (iliac crest, just above the belly button)—and record the reading right after a normal exhale, following <a href="https://nih.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">National Heart, Lung, and Blood Institute (NHLBI)</a> waist measurement guidelines.</span>
                             </li>
                             <li class="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
                                 <span class="shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-xs">3</span>
-                                <span><strong class="text-slate-900">Measure Hip Circumference:</strong> Stand with feet close together and measure around the maximum circumference of your buttocks.</span>
+                                <span><strong class="text-slate-900">Measure your hip circumference:</strong> Stand with your feet together and wrap the tape parallel to the floor around the widest part of your buttocks (maximum hip circumference) without compressing soft tissue.</span>
                             </li>
-                        </ul>
+                            <li class="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
+                                <span class="shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-xs">4</span>
+                                <span><strong class="text-slate-900">Divide waist by hip in matching units:</strong> Divide your waist measurement by your hip measurement using the same unit (inches or centimeters—or switch units easily with our <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-indigo-700">Unit Converter</a>) to compute your WHR score.</span>
+                            </li>
+                        </ol>
                     </div>
             
                     <!-- Common Mistakes Column -->
                     <div class="bg-rose-50 rounded-xl p-4 border border-rose-200 space-y-3">
-                        <h3 class="text-base font-bold text-rose-700">Common Mistakes to Avoid</h3>
+                        <h3 class="text-base font-bold text-rose-700">Common Measurement Mistakes to Avoid</h3>
                         <ul class="list-disc list-inside text-xs leading-relaxed text-slate-700 space-y-1.5">
-                            <li>Pulling the measuring tape too tight around skin.</li>
-                            <li>Measuring over heavy, bulky clothing instead of bare skin.</li>
-                            <li>Sucking in your stomach while taking waist readings.</li>
-                            <li>Keeping the tape uneven or tilted across hips.</li>
+                            <li><strong class="text-slate-900">Pulling the tape too tight:</strong> Compressing the skin artificially lowers your circumference and skews your WHR score.</li>
+                            <li><strong class="text-slate-900">Measuring over bulky clothing:</strong> Thick fabrics add extra centimeters or inches to both waist and hip readings.</li>
+                            <li><strong class="text-slate-900">Holding your breath or sucking in:</strong> Always relax your abdominal muscles and measure at the end of a normal breath out.</li>
+                            <li><strong class="text-slate-900">Tilting the measuring tape:</strong> Keep the tape completely horizontal and parallel to the floor around both waist and hips.</li>
                         </ul>
                     </div>
                 </div>
             </section>
+
+
             
             <!-- Health Risks & Natural Improvement Strategies -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <section class="bg-emerald-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Health Risks of High WHR</h2>
+                    <header class="space-y-2">
+                        <h2 id="whr-health-risks" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Health Risks of a High Waist to Hip Ratio</h2>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            An elevated <strong class="font-bold text-slate-900">Waist to Hip Ratio (WHR)</strong> signals excess <strong class="font-bold text-slate-900">visceral adipose tissue</strong> stored deep around abdominal organs, which actively releases inflammatory cytokines and free fatty acids, as documented by <a href="https://cdc.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">CDC Healthy Weight Assessment Guidelines</a>.
+                        </p>
+                    </header>
                     <div class="space-y-3">
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Cardiovascular Risk</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">High waist circumference to hip ratio indicates visceral fat that contributes directly to arterial plaque buildup and high blood pressure.</p>
+                            <h3 class="text-base font-bold text-slate-900">Cardiovascular Disease &amp; Hypertension Risk</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">A high waist-to-hip ratio (&gt;0.85 for women, &gt;0.95 for men) reflects excess visceral fat that contributes directly to arterial plaque buildup, elevated LDL cholesterol, and high blood pressure.</p>
                         </div>
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Metabolic Risk &amp; Diabetes</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Elevated abdominal fat causes insulin resistance, vastly increasing the likelihood of Type 2 diabetes and metabolic syndrome.</p>
+                            <h3 class="text-base font-bold text-slate-900">Metabolic Syndrome &amp; Type 2 Diabetes</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Excess abdominal fat promotes systemic insulin resistance, significantly increasing the likelihood of developing Type 2 diabetes, fatty liver, and metabolic syndrome.</p>
                         </div>
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Hormonal Imbalances</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Visceral adiposity interferes with hormone signaling, triggering chronic low-grade inflammation throughout the body.</p>
+                            <h3 class="text-base font-bold text-slate-900">Hormonal &amp; Endocrine Imbalances</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Visceral adiposity disrupts normal endocrine hormone signaling (including insulin, leptin, and cortisol), triggering chronic low-grade inflammation across the body.</p>
                         </div>
                     </div>
                 </section>
             
                 <section class="bg-rose-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Lower Your WHR Naturally</h2>
+                    <header class="space-y-2">
+                        <h2 id="lower-whr-naturally" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Lower Your Waist to Hip Ratio Naturally</h2>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            Improving your waist-to-hip ratio requires reducing deep abdominal visceral fat through sustainable nutrition, consistent physical activity, and restorative recovery—while tracking overall weight trends with our <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>.
+                        </p>
+                    </header>
                     <div class="space-y-3">
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Nutrition &amp; Diet Strategy</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Focus on whole foods, high fiber, lean proteins, and eliminate refined sugars to target deep visceral fat stores.</p>
+                            <h3 class="text-base font-bold text-slate-900">Balanced Nutrition &amp; Calorie Deficit</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Prioritize whole foods, soluble fiber (vegetables, legumes, oats), lean proteins, and healthy unsaturated fats while cutting added sugars and refined carbohydrates to shrink visceral fat stores.</p>
                         </div>
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Physical Exercise &amp; Strength Training</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Combine High-Intensity Interval Training (HIIT) with core strength training to elevate calorie burn and tone core muscles.</p>
+                            <h3 class="text-base font-bold text-slate-900">Aerobic Exercise &amp; Strength Training</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Combine at least 150 minutes of weekly moderate cardio or High-Intensity Interval Training (HIIT) with full-body resistance training to boost metabolic rate and improve insulin sensitivity.</p>
                         </div>
                         <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Lifestyle &amp; Rest Recovery</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Lower stress levels and cortisol by prioritizing 7-8 hours of quality sleep every night.</p>
+                            <h3 class="text-base font-bold text-slate-900">Sleep Quality &amp; Cortisol Stress Control</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Manage chronic stress and cortisol spikes by getting 7–8 hours of consistent, quality sleep every night, which helps prevent central abdominal fat accumulation.</p>
                         </div>
                     </div>
                 </section>
             </div>
+
+
             
             <!-- WHR vs BMI Comparison -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Waist to Hip Ratio vs BMI – Which is Better?</h2>
+                <header class="space-y-2">
+                    <h2 id="whr-vs-bmi" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Waist to Hip Ratio vs. BMI: Which Health Metric Is More Accurate?</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        While <strong class="text-slate-900 font-semibold">Body Mass Index (BMI)</strong> evaluates your weight relative to height, it fails to differentiate
-                        between muscular mass and fat mass. A bodybuilder might be classified as "overweight" under BMI despite having
-                        minimal fat. In contrast, calculating your <strong class="text-slate-900 font-semibold">Waist to Hip Ratio</strong> specifically targets fat
-                        distribution around vital organs, making WHR a far more accurate health predictor for cardiovascular and
-                        metabolic conditions.
+                        While <strong class="text-slate-900 font-semibold">Body Mass Index (BMI)</strong>—which you can check with our <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>—evaluates total body weight relative to height, it cannot distinguish between lean muscle mass and body fat. A muscular athlete may be misclassified as "overweight" by BMI despite low body fat, whereas someone with a "normal" BMI can still carry excess belly fat ("normal-weight central obesity"). In contrast, <strong class="text-slate-900 font-semibold">Waist to Hip Ratio (WHR)</strong> directly measures <strong class="text-slate-900 font-semibold">abdominal fat distribution</strong> around vital organs, making it a stronger clinical predictor of cardiovascular and metabolic health risks, as supported by <a href="https://harvard.edu" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">Harvard T.H. Chan School of Public Health</a>.
                     </p>
-                </div>
+                </header>
             
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Side-by-Side Comparison between Waist-to-Hip Ratio (WHR) and Body Mass Index (BMI)</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th scope="col" class="p-3 rounded-l-xl">Feature</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Comparison Metric</th>
                                 <th scope="col" class="p-3 text-brand-700">Waist-to-Hip Ratio (WHR)</th>
                                 <th scope="col" class="p-3 rounded-r-xl">Body Mass Index (BMI)</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">What It Measures</td>
-                                <td class="p-3 font-semibold text-slate-800">Fat distribution &amp; abdominal obesity</td>
-                                <td class="p-3 text-slate-600">Total body weight relative to height</td>
+                                <th scope="row" class="p-3 font-bold text-slate-900">Formula &amp; Inputs</th>
+                                <td class="p-3 font-semibold text-slate-800">Waist &divide; Hip circumference (cm or in)</td>
+                                <td class="p-3 text-slate-600">Weight (kg) &divide; Height (m&sup2;)</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Differentiates Muscle/Fat</td>
-                                <td class="p-3 font-bold text-emerald-700">Yes</td>
-                                <td class="p-3 font-bold text-rose-700">No (Athletes may misclassify)</td>
+                                <th scope="row" class="p-3 font-bold text-slate-900">What It Measures</th>
+                                <td class="p-3 font-semibold text-slate-800">Central fat distribution &amp; abdominal obesity</td>
+                                <td class="p-3 text-slate-600">Total body mass relative to height</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Heart Risk Precision</td>
-                                <td class="p-3 font-semibold text-brand-600">Very High (Visceral fat correlation)</td>
-                                <td class="p-3 text-slate-600">Moderate</td>
+                                <th scope="row" class="p-3 font-bold text-slate-900">Accounts for Muscle Mass</th>
+                                <td class="p-3 font-bold text-emerald-700">Yes (Ignores limb/torso muscle bulk)</td>
+                                <td class="p-3 font-bold text-rose-700">No (Athletes may be misclassified)</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Best Used For</td>
-                                <td class="p-3 font-semibold text-slate-800">Cardiovascular &amp; metabolic risk screening</td>
+                                <th scope="row" class="p-3 font-bold text-slate-900">Cardiometabolic Risk Accuracy</th>
+                                <td class="p-3 font-semibold text-brand-600">Very High (Strong visceral fat correlation)</td>
+                                <td class="p-3 text-slate-600">Moderate (Misses normal-weight central obesity)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Best Used For</th>
+                                <td class="p-3 font-semibold text-slate-800">Heart disease, diabetes &amp; visceral fat screening</td>
                                 <td class="p-3 text-slate-600">General population weight categorization</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
+
+            <!-- whr-by-age-limitations -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 id="whr-by-age-limitations" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Waist to Hip Ratio by Age &amp; Clinical Limitations
+                    </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        While <strong class="font-bold text-slate-900">World Health Organization (WHO)</strong> thresholds apply across general adult populations, natural hormonal shifts with age and body frame variations influence how <strong class="font-bold text-slate-900">Waist to Hip Ratio (WHR)</strong> should be interpreted.
+                    </p>
+                </header>
+            
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Waist to Hip Ratio Reference Ranges by Age Group for Women and Men</caption>
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
+                                <th scope="col" class="p-3 rounded-l-xl">Age Group</th>
+                                <th scope="col" class="p-3">Women (Healthy / Low Risk)</th>
+                                <th scope="col" class="p-3">Men (Healthy / Low Risk)</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Physiological Context</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm">
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">20 – 29 Years</th>
+                                <td class="p-3 font-semibold text-emerald-700">&le; 0.78</td>
+                                <td class="p-3 font-semibold text-emerald-700">&le; 0.88</td>
+                                <td class="p-3 text-slate-600">Peak metabolic rate and higher peripheral muscle-to-fat ratio</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">30 – 49 Years</th>
+                                <td class="p-3 font-semibold text-emerald-700">&le; 0.80</td>
+                                <td class="p-3 font-semibold text-emerald-700">&le; 0.90</td>
+                                <td class="p-3 text-slate-600">Standard WHO adult baseline before midlife hormonal shifts</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">50 – 59 Years</th>
+                                <td class="p-3 font-semibold text-amber-600">&le; 0.82</td>
+                                <td class="p-3 font-semibold text-amber-600">&le; 0.92</td>
+                                <td class="p-3 text-slate-600">Post-menopausal estrogen decline or age-related visceral shift</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">60+ Years</th>
+                                <td class="p-3 font-semibold text-amber-600">&le; 0.84</td>
+                                <td class="p-3 font-semibold text-amber-600">&le; 0.94</td>
+                                <td class="p-3 text-slate-600">Gradual gluteal muscle loss (sarcopenia) can slightly raise WHR</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                        <h3 class="text-base font-bold text-slate-900">When WHR May Be Less Accurate</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            WHR is <strong class="text-slate-800">not reliable during pregnancy</strong>, in individuals under 18 years old, in people with severe abdominal bloating or ascites, or in extreme body types (very short stature under 5 feet or competitive strength athletes with heavily developed glutes).
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                        <h3 class="text-base font-bold text-slate-900">Combine WHR with Waist-to-Height Ratio &amp; BMI</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            For the most complete cardiometabolic picture, pair your WHR with your <strong class="text-slate-800">Waist-to-Height Ratio</strong> (ideally &lt; 0.50) and check overall weight status using our <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+
+
             
             <!-- Features / Why Use Our Tool -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Why Use Our Waist to Hip Ratio Calculator?</h2>
+                <header class="space-y-2">
+                    <h2 id="why-use-calculator" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Why Use Our Free Waist to Hip Ratio Calculator?</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Built for speed, privacy, and accurate screening across every device.
+                        Built for fast, accurate <strong class="font-bold text-slate-900">anthropometric health screening</strong>, our online WHR calculator supports instant inches-to-centimeters conversion—alongside our standalone <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Unit Converter</a>—biological sex-specific <strong class="font-bold text-slate-900">WHO risk cut-offs</strong>, and one-click printable health summaries.
                     </p>
-                </div>
+                </header>
             
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
@@ -820,8 +966,8 @@
                                 <path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S39.2 288 52.5 288H176L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.8-30-20.8H272l77.4-179.4z" />
                             </svg>
                         </div>
-                        <h3 class="text-base font-bold text-slate-900">Instant &amp; Accurate</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Real-time calculations backed strictly by official WHO medical thresholds for immediate health assessment.</p>
+                        <h3 class="text-base font-bold text-slate-900">Instant &amp; Clinically Accurate</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Real-time WHR ratio and body shape calculations calibrated strictly to official <a href="https://who.int" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">World Health Organization (WHO)</a> thresholds for reliable health risk screening.</p>
                     </div>
             
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
@@ -830,8 +976,8 @@
                                 <path d="M144 144v48H304V144c0-44.2-35.8-80-80-80s-80 35.8-80 80zM80 192V144C80 64.5 144.5 0 224 0s144 64.5 144 144v48h16c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V256c0-35.3 28.7-64 64-64H80z" />
                             </svg>
                         </div>
-                        <h3 class="text-base font-bold text-slate-900">100% Private</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">No sign-ups or server logging required. All calculations run locally in your browser.</p>
+                        <h3 class="text-base font-bold text-slate-900">100% Private &amp; Client-Side</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">No account registration, data storage, or server logging required. Your personal waist and hip measurements stay strictly inside your browser.</p>
                     </div>
             
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
@@ -840,13 +986,16 @@
                                 <path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM144 448c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16s-7.2-16-16-16H160c-8.8 0-16 7.2-16 16zM304 64H80V384H304V64z" />
                             </svg>
                         </div>
-                        <h3 class="text-base font-bold text-slate-900">Mobile Responsive</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Optimized for seamless performance across desktop monitors, tablets, and mobile devices.</p>
+                        <h3 class="text-base font-bold text-slate-900">Mobile-Friendly &amp; Accessible</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Designed for fast, responsive performance across smartphones, tablets, and desktops—and pairs seamlessly with our <a href="bmi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">BMI Calculator</a>.</p>
                     </div>
                 </div>
             </section>
+
+
            
         
+            <!-- Section: Frequently Asked Questions -->
             <!-- Section: Frequently Asked Questions -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -861,14 +1010,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is a good Waist to Hip Ratio for women?
+                                    What is a good Waist to Hip Ratio for women according to WHO guidelines?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        According to World Health Organization (WHO) cut-offs, an ideal Waist to Hip Ratio for women is 0.80 or lower. Ratios between 0.81 and 0.85 indicate moderate risk, while a ratio above 0.85 represents high health risk.
+                                        According to World Health Organization (WHO) cut-offs, a healthy, low-risk Waist to Hip Ratio for adult women is 0.80 or lower. Ratios from 0.81 to 0.85 indicate moderate metabolic risk, while a ratio above 0.85 signals high risk from abdominal fat distribution.
                                     </p>
                                 </div>
                             </div>
@@ -878,14 +1027,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is an ideal Waist to Hip Ratio for men?
+                                    What is an ideal Waist to Hip Ratio for men, and how are the cut-offs set?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        For men, an ideal WHR is 0.90 or lower. Ratios between 0.91 and 0.95 carry moderate risk, while a WHR greater than 0.96 indicates central obesity and elevated risk.
+                                        For adult men, WHO guidelines define an ideal, low-risk Waist to Hip Ratio as 0.90 or lower. Ratios between 0.91 and 0.95 carry moderate health risk, and any score above 0.95 indicates central obesity and substantially elevated cardiometabolic risk.
                                     </p>
                                 </div>
                             </div>
@@ -895,14 +1044,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does WHR predict cardiovascular risk?
+                                    How does Waist to Hip Ratio predict cardiovascular and metabolic risk?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Abdominal fat surrounds internal organs and releases inflammatory fatty acids directly into the bloodstream, increasing blood pressure, arterial stiffness, and heart disease risks.
+                                        An elevated WHR reflects excess visceral fat packed around internal abdominal organs. This tissue releases inflammatory cytokines and free fatty acids into the bloodstream, promoting insulin resistance, high blood pressure, elevated LDL cholesterol, Type 2 diabetes, and heart disease.
                                     </p>
                                 </div>
                             </div>
@@ -912,14 +1061,150 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can you spot-reduce waist fat?
+                                    What is the difference between Apple and Pear body shapes in WHR?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Spot-reduction is a myth. However, visceral abdominal fat is metabolically active and tends to burn faster than subcutaneous fat when you maintain a calorie deficit and consistent exercise routine.
+                                        An Apple shape (android distribution, higher WHR) stores more visceral fat around the midsection, which carries greater cardiometabolic risk. A Pear shape (gynoid distribution, lower WHR) stores subcutaneous fat around the hips and thighs, which is linked to lower health risk.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 5 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    What is the Waist to Hip Ratio formula, and do I need matching units?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        The formula is WHR = Waist Circumference &divide; Hip Circumference, and both values must share the same unit (cm or inches). For example, 28 in &divide; 36 in = 0.78; switching between Inches and Centimeters converts both sliders automatically using 2.54 cm per inch.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 6 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Can you spot-reduce waist fat, or how do you lower WHR naturally?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Spot-reduction is a myth, so you cannot target waist fat alone with ab exercises. However, visceral fat responds well to a sustainable calorie deficit, soluble fiber, lean protein, 150 minutes of weekly cardio or HIIT, strength training, and 7&ndash;8 hours of sleep.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 7 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does Waist to Hip Ratio compare to Waist-to-Height Ratio and BMI?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        BMI measures total weight relative to height and cannot separate muscle from fat. WHR directly tracks abdominal fat distribution, while pairing it with Waist-to-Height Ratio (ideally below 0.50) gives a fuller picture of central obesity and heart risk.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 8 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How do healthy WHR ranges shift with age or menopause?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        WHO baseline cut-offs apply to general adults, but hormonal shifts&mdash;such as post-menopausal estrogen decline&mdash;and gradual gluteal muscle loss (sarcopenia) can raise WHR after age 50. Reference ranges shift modestly upward for adults aged 50&ndash;59 and 60+.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Is Waist to Hip Ratio accurate during pregnancy, for teens, or for athletes?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        No. Standard WHR thresholds are not reliable during pregnancy, for individuals under 18, or in cases of severe abdominal bloating or ascites. Very short stature (under 5 feet) or heavily developed glutes in strength athletes can also skew results.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How often should I measure my waist and hips to track progress?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Measuring once every two to four weeks under consistent conditions gives the clearest trend without day-to-day bloating noise. Use a non-stretchable tape parallel to the floor over bare skin or thin clothing, and read it after a normal exhale.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Are my measurements stored online, and can I print my WHR results?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        No personal data is stored or sent to a server&mdash;all calculations run privately inside your browser with no account required. Click Print WHR Report to save or print a summary, or use Share Tool to copy the page link.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Do WHO WHR cut-offs account for South Asian or Indian body composition?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        This calculator applies standard global WHO adult thresholds (0.80/0.85 for women and 0.90/0.95 for men) rather than region-specific cut-offs. Because cardiometabolic risk can vary by ethnicity, discuss your waist circumference and WHR results with a qualified physician.
                                     </p>
                                 </div>
                             </div>
@@ -928,6 +1213,19 @@
                     </div>
                 </div>
             </section>
+
+            <!-- Medical Disclaimer & Editorial Review Box -->
+            <section class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-3">
+                <h2 id="medical-disclaimer" class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900">
+                    Medical &amp; Health Information Disclaimer
+                </h2>
+                <p class="text-xs sm:text-sm leading-relaxed text-slate-600">
+                    This <strong class="font-bold text-slate-900">Waist to Hip Ratio Calculator</strong> is provided strictly for educational and general wellness screening purposes and does not constitute medical advice, clinical diagnosis, or treatment. Cut-off thresholds are referenced from peer-reviewed public health standards published by the <a href="https://who.int" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">World Health Organization (WHO)</a> and the <a href="https://nih.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">National Heart, Lung, and Blood Institute (NHLBI)</a>. Always consult a qualified physician or healthcare provider before making significant dietary, exercise, or medical decisions based on anthropometric measurements.
+                </p>
+            </section>
+
+
+
 
             <!-- Section: Other Useful Calculators -->
             <section class="py-10 bg-white border-t border-slate-200">
@@ -968,19 +1266,19 @@
     </main>
 
     <!-- Multi-Column Footer (LOCKED) -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
                 <!-- Brand Column -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 text-white font-bold text-lg">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                        <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white text-sm">
                             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                        <span>Calculator<span class="text-brand-300">-Pro</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
@@ -992,10 +1290,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>

@@ -29,58 +29,115 @@
    
 
     <!-- Structured Data: WebApplication & FAQPage Schema -->
+    <!-- Structured Data: WebApplication & FAQPage Schema -->
+    <!-- Structured Data: WebApplication & FAQPage Schema -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "WebApplication",
-              "name": "Loan EMI Calculator Pro",
-              "url": "https://calculatorpro.io/emi-calculator",
-              "applicationCategory": "FinanceApplication",
-              "operatingSystem": "All",
-              "description": "Calculate monthly loan EMI, total interest payable, total repayment, and year-by-year or month-by-month amortization schedules."
-            },
-            {
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "How does the Loan EMI Calculator work?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The Loan EMI Calculator uses the standard reducing balance amortization formula based on your loan principal, annual interest rate, and tenure in years or months to calculate your monthly installment."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How can I calculate EMI for a 20 lakh, 30 lakh, or 50 lakh home loan?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Enter or select your desired loan amount (such as ₹20,00,000, ₹30,00,000, or ₹50,00,000), adjust the annual interest rate and tenure, and view your monthly EMI, total interest, and amortization schedule instantly."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What is the difference between yearly and monthly amortization schedules?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A yearly amortization schedule summarizes total EMI, principal repaid, interest paid, and remaining balance at the end of each loan year, while a monthly schedule shows every individual monthly installment."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can I switch loan tenure between years and months?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. You can toggle between Years and Months anytime to match your lender's exact repayment tenure and export the full schedule as a CSV file."
-                  }
-                }
-              ]
-            }
-          ]
-        }
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+    			"mainEntity": [
+    	  {
+    		"@type": "Question",
+    		"name": "How does the reducing balance EMI formula calculate my monthly payment?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "It computes a fixed monthly installment using E = P × r × (1 + r)ⁿ ÷ [(1 + r)ⁿ − 1], where P is principal, r is monthly interest rate, and n is months. To calculate loan EMI manually on a reducing balance, divide the annual rate by 1,200 for r, multiply tenure by 12 for n, and apply that factor to your remaining balance each month."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How can I calculate EMI for a ₹20 lakh, ₹30 lakh, or ₹50 lakh home loan?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Select the Home Loan preset (8.5% p.a. and 20 years) or type ₹20,00,000, ₹30,00,000, or ₹50,00,000 directly into the principal input to view your monthly installment immediately. For example, a home loan EMI calculator set to ₹20 lakh at 8.5% interest for 20 years yields ₹17,356 monthly; ₹50 lakh under the same terms equals ₹43,391."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "Why is the interest portion so high in the early years of a loan?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Early EMI payments are interest-heavy because monthly interest is charged on your full remaining principal balance. On a 20-year mortgage at 8.5% p.a., roughly 81% of Year 1 payments go toward interest; as the amortization schedule reduces principal, the interest share shrinks and principal payoff accelerates."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How do I switch between yearly and monthly amortization schedules or export CSV?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Use the Show Monthly Breakdown toggle inside the loan amortization schedule panel to switch between annual summaries and monthly rows, then click Export CSV to download the table. Each row shows EMI paid, principal paid, interest paid, and remaining balance for spreadsheet review."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "When should I enter loan tenure in months instead of years?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Toggle to Months whenever your lender quotes an odd remaining maturity, such as 54 or 198 months, rather than a whole year. The calculator converts between 1–30 years and 1–360 months so your EMI calculator months vs years tenure comparison matches your loan sanction letter."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "Can I calculate EMI for a 5-year or 7-year car loan?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Yes, you can model a car loan EMI across 5 years (60 months) or 7 years (84 months) by selecting the Car Loan preset and adjusting the tenure control. A 7-year schedule lowers monthly payments compared with 5 years, though cumulative interest rises because principal stays outstanding longer."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How does this calculator handle personal, education, and business loan presets?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Each preset loads starting principal, rate, and tenure assumptions—Personal (₹5L, 12.5%, 3Y), Education (₹15L, 9.0%, 7Y), and Business (₹30L, 14.0%, 5Y)—while using the same reducing-balance math. For a personal loan EMI of ₹10 lakh over 3 years at 12.5% p.a., adjust the amount slider to ₹10,00,000."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "Does the EMI calculation include processing fees, GST, stamp duty, or insurance?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "No, the output excludes upfront processing fees, GST on charges, stamp duty, borrower insurance, and late or prepayment penalties. Review your lender's Key Fact Statement to add one-time charges when comparing total borrowing cost."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How does a 0% or promotional interest rate calculate in this tool?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "When the rate is 0%, the calculator divides principal evenly by total months (E = P ÷ n) with zero interest accrued. Promotional 'no-cost' plans in retail lending often bundle financing costs into the item price or fees, so verify effective terms separately."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How do floating interest rates and RBI rate changes affect my actual EMI?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "This tool models a constant rate across the tenure, whereas floating-rate loans linked to benchmark resets can adjust your EMI or remaining months after rate revisions. Comparing fixed vs floating EMI scenarios helps you stress-test household cash flow before signing."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How does a CIBIL score of 750+ affect my EMI and loan terms?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "A CIBIL score of 750 or higher generally signals lower credit risk, helping borrowers negotiate narrower interest spreads and stronger approval terms. Even a modest rate drop lowers both the monthly installment and the interest multiplier shown in the summary card."
+    		}
+    	  },
+    	  {
+    		"@type": "Question",
+    		"name": "How should I weigh loan prepayment, balance transfer, and SIP investing?",
+    		"acceptedAnswer": {
+    		  "@type": "Answer",
+    		  "text": "Because this calculator does not simulate part-prepayments directly, compare guaranteed interest savings from prepayment or a lower-rate balance transfer against potential market returns using the SIP calculator. Factor in switching fees and liquidity needs before committing surplus cash."
+    		}
+    	  }
+    	]
+             
+    }
     </script>
+    
+    
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
 
@@ -324,15 +381,13 @@
                     <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
-                    Trusted by 2M+ Investors
+                    Reducing Balance Formula &bull; Instant Amortization
                 </div>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
                     Advanced <span class="text-brand-600">Loan EMI Calculator</span> for Home &amp; Personal Loans
                 </h1>
                 <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-                    Welcome to our professional <strong class="text-slate-900 font-semibold">Loan EMI Calculator</strong>. Plan your
-                    monthly installments effortlessly, compare loan tenures in years or months, inspect principal vs. interest ratios, and
-                    export your amortization schedule with precision.
+                    Calculate your exact monthly installments, total interest payable, and principal-to-interest ratio in seconds. Switch between <strong class="text-slate-900 font-semibold">Home, Car, Personal, Education, and Business loan presets</strong>, compare tenures in years or months, and copy or export your complete amortization schedule to CSV.
                 </p>
             </div>
         </section>
@@ -517,7 +572,7 @@
                 </div>
             </div>
 
-            <!-- Amortization Schedule Breakdown Section -->
+            
             <!-- Amortization Schedule Breakdown Section -->
             <div id="schedule-panel" class="mt-10 bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
                 <div class="p-6 border-b border-slate-100 flex flex-wrap items-center justify-between gap-4 bg-slate-50">
@@ -556,63 +611,65 @@
 
         <!-- MAIN CONTENT & SEO GUIDE SECTIONS (LOCKED) -->
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
+
             <!-- Section D: How to Use Calculator-Pro's EMI Tool -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 flex items-center gap-3">
                         <span class="w-8 h-8 rounded-lg bg-brand-100 text-brand-600 flex items-center justify-center text-sm font-bold shrink-0">1</span>
-                        <span>How to Use Calculator-Pro's EMI Tool</span>
+                        <span>How to Use the Online Loan EMI Calculator</span>
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Using our online financial assistant is straightforward and designed for instant clarity. Whether you are planning a housing mortgage or a personal loan, our responsive interface computes precise figures instantly.
+                        Select a <strong>Loan Type Preset</strong> (Home, Car, Personal, Education, or Business) or enter custom loan values below to compute your monthly EMI, total interest outgo, and year-by-year repayment schedule in four steps:
                     </p>
-                </div>
+                </header>
             
-                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                <ol class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
                         <h3 class="text-base font-bold text-slate-900">Enter Loan Amount</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Use the input box or drag the slider to select your required principal amount (e.g., ₹20 lakh, ₹30 lakh, ₹50 lakh, or 1 crore).</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <p class="text-xs leading-relaxed text-slate-600">Input or slide to your desired principal amount (from ₹10,000 up to ₹2 Crore, or use ₹10L, ₹25L, and ₹50L quick buttons).</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
                         <h3 class="text-base font-bold text-slate-900">Set Interest Rate</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Input the annual interest rate offered by your financial institution or bank (e.g., SBI, HDFC, ICICI).</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <p class="text-xs leading-relaxed text-slate-600">Enter the lender's annual interest rate (% per annum) or load a preset rate for Home, Car, Personal, Education, or Business loans.</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
                         <h3 class="text-base font-bold text-slate-900">Choose Tenure</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Slide to set the repayment period in years or months.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <p class="text-xs leading-relaxed text-slate-600">Select your repayment period in Years (1–30) or toggle to Months (1–360) for precise installment planning.</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">4</div>
                         <h3 class="text-base font-bold text-slate-900">Review Results</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Examine your monthly EMI, total interest payable, and comprehensive breakdown instantly.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">View your monthly EMI, total interest payable, principal-to-interest ratio, and downloadable CSV amortization schedule.</p>
+                    </li>
+                </ol>
             </section>
+
             
             <!-- Section E: What is EMI -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        What is EMI (Equated Monthly Installment)?
+                        What Is EMI (Equated Monthly Installment) &amp; How Does It Work?
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        An <strong class="text-slate-900 font-semibold">Equated Monthly Installment (EMI)</strong> is the fixed financial amount paid by a borrower to a lender every month on a specified date. EMIs are applied to both interest and principal until the loan is paid off in full over the specified loan tenure.
+                        An <strong class="text-slate-900 font-semibold">Equated Monthly Installment (EMI)</strong> is a fixed monthly payment a borrower makes to a bank or lender on a set date until a home loan, car loan, or personal loan is repaid in full. Calculated using the <strong class="text-slate-900 font-semibold">reducing balance method</strong>, each monthly EMI covers both accrued interest and a portion of the principal loan amount.
                     </p>
-                </div>
+                </header>
             
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100 space-y-2">
-                        <h3 class="text-base font-bold text-brand-950 flex items-center gap-2">
+                        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <svg class="size-5 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M400 96v.7c-5.3-.4-10.6-.7-16-.7H256c-16.5 0-32.5 2.1-47.8 6c-.1-2-.2-4-.2-6c0-53 43-96 96-96s96 43 96 96m-16 32c3.5 0 7 .1 10.4.3c4.2.3 8.4.7 12.6 1.3c17.6-20.5 43.8-33.6 73-33.6h11.5c10.4 0 18 9.8 15.5 19.9l-13.8 55.2c15.8 14.8 28.7 32.8 37.5 52.9H544c17.7 0 32 14.3 32 32v96c0 17.7-14.3 32-32 32h-32c-9.1 12.1-19.9 22.9-32 32v64c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-32H256v32c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-64c-34.9-26.2-58.7-66.3-63.2-112H68c-37.6 0-68-30.4-68-68s30.4-68 68-68h4c13.3 0 24 10.7 24 24s-10.7 24-24 24h-4c-11 0-20 9-20 20s9 20 20 20h31.2c12.1-59.8 57.7-107.5 116.3-122.8c12.9-3.4 26.5-5.2 40.5-5.2zm64 136a24 24 0 1 0-48 0a24 24 0 1 0 48 0" />
                             </svg>
                             <span>Principal Component</span>
                         </h3>
-                        <p class="text-xs sm:text-sm leading-relaxed text-brand-900">
-                            The <strong class="font-bold text-brand-950">Principal amount</strong> represents the actual capital borrowed from the bank. In the initial years of a loan, a smaller portion of your monthly EMI goes toward reducing the principal balance. As tenure progresses, the principal share increases significantly.
+                        <p class="text-xs sm:text-sm leading-relaxed text-slate-700">
+                            The <strong class="font-bold text-slate-900">Principal amount</strong> is the original loan capital borrowed from the lender. Across a fixed-rate <strong class="font-bold text-slate-900">loan amortization schedule</strong>, your total monthly EMI stays constant throughout the tenure, while the share applied toward reducing your principal grows larger with every installment.
                         </p>
                     </div>
             
@@ -624,67 +681,153 @@
                             <span>Interest Component</span>
                         </h3>
                         <p class="text-xs sm:text-sm leading-relaxed text-slate-600">
-                            The <strong class="text-slate-900 font-semibold">Interest rate</strong> component is the fee charged by the lender for borrowing funds. Calculated using the <strong class="text-slate-900 font-semibold">Reducing balance method</strong>, interest is highest during initial payments because the outstanding principal balance is highest.
+                            The <strong class="text-slate-900 font-semibold">Interest component</strong> is the borrowing cost charged on your remaining loan balance. Calculated using the <strong class="text-slate-900 font-semibold">reducing balance method</strong> per <a href="https://rbi.org.in" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">Reserve Bank of India (RBI)</a> lending guidelines, interest is highest during initial payments when your outstanding principal peaks—a mechanism you can compare against compounding returns using our <a href="Compound-Interest-Calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Compound Interest Calculator</a>.
                         </p>
                     </div>
                 </div>
             </section>
+
+
             
             <!-- Section F: Loan EMI Calculation Formula Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Loan EMI Calculation Formula
+                        Loan EMI Calculation Formula (Reducing Balance Method)
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Banks and financial calculators use the standard mathematical reducing balance formula to compute Equated Monthly Installments:
+                        Monthly loan EMI is calculated using the standard reducing balance formula: <strong class="text-slate-900 font-semibold">E = P &times; r &times; (1 + r)ⁿ &divide; [(1 + r)ⁿ &minus; 1]</strong>, where <strong class="text-slate-900 font-semibold">E</strong> is the Equated Monthly Installment, <strong class="text-slate-900 font-semibold">P</strong> is the principal loan amount, <strong class="text-slate-900 font-semibold">r</strong> is the monthly interest rate (annual rate &divide; 12 &divide; 100), and <strong class="text-slate-900 font-semibold">n</strong> is the loan tenure in months.
                     </p>
-                </div>
+                </header>
             
                 <div class="bg-slate-900 text-brand-300 p-6 rounded-2xl font-mono text-base sm:text-xl font-bold text-center overflow-x-auto">
-                    E = P × r × <span class="inline-block border-b border-brand-400 pb-1">(1 + r)ⁿ</span> / <span class="inline-block pt-1">((1 + r)ⁿ - 1)</span>
+                    E = P &times; r &times; <span class="inline-block border-b border-brand-400 pb-1">(1 + r)ⁿ</span> / <span class="inline-block pt-1">((1 + r)ⁿ - 1)</span>
                 </div>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                        <strong class="text-brand-600 font-bold text-sm block">E</strong>
-                        <span class="text-xs text-slate-600">Monthly EMI Amount</span>
+                        <dt class="text-brand-600 font-bold text-sm block">E</dt>
+                        <dd class="text-xs text-slate-600">Equated Monthly Installment (EMI)</dd>
                     </div>
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                        <strong class="text-brand-600 font-bold text-sm block">P</strong>
-                        <span class="text-xs text-slate-600">Principal Loan Amount</span>
+                        <dt class="text-brand-600 font-bold text-sm block">P</dt>
+                        <dd class="text-xs text-slate-600">Principal Loan Amount</dd>
                     </div>
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                        <strong class="text-brand-600 font-bold text-sm block">r</strong>
-                        <span class="text-xs text-slate-600">Monthly Interest Rate (Annual Rate ÷ 12 ÷ 100)</span>
+                        <dt class="text-brand-600 font-bold text-sm block">r</dt>
+                        <dd class="text-xs text-slate-600">Monthly Interest Rate (Annual Rate &divide; 12 &divide; 100)</dd>
                     </div>
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
-                        <strong class="text-brand-600 font-bold text-sm block">n</strong>
-                        <span class="text-xs text-slate-600">Loan Tenure in Months</span>
+                        <dt class="text-brand-600 font-bold text-sm block">n</dt>
+                        <dd class="text-xs text-slate-600">Loan Tenure in Months (Years &times; 12)</dd>
                     </div>
-                </div>
+                </dl>
             
                 <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100 space-y-2">
-                    <h3 class="text-base font-bold text-brand-950">Example Calculation:</h3>
-                    <p class="text-xs sm:text-sm leading-relaxed text-brand-900">
-                        If you take a <strong class="font-bold text-brand-950">20 lakh home loan EMI calculator</strong> scenario with a Principal (P) of ₹20,00,000, an Interest rate of 8.5% p.a. (R = 8.5/12/100 = 0.007083), and a tenure of 20 years (N = 240 months):
+                    <h3 class="text-base font-bold text-slate-900">Home Loan EMI Calculation Example (₹20 Lakh for 20 Years):</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed text-slate-700">
+                        For a <strong class="font-bold text-slate-900">₹20,00,000 (20 Lakh) Home Loan</strong> at <strong class="font-bold text-slate-900">8.5% p.a.</strong> (r = 8.5 &divide; 12 &divide; 100 = 0.007083) over <strong class="font-bold text-slate-900">20 years</strong> (n = 240 months):
                     </p>
                     <p class="text-xs sm:text-sm font-bold text-brand-700">
-                        Monthly EMI = ₹17,356 | Total Payable = ₹41,65,540 | Total Interest = ₹21,65,540
+                        Monthly EMI = ₹17,356 | Total Interest = ₹21,65,552 | Total Repayment = ₹41,65,552
+                    </p>
+                    <p class="text-xs leading-relaxed text-slate-600">
+                        <strong class="text-slate-900 font-semibold">Calculation Assumptions &amp; Limitations:</strong> Figures assume a fixed interest rate across the entire loan tenure (floating-rate loans linked to RBI repo rate benchmarks may revise EMIs or tenure when rates change) and exclude lender processing fees (typically 0.25%&ndash;2%), <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">GST</a> on fees, stamp duty, loan insurance, and prepayment or late payment charges. In Year 1 of a 20-year loan at 8.5% p.a., roughly 81% of your EMI goes toward interest before principal repayment accelerates in later years.
                     </p>
                 </div>
             </section>
+
+
+            <!-- Sample Home Loan EMI Comparison Table Section -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Sample Home Loan EMI Comparison Table (₹10 Lakh to ₹1 Crore)
+                    </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Use this quick-reference <strong class="text-slate-900 font-semibold">home loan EMI chart</strong> to compare estimated monthly installments across popular principal amounts and tenures at a benchmark interest rate of <strong class="text-slate-900 font-semibold">8.5% p.a.</strong> (reducing balance method):
+                    </p>
+                </header>
+            
+                <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                    <table class="w-full text-left text-xs sm:text-sm border-collapse">
+                        <caption class="sr-only">Sample Home Loan EMI Comparison Chart from ₹10 Lakh to ₹1 Crore at 8.5% p.a. across 10, 15, 20, 25, and 30 Years</caption>
+                        <thead class="bg-slate-50 text-slate-700 border-b border-slate-200">
+                            <tr>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">Loan Principal</th>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">10 Years (120 Mos)</th>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">15 Years (180 Mos)</th>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">20 Years (240 Mos)</th>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">25 Years (300 Mos)</th>
+                                <th scope="col" class="p-3 sm:p-4 font-bold">30 Years (360 Mos)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-600">
+                            <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                <th scope="row" class="p-3 sm:p-4 font-bold text-slate-900">₹10,00,000 (10 Lakh)</th>
+                                <td class="p-3 sm:p-4">₹12,399</td>
+                                <td class="p-3 sm:p-4">₹9,847</td>
+                                <td class="p-3 sm:p-4">₹8,678</td>
+                                <td class="p-3 sm:p-4">₹8,052</td>
+                                <td class="p-3 sm:p-4">₹7,689</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                <th scope="row" class="p-3 sm:p-4 font-bold text-slate-900">₹20,00,000 (20 Lakh)</th>
+                                <td class="p-3 sm:p-4">₹24,797</td>
+                                <td class="p-3 sm:p-4">₹19,695</td>
+                                <td class="p-3 sm:p-4 font-bold text-brand-600">₹17,356</td>
+                                <td class="p-3 sm:p-4">₹16,105</td>
+                                <td class="p-3 sm:p-4">₹15,378</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                <th scope="row" class="p-3 sm:p-4 font-bold text-slate-900">₹30,00,000 (30 Lakh)</th>
+                                <td class="p-3 sm:p-4">₹37,196</td>
+                                <td class="p-3 sm:p-4">₹29,542</td>
+                                <td class="p-3 sm:p-4">₹26,035</td>
+                                <td class="p-3 sm:p-4">₹24,157</td>
+                                <td class="p-3 sm:p-4">₹23,067</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                <th scope="row" class="p-3 sm:p-4 font-bold text-slate-900">₹50,00,000 (50 Lakh)</th>
+                                <td class="p-3 sm:p-4">₹61,993</td>
+                                <td class="p-3 sm:p-4">₹49,237</td>
+                                <td class="p-3 sm:p-4">₹43,391</td>
+                                <td class="p-3 sm:p-4">₹40,261</td>
+                                <td class="p-3 sm:p-4">₹38,446</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-150">
+                                <th scope="row" class="p-3 sm:p-4 font-bold text-slate-900">₹1,00,00,000 (1 Crore)</th>
+                                <td class="p-3 sm:p-4">₹1,23,986</td>
+                                <td class="p-3 sm:p-4">₹98,474</td>
+                                <td class="p-3 sm:p-4">₹86,782</td>
+                                <td class="p-3 sm:p-4">₹80,523</td>
+                                <td class="p-3 sm:p-4">₹76,891</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            
+                <p class="text-xs leading-relaxed text-slate-600">
+                    <strong class="text-slate-900 font-semibold">Note:</strong> Monthly EMI figures above are rounded to the nearest rupee at 8.5% p.a. fixed interest and exclude bank processing fees, <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">GST</a>, or insurance charges. Adjust the sliders in our <a href="#calculator-tool" class="text-brand-600 font-semibold underline hover:text-brand-700">Loan EMI Calculator</a> above to model custom interest rates and tenures.
+                </p>
+            </section>
+
+
+
             
             <!-- Section G: Benefits of Using Calculator Pro’s Free EMI Tool -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Benefits of Using Calculator Pro’s Free EMI Tool
+                        Key Features &amp; Benefits of Calculator Pro’s Free EMI Tool
                     </h2>
-                </div>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Plan your borrowing budget with confidence using our <strong class="text-slate-900 font-semibold">free online loan EMI calculator</strong>—designed for instant <strong class="text-slate-900 font-semibold">home, car, and personal loan</strong> repayment analysis with zero signup required:
+                    </p>
+                </header>
             
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
                         <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
                             <svg class="size-4 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S50.7 288 64 288h111.5L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.7-30-20.7H272.5z" />
@@ -692,163 +835,173 @@
                         </div>
                         <div class="space-y-1">
                             <h3 class="text-base font-bold text-slate-900">100% Accuracy &amp; Instant Results</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Eliminates complex manual math errors and delivers instant financial breakdowns.</p>
+                            <p class="text-xs leading-relaxed text-slate-600">Eliminates manual formula errors and updates monthly EMI, total interest payable, and principal-to-interest ratios in real time as you adjust sliders.</p>
                         </div>
-                    </div>
+                    </li>
             
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
                         <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
                             <svg class="size-4 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M0 416c0 17.7 14.3 32 32 32h54.7c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H233.3c-12.3-28.3-40.5-48-73.3-48s-61 19.7-73.3 48H32c-17.7 0-32 14.3-32 32m128 0a32 32 0 1 1 64 0a32 32 0 1 1-64 0m192-160a32 32 0 1 1 64 0a32 32 0 1 1-64 0m32-80c-32.8 0-61 19.7-73.3 48H32c-17.7 0-32 14.3-32 32s14.3 32 32 32h246.7c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48H480c17.7 0 32-14.3 32-32s-14.3-32-32-32h-54.7c-12.3-28.3-40.5-48-73.3-48m-160-48a32 32 0 1 1 0-64a32 32 0 1 1 0 64m73.3-64C253 35.7 224.8 16 192 16s-61 19.7-73.3 48H32C14.3 64 0 78.3 0 96s14.3 32 32 32h86.7c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48H480c17.7 0 32-14.3 32-32s-14.3-32-32-32z" />
                             </svg>
                         </div>
                         <div class="space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Interactive Prepayment Savings</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">See exactly how much money and time you save by making extra monthly part payments.</p>
+                            <h3 class="text-base font-bold text-slate-900">Flexible Years &amp; Months Toggle</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Switch seamlessly between annual (1–30 years) and monthly (1–360 months) tenures to model short-term personal loans or long-term housing mortgages.</p>
                         </div>
-                    </div>
+                    </li>
             
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
                         <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
                             <svg class="size-4 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="m243.4 2.6l-224 96c-14 6-21.8 21-18.7 35.8S16.8 160 32 160v8c0 13.3 10.7 24 24 24h400c13.3 0 24-10.7 24-24v-8c15.2 0 28.3-10.7 31.3-25.6s-4.8-29.9-18.7-35.8l-224-96c-8-3.4-17.2-3.4-25.2 0M128 224H64v196.3c-.6.3-1.2.7-1.8 1.1l-48 32c-11.7 7.8-17 22.4-12.9 35.9S17.9 512 32 512h448c14.1 0 26.5-9.2 30.6-22.7s-1.1-28.1-12.9-35.9l-48-32c-.6-.4-1.2-.7-1.8-1.1L448 224h-64v192h-40V224h-64v192h-48V224h-64v192h-40zM256 64a32 32 0 1 1 0 64a32 32 0 1 1 0-64" />
                             </svg>
                         </div>
                         <div class="space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Bank-Specific Shortcuts</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Quick presets for SBI, HDFC, ICICI, and Axis Bank interest rates.</p>
+                            <h3 class="text-base font-bold text-slate-900">One-Click Loan &amp; Amount Presets</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Test realistic scenarios instantly with built-in presets for Home, Car, Personal, Education, and Business loans plus ₹10L, ₹25L, and ₹50L quick buttons.</p>
                         </div>
-                    </div>
+                    </li>
             
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
                         <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
                             <svg class="size-4 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M256 0c4.6 0 9.2 1 13.4 2.9l188.3 79.9c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0m0 66.8v378.1C394 378 431.1 230.1 432 141.4z" />
                             </svg>
                         </div>
                         <div class="space-y-1">
-                            <h3 class="text-base font-bold text-slate-900">Full Amortization Breakdown</h3>
-                            <p class="text-xs leading-relaxed text-slate-600">Download or print complete yearly and monthly loan repayment schedules.</p>
+                            <h3 class="text-base font-bold text-slate-900">Full Amortization Breakdown &amp; CSV Export</h3>
+                            <p class="text-xs leading-relaxed text-slate-600">Inspect yearly and monthly loan repayment schedules, export your complete amortization table to CSV in one click, or balance debt payoff against investments with our <a href="sip-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">SIP Calculator</a>.</p>
                         </div>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </section>
+
+
             
             <!-- Section H: Calculate EMI for Different Loans -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Calculate EMI for Different Loans
+                        Calculate Monthly EMI by Loan Type (Home, Car &amp; Personal)
                     </h2>
-                </div>
+                </header>
             
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="presetLoanType('home')">
+                <ul class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="applyLoanPreset('home'); document.getElementById('calculator-tool')?.scrollIntoView({behavior: 'smooth'})">
                         <svg class="size-5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
                             <path d="M543.8 287.6c17 0 32-14 32-32.1c1-9-3-17-11-24L512 185V64c0-17.7-14.3-32-32-32h-32c-17.7 0-32 14.3-32 32v36.7L309.5 7c-6-5-14-7-21-7s-15 1-22 8L10 231.5c-7 7-10 15-10 24c0 18 14 32.1 32 32.1h32v69.7c-.1.9-.1 1.8-.1 2.8v112c0 22.1 17.9 40 40 40h16c1.2 0 2.4-.1 3.6-.2c1.5.1 3 .2 4.5.2h55.9c22.1 0 40-17.9 40-40v-88c0-17.7 14.3-32 32-32h64c17.7 0 32 14.3 32 32v88c0 22.1 17.9 40 40 40h56.5c1.4 0 2.8 0 4.2-.1c1.1.1 2.2.1 3.3.1h16c22.1 0 40-17.9 40-40v-16.2c.3-2.6.5-5.3.5-8.1l-.7-160.2h32z" />
                         </svg>
                         <h3 class="text-base font-bold text-slate-900">Home Loan EMI Calculator</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Evaluate high-value, long-tenure loans such as a <strong class="text-slate-800 font-semibold">30 lakh home loan EMI</strong>, <strong class="text-slate-800 font-semibold">50 lakh home loan EMI calculator</strong>, or <strong class="text-slate-800 font-semibold">1 crore home loan EMI calculator</strong> with precise reducing interest calculations.</p>
+                        <p class="text-xs leading-relaxed text-slate-600">Evaluate high-value, long-tenure housing mortgages such as a <strong class="text-slate-800 font-semibold">30 lakh home loan</strong>, <strong class="text-slate-800 font-semibold">50 lakh home loan</strong>, or <strong class="text-slate-800 font-semibold">1 crore home loan</strong> with precise reducing-balance interest calculations.</p>
                         <span class="inline-block text-xs font-bold text-brand-600 pt-1">Apply Preset →</span>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="presetLoanType('car')">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="applyLoanPreset('car'); document.getElementById('calculator-tool')?.scrollIntoView({behavior: 'smooth'})">
                         <svg class="size-5 fill-current text-amber-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
                             <path d="M135.2 117.4L109.1 192h293.8l-26.1-74.6c-4.5-12.8-16.6-21.4-30.2-21.4H165.4c-13.6 0-25.7 8.6-30.2 21.4m-95.6 79.4L74.8 96.3C88.3 57.8 124.6 32 165.4 32h181.2c40.8 0 77.1 25.8 90.6 64.3l35.2 100.5c23.2 9.6 39.6 32.5 39.6 59.2v192c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-48H96v48c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32V256c0-26.7 16.4-49.6 39.6-59.2M128 288a32 32 0 1 0-64 0a32 32 0 1 0 64 0m288 32a32 32 0 1 0 0-64a32 32 0 1 0 0 64" />
                         </svg>
                         <h3 class="text-base font-bold text-slate-900">Car Loan EMI Calculator</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Plan your vehicle purchase with the <strong class="text-slate-800 font-semibold">Car loan EMI calculator India</strong> feature. Compare options across 3 to 7-year tenures to balance down payments and monthly obligations.</p>
+                        <p class="text-xs leading-relaxed text-slate-600">Plan your vehicle purchase across 3 to 7-year tenures to balance down payments and monthly obligations, and estimate applicable vehicle taxes using our <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700" onclick="event.stopPropagation()">GST Calculator</a>.</p>
                         <span class="inline-block text-xs font-bold text-brand-600 pt-1">Apply Preset →</span>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="presetLoanType('personal')">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="applyLoanPreset('personal'); document.getElementById('calculator-tool')?.scrollIntoView({behavior: 'smooth'})">
                         <svg class="size-5 fill-current text-emerald-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
                             <path d="M144 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160m368 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160M0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96H21.3C9.6 320 0 310.4 0 298.7M405.3 320h-.7c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7c58.9 0 106.7 47.8 106.7 106.7c0 11.8-9.6 21.3-21.3 21.3H405.4zM224 224a96 96 0 1 1 192 0a96 96 0 1 1-192 0m-96 261.3c0-73.6 59.7-133.3 133.3-133.3h117.3c73.7 0 133.4 59.7 133.4 133.3c0 14.7-11.9 26.7-26.7 26.7H154.6c-14.7 0-26.7-11.9-26.7-26.7z" />
                         </svg>
                         <h3 class="text-base font-bold text-slate-900">Personal Loan Calculator</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Personal loans are unsecured debts with higher interest rates (usually 10.5% to 18%). Use our <strong class="text-slate-800 font-semibold">10 lakh personal loan EMI calculator</strong> mode to check monthly outflows before borrowing for medical expenses, weddings, or travel.</p>
+                        <p class="text-xs leading-relaxed text-slate-600">Personal loans are unsecured debts with higher interest rates (usually 10.5% to 18%). Model a <strong class="text-slate-800 font-semibold">10 lakh personal loan</strong> scenario to check monthly outflows before borrowing for medical expenses, weddings, or travel.</p>
                         <span class="inline-block text-xs font-bold text-brand-600 pt-1">Apply Preset →</span>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="presetLoanType('education')">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="applyLoanPreset('education'); document.getElementById('calculator-tool')?.scrollIntoView({behavior: 'smooth'})">
                         <svg class="size-5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
                             <path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9V320c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6c-3.2 4.3-4.1 9.9-2.3 15s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7.3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7c-3.2-14.2-7.5-28.7-13.5-42v-24.6c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5.8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1l280.6-101c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1c-7.6-2.7-15.6-4.1-23.7-4.1M128 408c0 35.3 86 72 192 72s192-36.7 192-72l-15.3-145.4L354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6l-142.2-51.4z" />
                         </svg>
                         <h3 class="text-base font-bold text-slate-900">Education Loan Calculator</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Flexible repayment with moratorium periods and tenure up to 15 years.</p>
+                        <p class="text-xs leading-relaxed text-slate-600">Plan flexible repayment with moratorium periods and tenures up to 15 years—track your exact final loan maturity date using our <a href="date-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700" onclick="event.stopPropagation()">Date Calculator</a>.</p>
                         <span class="inline-block text-xs font-bold text-brand-600 pt-1">Apply Preset →</span>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="presetLoanType('business')">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-500 transition-colors duration-200 ease-out cursor-pointer space-y-2" onclick="applyLoanPreset('business'); document.getElementById('calculator-tool')?.scrollIntoView({behavior: 'smooth'})">
                         <svg class="size-5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
                             <path d="M184 48h144c4.4 0 8 3.6 8 8v40H176V56c0-4.4 3.6-8 8-8m-56 8v40H64c-35.3 0-64 28.7-64 64v96h512v-96c0-35.3-28.7-64-64-64h-64V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56m384 232H320v32c0 17.7-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32v-32H0v128c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64z" />
                         </svg>
                         <h3 class="text-base font-bold text-slate-900">Business Loan Calculator</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Commercial working capital loans or expansion financing with customized terms.</p>
+                        <p class="text-xs leading-relaxed text-slate-600">Commercial working capital loans or expansion financing with customized terms and transparent processing fee planning.</p>
                         <span class="inline-block text-xs font-bold text-brand-600 pt-1">Apply Preset →</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </section>
+
             
             <!-- Section I: Factors That Affect Your Loan EMI -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         Factors That Affect Your Loan EMI
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Your monthly repayment amount is governed by three primary variables: the principal loan amount, the effective interest rate, and the loan tenure. Additionally, maintaining a strong CIBIL score (750+) ensures you secure lower interest rates from leading banks like SBI, HDFC, and ICICI Bank.
+                        Your monthly repayment amount is governed by three primary variables: the principal loan amount, the effective interest rate, and the loan tenure. Additionally, maintaining a strong CIBIL score (750+) ensures you secure lower interest rates from leading lenders.
                     </p>
-                </div>
+                </header>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
+                <ol class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
                         <h3 class="text-base font-bold text-slate-900">1. Principal Loan Amount</h3>
                         <p class="text-xs leading-relaxed text-slate-600">The total capital borrowed. A higher loan principal directly increases monthly EMI payments and total interest payable.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
                         <h3 class="text-base font-bold text-slate-900">2. Interest Rate &amp; Type</h3>
                         <p class="text-xs leading-relaxed text-slate-600">Whether fixed or floating interest rate, even a 0.25% reduction in interest rates can save lakhs on long-term home loans.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
                         <h3 class="text-base font-bold text-slate-900">3. Loan Tenure</h3>
                         <p class="text-xs leading-relaxed text-slate-600">Longer tenures lower your monthly outflow but increase overall accumulated interest costs significantly.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1">
                         <h3 class="text-base font-bold text-slate-900">4. CIBIL Score Impact on EMI</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">A CIBIL score above 750 qualifies you for prime interest rate discounts from leading banks like SBI, HDFC, and ICICI.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Per the <a href="https://cibil.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">TransUnion CIBIL Official Credit Score Guide</a>, a score above 750 demonstrates strong repayment reliability and helps you qualify for lower lender interest rates.</p>
+                    </li>
+                </ol>
             </section>
+
             
             <!-- Section J: Smart Tips to Reduce Your EMI -->
             <section class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                        Smart Tips to Reduce Your EMI
+                        Smart Tips to Reduce Your EMI &amp; Total Loan Interest
                     </h2>
-                </div>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                        Lower your monthly outflow and save lakhs in total interest over your loan tenure with these proven borrower strategies:
+                    </p>
+                </header>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
+                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <li class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
                         <h3 class="text-base font-bold text-brand-300">Make Regular Part Payments</h3>
-                        <p class="text-xs leading-relaxed text-slate-300">Even one additional EMI per year or small monthly prepayments significantly slashes outstanding principal.</p>
-                    </div>
-                    <div class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
-                        <h3 class="text-base font-bold text-brand-300">Opt for a Balance Transfer EMI Calculator Review</h3>
-                        <p class="text-xs leading-relaxed text-slate-300">Make periodic part-payments toward your outstanding principal to drastically cut down total interest.</p>
-                    </div>
-                    <div class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
+                        <p class="text-xs leading-relaxed text-slate-300">Paying even one extra EMI per year or making periodic prepayments directly reduces principal—compare prepayment savings against wealth creation using our <a href="sip-calculator.html" class="text-brand-300 font-semibold underline hover:text-brand-200">SIP Calculator</a>.</p>
+                    </li>
+                    <li class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
+                        <h3 class="text-base font-bold text-brand-300">Refinance via a Loan Balance Transfer</h3>
+                        <p class="text-xs leading-relaxed text-slate-300">If market rates drop or your credit profile improves, transfer your remaining principal to a lender offering a lower interest rate after factoring in processing fees.</p>
+                    </li>
+                    <li class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
                         <h3 class="text-base font-bold text-brand-300">Choose Shorter Tenures Wisely</h3>
-                        <p class="text-xs leading-relaxed text-slate-300">While longer tenures lower monthly EMI, they increase total interest outgo significantly.</p>
-                    </div>
-                    <div class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
-                        <h3 class="text-base font-bold text-brand-300">Maintain High CIBIL Score</h3>
-                        <p class="text-xs leading-relaxed text-slate-300">Negotiate lower interest margins with your bank by maintaining disciplined credit habits.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-300">While longer tenures lower monthly EMI, they multiply total interest outgo—opt for the shortest tenure your monthly budget comfortably supports or use step-up EMIs.</p>
+                    </li>
+                    <li class="bg-slate-800 rounded-xl p-4 border border-slate-700 space-y-2">
+                        <h3 class="text-base font-bold text-brand-300">Maintain a 750+ CIBIL Score</h3>
+                        <p class="text-xs leading-relaxed text-slate-300">A strong credit score (750 or above) unlocks lower bank interest spreads, reduced processing charges, and better refinancing terms on home and personal loans.</p>
+                    </li>
+                </ul>
             </section>
+
+
         
+            <!-- Section: Frequently Asked Questions -->
             <!-- Section: Frequently Asked Questions -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -863,16 +1016,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does the SBI Home Loan EMI Calculator work?
+                                    How does the reducing balance EMI formula calculate my monthly payment?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        The SBI Home Loan EMI Calculator uses the reducing balance method formula to calculate your precise monthly Equated Monthly Installment based on principal, interest rate, and tenure.
-                                    </p>
-                                    <p>
+                                        It computes a fixed monthly installment using E = P &times; r &times; (1 + r)ⁿ &divide; [(1 + r)ⁿ &minus; 1], where P is principal, r is monthly interest rate, and n is months. To calculate loan EMI manually on a reducing balance, divide the annual rate by 1,200 for r, multiply tenure by 12 for n, and apply that factor to your remaining balance each month.
                                     </p>
                                 </div>
                             </div>
@@ -882,16 +1033,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How can I calculate EMI for a 20 lakh, 30 lakh, or 50 lakh home loan?
+                                    How can I calculate EMI for a ₹20 lakh, ₹30 lakh, or ₹50 lakh home loan?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Simply enter your required loan amount (e.g., ₹20,00,000, ₹30,00,000, or ₹50,00,000) into our Loan EMI Calculator, adjust the interest rate and tenure sliders, and view your monthly payment breakdown instantly.
-                                    </p>
-                                    <p>
+                                        Select the Home Loan preset (8.5% p.a. and 20 years) or type ₹20,00,000, ₹30,00,000, or ₹50,00,000 directly into the principal input to view your monthly installment immediately. For example, a home loan EMI calculator set to ₹20 lakh at 8.5% interest for 20 years yields ₹17,356 monthly; ₹50 lakh under the same terms equals ₹43,391.
                                     </p>
                                 </div>
                             </div>
@@ -901,16 +1050,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How much interest can I save with a home loan prepayment?
+                                    Why is the interest portion so high in the early years of a loan?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Making periodic prepayments reduces your outstanding principal balance directly. This lowers the interest accumulated over subsequent months, saving lakhs in overall interest and reducing your loan tenure.
-                                    </p>
-                                    <p>
+                                        Early EMI payments are interest-heavy because monthly interest is charged on your full remaining principal balance. On a 20-year mortgage at 8.5% p.a., roughly 81% of Year 1 payments go toward interest; as the amortization schedule reduces principal, the interest share shrinks and principal payoff accelerates.
                                     </p>
                                 </div>
                             </div>
@@ -920,16 +1067,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is the difference between EMI vs prepayment calculator?
+                                    How do I switch between yearly and monthly amortization schedules or export CSV?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A standard EMI calculator calculates your regular fixed monthly payment. A prepayment calculator factors in one-time or recurring extra payments to show how much earlier you can close your loan or lower subsequent EMIs.
-                                    </p>
-                                    <p>
+                                        Use the Show Monthly Breakdown toggle inside the loan amortization schedule panel to switch between annual summaries and monthly rows, then click Export CSV to download the table. Each row shows EMI paid, principal paid, interest paid, and remaining balance for spreadsheet review.
                                     </p>
                                 </div>
                             </div>
@@ -939,16 +1084,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does an HDFC Personal Loan EMI Calculator differ from a Home Loan calculator?
+                                    When should I enter loan tenure in months instead of years?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        While the core mathematical formula remains identical (reducing balance), personal loans generally feature shorter tenures (1 to 5 years), higher interest rates, and processing fees compared to long-term mortgage or housing loans.
-                                    </p>
-                                    <p>
+                                        Toggle to Months whenever your lender quotes an odd remaining maturity, such as 54 or 198 months, rather than a whole year. The calculator converts between 1–30 years and 1–360 months so your EMI calculator months vs years tenure comparison matches your loan sanction letter.
                                     </p>
                                 </div>
                             </div>
@@ -958,14 +1101,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I calculate car loan EMI for 7 years?
+                                    Can I calculate EMI for a 5-year or 7-year car loan?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes! You can set the loan tenure slider anywhere from 1 year up to 7 years (84 months) to compute accurate car loan or vehicle loan monthly repayments.
+                                        Yes, you can model a car loan EMI across 5 years (60 months) or 7 years (84 months) by selecting the Car Loan preset and adjusting the tenure control. A 7-year schedule lowers monthly payments compared with 5 years, though cumulative interest rises because principal stays outstanding longer.
                                     </p>
                                 </div>
                             </div>
@@ -975,14 +1118,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is a step-up EMI calculator?
+                                    How does this calculator handle personal, education, and business loan presets?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A step-up EMI calculator allows borrowers to start with lower EMIs that increase progressively each year, aligning with expected annual salary increments and career growth.
+                                        Each preset loads starting principal, rate, and tenure assumptions—Personal (₹5L, 12.5%, 3Y), Education (₹15L, 9.0%, 7Y), and Business (₹30L, 14.0%, 5Y)—while using the same reducing-balance math. For a personal loan EMI of ₹10 lakh over 3 years at 12.5% p.a., adjust the amount slider to ₹10,00,000.
                                     </p>
                                 </div>
                             </div>
@@ -992,14 +1135,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does CIBIL score impact my loan EMI?
+                                    Does the EMI calculation include processing fees, GST, stamp duty, or insurance?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A higher CIBIL score (750+) qualifies you for lower interest rates offered by top banks like SBI, HDFC, and ICICI, which significantly reduces your monthly EMI and total interest payable.
+                                        No, the output excludes upfront processing fees, GST on charges, stamp duty, borrower insurance, and late or prepayment penalties. Review your lender's Key Fact Statement to add one-time charges when comparing total borrowing cost.
                                     </p>
                                 </div>
                             </div>
@@ -1009,14 +1152,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Are there tax benefits included in housing loan calculators?
+                                    How does a 0% or promotional interest rate calculate in this tool?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes, under sections 24(b) and 80C of the Income Tax Act, borrowers can claim deductions on home loan interest (up to ₹2 lakh) and principal repayment (up to ₹1.5 lakh) per financial year.
+                                        When the rate is 0%, the calculator divides principal evenly by total months (E = P &divide; n) with zero interest accrued. Promotional "no-cost" plans in retail lending often bundle financing costs into the item price or fees, so verify effective terms separately.
                                     </p>
                                 </div>
                             </div>
@@ -1026,14 +1169,48 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does a loan balance transfer work?
+                                    How do floating interest rates and RBI rate changes affect my actual EMI?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A balance transfer allows you to move your existing outstanding loan from one financial institution to another offering a lower interest rate, thereby reducing your monthly EMI burden.
+                                        This tool models a constant rate across the tenure, whereas floating-rate loans linked to benchmark resets can adjust your EMI or remaining months after rate revisions. Comparing fixed vs floating EMI scenarios helps you stress-test household cash flow before signing.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does a CIBIL score of 750+ affect my EMI and loan terms?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        A CIBIL score of 750 or higher generally signals lower credit risk, helping borrowers negotiate narrower interest spreads and stronger approval terms. Even a modest rate drop lowers both the monthly installment and the interest multiplier shown in the summary card.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How should I weigh loan prepayment, balance transfer, and SIP investing?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Because this calculator does not simulate part-prepayments directly, compare guaranteed interest savings from prepayment or a lower-rate balance transfer against potential market returns using the SIP calculator. Factor in switching fees and liquidity needs before committing surplus cash.
                                     </p>
                                 </div>
                             </div>
@@ -1046,7 +1223,7 @@
         </div>
     </main>
     <!-- Section M: Related Calculators -->
-    <section class="py-4 bg-white border-t border-slate-200">
+    <aside class="py-4 bg-white border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
             <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Explore Related Calculators</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -1085,24 +1262,24 @@
                 </a>
             </div>
         </div>
-    </section>
+    </aside>
 
 
 
     <!-- Multi-Column Footer (LOCKED) -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
                 <!-- Brand Column -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 text-white font-bold text-lg">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                        <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white text-sm">
                             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                        <span>Calculator<span class="text-brand-300">-Pro</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
@@ -1114,10 +1291,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>

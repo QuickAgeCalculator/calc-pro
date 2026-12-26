@@ -32,96 +32,92 @@
     
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
         {
-          "@type": "WebApplication",
-          "name": "Scale Calculator",
-          "url": "https://calculatorpro.com/scale-calculator",
-          "applicationCategory": "UtilityApplication",
-          "operatingSystem": "All",
-          "description": "Calculate scaled lengths, real sizes, and scale factors with instant multi-unit conversions.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          }
-        },
-        {
-          "@type": "HowTo",
-          "name": "How to Use the Scale Calculator",
-          "description": "A quick guide on converting real measurements to scale model lengths.",
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Select Mode",
-              "text": "Choose whether you want to calculate Scaled Size, Real Size, or find the Scale Factor."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Enter Scale Ratio",
-              "text": "Input your desired scale ratio, for instance 1:50 or select from presets."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Enter Measurement & Unit",
-              "text": "Provide your known dimension along with its measurement unit (m, cm, ft, etc.)."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Get Instant Results",
-              "text": "View the precise converted size across multiple unit standards immediately."
-            }
-          ]
-        },
-        {
+          "@context": "https://schema.org",
           "@type": "FAQPage",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How do I calculate scale factor?",
+              "name": "How do I find the scale factor from a drawing and real size?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To calculate the scale factor, divide the real size length by the scaled size length in the same unit. For instance, if a real wall of 1000 cm is represented by 10 cm on paper, 1000 divided by 10 gives a scale ratio denominator of 100, which means a 1:100 scale factor."
+                "text": "Divide the real-world length by the scaled drawing length in matching units using Scale Factor (N) = Real Size / Scaled Size. For example, if a 12 m (1,200 cm) wall is drawn as 12 cm, N = 100 (1:100). Select Find Scale in the calculator to compute the 1:N ratio automatically."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the difference between scale and scale factor?",
+              "name": "What is the difference between a scale ratio and a scale factor?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Scale is a proportional ratio comparing drawing or model dimensions to real-world measurements, such as 1:50 or 1/4 inch = 1 foot. Scale factor is the numerical multiplier or conversion factor used to scale dimensions up or down proportionately."
+                "text": "A scale ratio expresses the proportional comparison between a drawing or model and reality—such as 1:50 or 1/4\" = 1'—whereas the scale factor is the numerical multiplier used to resize dimensions. In this scale conversion calculator, entering 50 in the 1 : N field sets a 1:50 reduction ratio."
               }
             },
             {
               "@type": "Question",
-              "name": "Can I use this for area and volume scaling?",
+              "name": "Can I use this scale calculator for area and volume scaling?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "This scale calculator focuses on linear length dimensions. For area calculations, square the scale factor (N²). For volume calculations, cube the scale factor (N³). For example, a 1:10 linear scale equals a 1:100 area scale and a 1:1000 volume scale."
+                "text": "No, this tool calculates linear length dimensions only, so area and volume scale factors must be adjusted manually. Square the denominator for area (1:N^2) and cube it for volume (1:N^3): a 1:10 linear scale equals a 1:100 area ratio and a 1:1,000 volume ratio."
               }
             },
             {
               "@type": "Question",
-              "name": "Which scale is used for floor plans?",
+              "name": "Which architectural floor plan scale is best—1:100 or 1:50?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Architectural floor plans commonly use metric scales of 1:50 or 1:100 for residential layouts, and 1:200 for larger commercial site plans. Imperial blueprints frequently use 1/4 inch = 1 foot (1:48) or 1/8 inch = 1 foot (1:96)."
+                "text": "Use 1:50 for detailed room layouts and interior elevations, and 1:100 or 1:200 for broader floor and site plans. Imperial blueprints commonly rely on 1/4\" = 1' (1:48) or 1/8\" = 1' (1:96), both available as quick preset ratios above."
               }
             },
             {
               "@type": "Question",
-              "name": "How to convert between different scales?",
+              "name": "How do I convert a drawing from 1:50 to 1:100 scale?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To convert a drawing from one scale to another, first determine the true real-world dimension by multiplying the original drawing size by its scale denominator. Then divide that real-world measurement by the new scale denominator to obtain the updated scale drawing length."
+                "text": "First switch to Scale -> Real with denominator 50 to recover the true dimension (Real Size = Scaled Size x 50). Then switch to Real -> Scale with denominator 100 to divide by 100—halving a 1:50 drawing length when moving to 1:100."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does a map scale calculator convert 1:25,000 cm to km?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Multiply the map distance in centimeters by 25,000, then divide by 100,000 to express the ground distance in kilometers. For example, 4 cm at 1:25,000 equals 100,000 cm or 1 km, which Scale -> Real automatically surfaces in the multi-unit breakdown."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I mix metric and imperial scale conversion units like meters to feet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The calculator normalizes inputs across m, cm, mm, km, in, ft, and yd through a base-meter table before applying the scale ratio, and displays equivalents in all six standard output units. For broader unit conversions, see our Unit Converter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does an enlargement scale factor like 2:1 work in mechanical drawing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An enlargement ratio such as 2:1 makes the drawing twice as large as the real part, corresponding to a 1:N denominator of 0.5 in Real -> Scale (Real / 0.5 = Real x 2). In Find Scale, entering a larger scaled value than real value produces a denominator below 1."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I use a scale model ratio like 1:72 or 1:35 for 3D printing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Select Real -> Scale, enter your part's real dimension, and click the 1:35 or 1:72 preset (or type another denominator) to get the target miniature length. Convert that result to your slicer's unit before exporting, and verify wall thickness separately for 3D printing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this a free online scale factor calculator, and what if the denominator is zero?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it is free to use in your browser with no sign-up required. If the scale denominator is zero or blank in Real -> Scale or Scale -> Real, the script falls back to 1 to avoid division by zero; outputs round up to 4 decimals (2 in Find Scale)."
               }
             }
           ]
         }
-      ]
-    }
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
@@ -322,7 +318,7 @@
                 <div class="pl-3 pt-1 space-y-1">
                     <a href="unit-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Unit Converter</a>
                     <a href="cgpa-to-percentage-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">CGPA to Percentage Converter</a>
-                    <a href="cgpa-to-percentage-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SGPA to Percentage Converter</a>
+                    <a href="sgpa-to-percentage-converter.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SGPA to Percentage Converter</a>
                     <a href="sgpa-to-cgpa-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">SGPA to CGPA Calculator</a>
                     <a href="marks-to-percentage-calculator.html" class="block py-1.5 text-sm text-slate-600 transition-colors duration-200 ease-out hover:text-brand-600">Marks to Percentage</a>
                 </div>
@@ -376,13 +372,12 @@
                         Scale Calculator – <span class="text-brand-600 dark:text-brand-300">Free Scale Conversion &amp; Scale Factor Tool</span>
                     </h1>
                     <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-                        Scale Calculator is a free online tool that converts real-world measurements into scaled drawing or model sizes, and
-                        vice versa. It is highly useful for architecture, engineering drawings, maps, model making, and blueprints. Simply enter
-                        the scale factor (such as 1:50, 1:100, etc.) to get instant results.
+                        Scale Calculator is a free online tool that converts real-world measurements into scaled drawing or model sizes, calculates true sizes from blueprints, and finds unknown scale factors (1:N). Ideal for architecture, engineering drawings, maps, and scale models, it delivers instant results across metric and imperial units.
                     </p>
                 </div>
             </div>
         </section>
+
         
         <!-- Interactive Scale Calculator Section -->
         <section class="py-10 bg-slate-50 dark:bg-slate-950 min-h-[600px]" id="calculator">
@@ -551,312 +546,370 @@
             
         </section>
 
+        
+
         <!-- Main Article & Educational Content Container -->
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
+
+            <nav aria-label="Page Sections" class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500 px-2">Quick Jump:</span>
+                <a href="#scale-formulas" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-brand-100 text-slate-700 hover:text-brand-700 text-xs font-semibold transition-colors">
+                    Formulas
+                </a>
+                <a href="#worked-examples" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-brand-100 text-slate-700 hover:text-brand-700 text-xs font-semibold transition-colors">
+                    Worked Examples
+                </a>
+                <a href="#scale-ratios-chart" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-brand-100 text-slate-700 hover:text-brand-700 text-xs font-semibold transition-colors">
+                    Scale Ratios Chart
+                </a>
+                <a href="#unit-conversion" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-brand-100 text-slate-700 hover:text-brand-700 text-xs font-semibold transition-colors">
+                    Unit Conversion
+                </a>
+                <a href="#scale-factor" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-brand-100 text-slate-700 hover:text-brand-700 text-xs font-semibold transition-colors">
+                    What is Scale Factor?
+                </a>
+            </nav>
+
+
            <!-- Section B: How to Use the Scale Calculator -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
                         <span>Step-by-Step Guide</span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         How to Use the Scale Calculator
                     </h2>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                </header>
+            
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
                         <h3 class="text-base font-bold text-slate-900">Select Calculation Mode</h3>
                         <p class="text-xs leading-relaxed text-slate-600">Choose between <strong class="text-slate-800">Real → Scale</strong>, <strong class="text-slate-800">Scale → Real</strong>, or <strong class="text-slate-800">Find Scale Factor</strong> depending on your known variables.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
                         <h3 class="text-base font-bold text-slate-900">Enter Scale Ratio</h3>
                         <p class="text-xs leading-relaxed text-slate-600">Input your target ratio (e.g., 1:50, 1:100) or pick a standard preset button like architecture or map scales.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
                         <h3 class="text-base font-bold text-slate-900">Provide Measurement &amp; Unit</h3>
                         <p class="text-xs leading-relaxed text-slate-600">Enter the measurement value and choose your measurement unit (meters, centimeters, feet, or inches).</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">4</div>
                         <h3 class="text-base font-bold text-slate-900">View Converted Results</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Click <strong class="text-slate-800">Calculate</strong> to instantly view scaled outputs across all common units alongside a visual proportion graph.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Click <strong class="text-slate-800">Calculate</strong> (or type live) to instantly view converted dimensions across 6 metric and imperial units (mm, cm, m, in, ft, yd) along with the exact formula and one-click result copy.</p>
+                    </li>
+                </ol>
             </section>
+
 
             <!-- Section C & Section D: Unit Conversion & Scale Factor -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <!-- Section C: What is Unit Conversion? -->
-                <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
-                        <span>Measurement Standards</span>
-                    </div>
-                    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">
-                        What is Unit Conversion?
-                    </h2>
+                <section id="unit-conversion" aria-labelledby="unit-conversion-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                    <header class="space-y-2">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                            <span>Measurement Standards</span>
+                        </div>
+                        <h2 id="unit-conversion-heading" class="text-2xl font-extrabold tracking-tight text-slate-900">
+                            What is Unit Conversion in Scale Calculations?
+                        </h2>
+                    </header>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Unit conversion is the process of changing a quantity from one unit of measurement to another while keeping the exact same physical value. In technical drafting and model creation, unit conversion allows engineers and architects to seamlessly convert between metric measurements (such as meters and centimeters) and imperial units (such as feet and inches). Utilizing an accurate <strong class="text-slate-800 font-semibold">scale conversion calculator</strong> ensures that dimensional accuracy is preserved across blueprints, engineering plans, map calculations, and scaled physical models.
+                        <strong class="text-slate-800 font-semibold">Unit conversion</strong> in scale calculations is the process of converting physical and drawing measurements into the same unit of length (such as meters, centimeters, feet, or inches) before computing a scale ratio. In technical drafting, using a dedicated <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Unit Converter</a> alongside standard metric and imperial tables from the <a href="https://nist.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">National Institute of Standards and Technology (NIST)</a> ensures accurate cross-system conversions.
+                    </p>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        For example, comparing a 5 m wall to a 10 cm drawing requires converting 5 m to 500 cm first (500 ÷ 10 = 50, or 1:50). This calculator automatically normalizes all inputs to base meters (1 in = 2.54 cm, 1 ft = 0.3048 m) so mixed-unit conversions remain error-free.
                     </p>
                 </section>
-
+            
                 <!-- Section D: What is a Scale Factor? -->
-                <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
-                        <span>Proportional Multiplier</span>
-                    </div>
-                    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">
-                        What is a Scale Factor?
-                    </h2>
+                <section id="scale-factor" aria-labelledby="scale-factor-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                    <header class="space-y-2">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                            <span>Proportional Multiplier</span>
+                        </div>
+                        <h2 id="scale-factor-heading" class="text-2xl font-extrabold tracking-tight text-slate-900">
+                            What is a Scale Factor? (1:N Ratio Explained)
+                        </h2>
+                    </header>
                     <div class="space-y-3 text-sm sm:text-base leading-relaxed text-slate-600">
                         <p>
-                            A <strong class="text-slate-800 font-semibold">scale factor</strong> is the ratio between the length of a representation (such as a blueprint, map, or miniature model) and the actual corresponding real-world length. Expressed as 1:N (or 1/N), it represents how many times larger or smaller the real object is compared to its scaled counterpart.
+                            A <strong class="text-slate-800 font-semibold">scale factor</strong> is the numerical ratio between the dimensions of a scaled drawing or model and the corresponding real-world object. Written as 1:N or a fraction 1/N (which you can explore with our <a href="ratio-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Ratio Calculator</a>), it shows how many times smaller or larger a representation is—for example, a <strong class="text-slate-800 font-semibold">1:100</strong> scale factor means 1 cm on paper equals 100 cm (1 m) in reality.
                         </p>
                         <p>
-                            For example, a scale factor ratio of <strong class="text-slate-800 font-semibold">1:100</strong> means that 1 unit on paper or in a model represents 100 of the same units in real life. If a wall is 10 meters (1000 cm) long in real life, it will measure 10 cm on a 1:100 scale architectural drawing. Using a reliable <strong class="text-slate-800 font-semibold">scale factor calculator</strong> eliminates manual math errors and guarantees exact proportions.
+                            Reduction scales (1:N, where N &gt; 1) shrink large structures like buildings or maps to fit on paper, whereas enlargement scales (N:1, such as 2:1 or 10:1) magnify tiny mechanical or electronic parts for clear inspection. Using a reliable <strong class="text-slate-800 font-semibold">scale factor calculator</strong> eliminates manual math errors and guarantees exact proportions across both reduction and enlargement drawings.
                         </p>
                     </div>
                 </section>
             </div>
 
+
+
             <!-- Section E: Scale Conversion Formulas -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+            <section id="scale-formulas" aria-labelledby="formulas-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
                         <span>Formulas</span>
                     </div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Scale Conversion Formulas
+                    <h2 id="formulas-heading" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Scale Conversion &amp; Scale Factor Formulas
                     </h2>
-                </div>
-
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Scale calculations use a proportional scale ratio (<strong class="text-slate-800 font-semibold">1:N</strong>) or scale factor (<strong class="text-slate-800 font-semibold">1/N</strong>) to link physical dimensions with drawings. Reduction scales (<strong class="text-slate-800 font-semibold">N &gt; 1</strong>) shrink large structures for blueprints, whereas enlargement scales (<strong class="text-slate-800 font-semibold">N &lt; 1</strong>, such as 2:1) magnify small mechanical components.
+                    </p>
+                </header>
+            
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-rose-50 rounded-xl p-4 border border-rose-200 space-y-2">
-                        <div class="text-xs font-bold uppercase tracking-wider text-rose-700">Scaled Size Formula</div>
+                    <article class="bg-rose-50 rounded-xl p-4 border border-rose-200 space-y-2">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-700">Scaled Size (Drawing) Formula</h3>
                         <div class="text-sm font-bold text-slate-900 font-mono">Scaled Size = Real Size ÷ Scale Denominator</div>
                         <div class="text-xs text-slate-600">Example: 500 cm ÷ 50 = 10 cm</div>
-                    </div>
-                    <div class="bg-brand-50 rounded-xl p-4 border border-brand-200 space-y-2">
-                        <div class="text-xs font-bold uppercase tracking-wider text-brand-700">Real Size Formula</div>
+                    </article>
+                    <article class="bg-brand-50 rounded-xl p-4 border border-brand-200 space-y-2">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-brand-700">Real Size (Actual) Formula</h3>
                         <div class="text-sm font-bold text-slate-900 font-mono">Real Size = Scaled Size × Scale Denominator</div>
                         <div class="text-xs text-slate-600">Example: 10 cm × 50 = 500 cm (5 m)</div>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-emerald-200 space-y-2">
-                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Scale Factor Formula</div>
-                        <div class="text-sm font-bold text-slate-900 font-mono">Scale Factor = Real Size ÷ Scaled Size</div>
+                    </article>
+                    <article class="bg-emerald-50 rounded-xl p-4 border border-emerald-200 space-y-2">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-700">Scale Factor Formula</h3>
+                        <div class="text-sm font-bold text-slate-900 font-mono">Scale Factor (N) = Real Size ÷ Scaled Size</div>
                         <div class="text-xs text-slate-600">Example: 1200 cm ÷ 12 cm = 100 (1:100)</div>
+                    </article>
+                </div>
+            
+                <aside class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-800">Linear vs. Area &amp; Volume Scaling Note</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed text-slate-600">
+                        The formulas above apply to <strong class="text-slate-800 font-semibold">linear dimensions</strong> (length, width, height) at a ratio of <strong class="text-slate-800 font-semibold">1:N</strong>. When scaling two-dimensional surface area, square the scale denominator (<strong class="text-slate-800 font-semibold">1:N²</strong>), and when scaling three-dimensional volume or mass, cube the denominator (<strong class="text-slate-800 font-semibold">1:N³</strong>).
+                    </p>
+                </aside>
+            </section>
+
+            <!-- Section F: Worked Examples -->
+            <section id="worked-examples" aria-labelledby="examples-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                        <span>Practical Guide</span>
                     </div>
+                    <h2 id="examples-heading" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Step-by-Step Scale Calculation Worked Examples
+                    </h2>
+                    <p class="text-sm text-slate-600">
+                        Learn how to convert real-world measurements to drawing dimensions and calculate scale factors using standard metric and imperial ratios.
+                    </p>
+                </header>
+            
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Example 1 -->
+                    <article class="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-3">
+                        <h3 class="text-base font-bold text-slate-900">
+                            1. How to Calculate 1:50 Scale for an Architectural Floor Plan
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800">Problem:</strong> Find the drawing length for a real wall measuring 5 meters using a standard 1:50 architectural scale ratio.
+                        </p>
+                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
+                            <div>Real Length = 5 m × 100 = 500 cm</div>
+                            <div>Drawing Length = 500 cm ÷ 50 = <strong class="text-brand-600">10 cm</strong></div>
+                        </div>
+                    </article>
+            
+                    <!-- Example 2 -->
+                    <article class="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-3">
+                        <h3 class="text-base font-bold text-slate-900">
+                            2. How to Convert Topographic Map Scale (1:25,000) to Real Distance
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800">Problem:</strong> Calculate the actual ground distance if a route measures 4 cm on a 1:25,000 scale map.
+                        </p>
+                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
+                            <div>Real Distance = 4 cm × 25,000 = 100,000 cm</div>
+                            <div>Converted to km = 100,000 cm ÷ 100,000 = <strong class="text-brand-600">1 km</strong></div>
+                        </div>
+                    </article>
+            
+                    <!-- Example 3 -->
+                    <article class="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-3">
+                        <h3 class="text-base font-bold text-slate-900">
+                            3. How to Find the Scale Factor from Real & Drawing Dimensions
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800">Problem:</strong> Determine the scale ratio when a 12-meter building length is drawn as 12 cm on paper.
+                        </p>
+                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
+                            <div>Real = 12 m = 1,200 cm | Drawing = 12 cm</div>
+                            <div>Scale Factor = 1,200 ÷ 12 = 100 → <strong class="text-brand-600">Ratio 1:100</strong></div>
+                        </div>
+                    </article>
+            
+                    <!-- Example 4 -->
+                    <article class="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-3">
+                        <h3 class="text-base font-bold text-slate-900">
+                            4. How to Calculate Imperial Blueprint Scale (1/4&quot; = 1&apos;)
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800">Problem:</strong> Convert a 16-foot real structural beam to blueprint inches using a 1/4&quot; = 1&apos; (1:48) imperial scale.
+                        </p>
+                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
+                            <div>Scale Ratio = 0.25 in : 12 in → 1:48</div>
+                            <div>Drawing Length = (16 × 12 in) ÷ 48 = <strong class="text-brand-600">4 in</strong></div>
+                        </div>
+                    </article>
                 </div>
             </section>
 
-            <!-- Section F: Common Scale Ratios Table -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+
+
+
+            <!-- Section G: Common Scale Ratios Table -->
+            <section id="scale-ratios-chart" aria-labelledby="ratios-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
                         <span>Industry Standards</span>
                     </div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Common Scale Ratios
+                    <h2 id="ratios-heading" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Common Scale Ratios Chart (Architecture, Maps &amp; Models)
                     </h2>
-                    <p class="text-sm sm:text-base text-slate-600">Standard scale conversion factors used across professional fields:</p>
-                </div>
-
+                    <p class="text-sm sm:text-base text-slate-600">
+                        Standard scale conversion factors and real-world equivalents used across professional fields:
+                    </p>
+                </header>
+            
                 <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse">
+                    <table class="w-full text-left border-collapse" aria-label="Common Scale Ratios by Industry">
+                        <caption class="sr-only">Common Scale Ratios Chart for Architecture, Maps, Engineering, and Scale Models</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th class="p-3 rounded-l-xl">Field</th>
-                                <th class="p-3">Common Scales</th>
-                                <th class="p-3 rounded-r-xl">Typical Use Case</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Industry / Field</th>
+                                <th scope="col" class="p-3">Common Scale Ratios</th>
+                                <th scope="col" class="p-3">Quick Equivalent</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Typical Use Case</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Architecture</td>
+                                <td class="p-3 font-bold text-slate-900">Architecture (Metric)</td>
                                 <td class="p-3 font-mono text-xs font-bold text-brand-600">1:50, 1:100, 1:200</td>
+                                <td class="p-3 font-mono text-xs text-slate-700">1 cm = 0.5 m, 1 m, 2 m</td>
                                 <td class="p-3 text-slate-600">Floor plans, interior layouts, structural elevations</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <td class="p-3 font-bold text-slate-900">Architecture (Imperial)</td>
+                                <td class="p-3 font-mono text-xs font-bold text-brand-600">1/4&quot; = 1&apos; (1:48), 1/8&quot; = 1&apos; (1:96)</td>
+                                <td class="p-3 font-mono text-xs text-slate-700">1 in = 4 ft, 8 ft</td>
+                                <td class="p-3 text-slate-600">U.S. residential construction blueprints, framing &amp; elevation sheets</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
                                 <td class="p-3 font-bold text-slate-900">Maps &amp; Cartography</td>
                                 <td class="p-3 font-mono text-xs font-bold text-brand-600">1:25,000, 1:50,000</td>
-                                <td class="p-3 text-slate-600">Topographic maps, regional hiking blueprints, urban planning</td>
+                                <td class="p-3 font-mono text-xs text-slate-700">1 cm = 250 m, 500 m</td>
+                                <td class="p-3 text-slate-600">Topographic maps (see <a href="https://usgs.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">USGS Map Scales Guide</a>), regional hiking maps, urban planning</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Scale Models</td>
-                                <td class="p-3 font-mono text-xs font-bold text-brand-600">1:35, 1:48, 1:72</td>
-                                <td class="p-3 text-slate-600">Military vehicles, aircraft miniatures, 3D printing dioramas</td>
+                                <td class="p-3 font-bold text-slate-900">Scale Models &amp; Hobby</td>
+                                <td class="p-3 font-mono text-xs font-bold text-brand-600">1:35, 1:64, 1:72, 1:87 (HO)</td>
+                                <td class="p-3 font-mono text-xs text-slate-700">1 cm = 35 cm to 87 cm</td>
+                                <td class="p-3 text-slate-600">Military vehicles, diecast cars, aircraft miniatures, HO model trains</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-slate-900">Civil Engineering</td>
-                                <td class="p-3 font-mono text-xs font-bold text-brand-600">1:10, 1:20, 1:5</td>
-                                <td class="p-3 text-slate-600">Detailed component drawings, mechanical assemblies</td>
+                                <td class="p-3 font-bold text-slate-900">Mechanical &amp; Civil Eng.</td>
+                                <td class="p-3 font-mono text-xs font-bold text-brand-600">1:5, 1:10, 1:20, 2:1</td>
+                                <td class="p-3 font-mono text-xs text-slate-700">1 cm = 5 cm to 20 cm</td>
+                                <td class="p-3 text-slate-600">Detailed component drawings, mechanical assemblies, enlarged parts</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
 
-            <!-- Section G: Worked Examples -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
-                        <span>Worked Examples</span>
-                    </div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Worked Examples
-                    </h2>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
-                        <h3 class="text-base font-bold text-slate-900">Example 1 – Architectural Floor Plan</h3>
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            <strong class="text-slate-800">Problem:</strong> Calculate drawing length for a real wall measuring 5 meters using an <strong class="text-slate-800">architectural scale calculator</strong> ratio of 1:50.
-                        </p>
-                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
-                            <div>Real Length = 5 m = 500 cm</div>
-                            <div>Drawing Length = 500 cm ÷ 50 = <strong class="text-brand-600">10 cm</strong></div>
-                        </div>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
-                        <h3 class="text-base font-bold text-slate-900">Example 2 – Map Scale Conversion</h3>
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            <strong class="text-slate-800">Problem:</strong> Find real distance if distance on a 1:25,000 scale topographic map measures 4 cm.
-                        </p>
-                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
-                            <div>Real Distance = 4 cm × 25,000 = 100,000 cm</div>
-                            <div>Converted = 100,000 cm ÷ 100,000 = <strong class="text-brand-600">1 km</strong></div>
-                        </div>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
-                        <h3 class="text-base font-bold text-slate-900">Example 3 – Finding Scale Factor</h3>
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            <strong class="text-slate-800">Problem:</strong> Determine scale factor when a real building length of 12 meters is represented as 12 cm on paper.
-                        </p>
-                        <div class="text-xs font-mono bg-white p-3 rounded-lg border border-slate-200 text-slate-800 space-y-1">
-                            <div>Real = 12 m = 1200 cm | Drawing = 12 cm</div>
-                            <div>Scale Factor = 1200 ÷ 12 = 100 → <strong class="text-brand-600">Ratio 1:100</strong></div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <!-- Section H: Applications of Scale Calculator -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+            <section id="use-cases" aria-labelledby="use-cases-heading" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
                         <span>Use Cases</span>
                     </div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Applications of Scale Calculator
+                    <h2 id="use-cases-heading" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Real-World Applications of Scale &amp; Ratio Conversion
                     </h2>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="text-brand-600">
-                            <span class="inline-flex items-center gap-1.5">
-                                <svg class="size-4.5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
-                                    <path d="M48 0C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h96v-80c0-26.5 21.5-48 48-48s48 21.5 48 48v80h96c26.5 0 48-21.5 48-48V48c0-26.5-21.5-48-48-48zm16 240c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm112-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16v-32c0-8.8 7.2-16 16-16m80 16c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16zM80 96h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16v-32c0-8.8 7.2-16 16-16m80 16c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16zm112-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16v-32c0-8.8 7.2-16 16-16" />
-                                </svg>
-                            </span>
-                        </div>
+                </header>
+            
+                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-600">Buildings &amp; Interiors</div>
                         <h3 class="text-base font-bold text-slate-900">Architecture &amp; Interior Design</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Drafting room floor plans, furniture placement diagrams, and building elevations accurately.</p>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="text-brand-600">
-                            <span class="inline-flex items-center gap-1.5">
-                                <svg class="size-4.5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
-                                    <path d="M32 32C14.3 32 0 46.3 0 64s14.3 32 32 32h40v64H0v128c53 0 96 43 96 96v64c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32v-64c0-53 43-96 96-96s96 43 96 96v64c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32v-64c0-53 43-96 96-96V160h-72V96h40c17.7 0 32-14.3 32-32s-14.3-32-32-32zm424 64v64h-80V96zm-128 0v64h-80V96zm-128 0v64h-80V96z" />
-                                </svg>
-                            </span>
-                        </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Drafting room floor plans (1:50, 1:100), furniture placement layouts, and building elevations accurately.</p>
+                    </li>
+            
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-600">Infrastructure &amp; Survey</div>
                         <h3 class="text-base font-bold text-slate-900">Civil Engineering &amp; Site Plans</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Translating real site surveys into manageable technical drawings and construction blueprints.</p>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <p class="text-xs leading-relaxed text-slate-600">Translating real land surveys into manageable technical drawings and construction blueprints.</p>
+                    </li>
+            
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="text-xs font-bold uppercase tracking-wider text-brand-600">Models &amp; CAD</div>
                         <h3 class="text-base font-bold text-slate-900">Model Making &amp; 3D Printing</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Rescaling 3D CAD assets and physical model kits for miniature display and prototyping.</p>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="text-brand-600">
-                            <span class="inline-flex items-center gap-1.5">
-                                <svg class="size-4.5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
-                                    <path d="m384 476.1l-192-54.9V35.9l192 54.9zm32-1.2V88.4l127.1-50.9c15.8-6.3 32.9 5.3 32.9 22.3v334.8c0 9.8-6 18.6-15.1 22.3L416 474.8zM15.1 95.1L160 37.2v386.5L32.9 474.5C17.1 480.8 0 469.2 0 452.2V117.4c0-9.8 6-18.6 15.1-22.3" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-slate-900">Cartography &amp; Maps</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Estimating real geographical distances between points on physical or digital maps.</p>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="text-brand-600">
-                            <span class="inline-flex items-center gap-1.5">
-                                <svg class="size-4.5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
-                                    <path d="M495.9 166.6c3.2 8.7.5 18.4-6.4 24.6l-43.3 39.4c1.1 8.3 1.7 16.8 1.7 25.4s-.6 17.1-1.7 25.4l43.3 39.4c6.9 6.2 9.6 15.9 6.4 24.6c-4.4 11.9-9.7 23.3-15.8 34.3l-4.7 8.1c-6.6 11-14 21.4-22.1 31.2c-5.9 7.2-15.7 9.6-24.5 6.8l-55.7-17.7c-13.4 10.3-28.2 18.9-44 25.4l-12.5 57.1c-2 9.1-9 16.3-18.2 17.8c-13.8 2.3-28 3.5-42.5 3.5s-28.7-1.2-42.5-3.5c-9.2-1.5-16.2-8.7-18.2-17.8l-12.5-57.1c-15.8-6.5-30.6-15.1-44-25.4l-55.6 17.8c-8.8 2.8-18.6.3-24.5-6.8c-8.1-9.8-15.5-20.2-22.1-31.2l-4.7-8.1c-6.1-11-11.4-22.4-15.8-34.3c-3.2-8.7-.5-18.4 6.4-24.6l43.3-39.4c-1.1-8.4-1.7-16.9-1.7-25.5s.6-17.1 1.7-25.4l-43.3-39.4c-6.9-6.2-9.6-15.9-6.4-24.6c4.4-11.9 9.7-23.3 15.8-34.3l4.7-8.1c6.6-11 14-21.4 22.1-31.2c5.9-7.2 15.7-9.6 24.5-6.8l55.7 17.7c13.4-10.3 28.2-18.9 44-25.4l12.5-57.1c2-9.1 9-16.3 18.2-17.8C227.3 1.2 241.5 0 256 0s28.7 1.2 42.5 3.5c9.2 1.5 16.2 8.7 18.2 17.8l12.5 57.1c15.8 6.5 30.6 15.1 44 25.4l55.7-17.7c8.8-2.8 18.6-.3 24.5 6.8c8.1 9.8 15.5 20.2 22.1 31.2l4.7 8.1c6.1 11 11.4 22.4 15.8 34.3zM256 336a80 80 0 1 0 0-160a80 80 0 1 0 0 160" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-slate-900">Mechanical Drawings</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Scaling precision machine parts and complex mechanical assembly diagrams.</p>
-                    </div>
-
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="text-brand-600">
-                            <span class="inline-flex items-center gap-1.5">
-                                <svg class="size-5 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
-                                    <path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9V320c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6c-3.2 4.3-4.1 9.9-2.3 15s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7.3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7c-3.2-14.2-7.5-28.7-13.5-42v-24.6c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5.8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1l280.6-101c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1c-7.6-2.7-15.6-4.1-23.7-4.1M128 408c0 35.3 86 72 192 72s192-36.7 192-72l-15.3-145.4L354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6l-142.2-51.4z" />
-                                </svg>
-                            </span>
-                        </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Rescaling 3D STL/CAD assets and physical hobby model kits (1:35, 1:72, HO scale) for miniature prototyping.</p>
+                    </li>
+            
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-600">Navigation &amp; GIS</div>
+                        <h3 class="text-base font-bold text-slate-900">Cartography &amp; Topographic Maps</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Estimating real ground distances between points on 1:25,000 or 1:50,000 physical and digital maps.</p>
+                    </li>
+            
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-600">Manufacturing</div>
+                        <h3 class="text-base font-bold text-slate-900">Mechanical &amp; CAD Drawings</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Scaling precision machine parts (enlargement scales like 2:1 or 5:1) and mechanical assembly diagrams.</p>
+                    </li>
+            
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-600">STEM &amp; Math</div>
                         <h3 class="text-base font-bold text-slate-900">Education &amp; Geometry</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Teaching proportional reasoning, geometry ratios, and spatial transformation concepts.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Teaching proportional reasoning, similar triangle ratios, and 2D/3D spatial transformation concepts.</p>
+                    </li>
+                </ul>
             </section>
+
+
 
             <!-- Visual Architectural & Ratio SVG Diagrams -->
             <section class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 border border-brand-500/30 text-xs font-bold uppercase tracking-wider">
                         <span>Visual Reference</span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                        Visual Blueprint &amp; Scale Ratio Reference
+                        Visual Blueprint &amp; Scale Proportionality Diagrams
                     </h2>
-                </div>
-
+                </header>
+            
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <!-- SVG Visual Chart 1: Scale Ratio Illustration -->
                     <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700 text-center space-y-2">
                         <div class="text-xs font-bold text-brand-300 uppercase tracking-wider">Scale Proportionality (1:1 vs 1:50)</div>
-                        <svg viewBox="0 0 300 160" class="w-full h-auto max-h-40 mx-auto rounded-lg bg-white p-2">
+                        <svg viewBox="0 0 300 160" role="img" aria-label="Scale proportionality diagram comparing 1:1 real size to 1:50 scaled size" class="w-full h-auto max-h-40 mx-auto rounded-lg bg-white p-2">
                             <!-- Real Box (1:1) -->
                             <rect x="20" y="20" width="120" height="120" fill="#4f46e5" fill-opacity="0.15" stroke="#4f46e5" stroke-width="2" stroke-dasharray="4" />
                             <text x="80" y="85" text-anchor="middle" font-size="12" fill="#312e81" font-weight="bold">Real Size (1:1)</text>
-
+            
                             <!-- Scaled Box (1:50) -->
                             <rect x="180" y="60" width="40" height="40" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="2" />
                             <text x="200" y="85" text-anchor="middle" font-size="10" fill="#047857" font-weight="bold">Scale Size</text>
                         </svg>
                         <p class="text-xs text-slate-300">Comparison of true dimension vs. scaled footprint.</p>
                     </div>
-
+            
                     <!-- SVG Visual Chart 2: Architectural Plan Vector -->
                     <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700 text-center space-y-2">
                         <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider">Floor Plan Grid (1:100 Scale)</div>
-                        <svg viewBox="0 0 300 160" class="w-full h-auto max-h-40 mx-auto rounded-lg bg-slate-900 p-2 border border-slate-700">
+                        <svg viewBox="0 0 300 160" role="img" aria-label="1:100 architectural floor plan diagram showing a 5m by 4m living room scaled to 5cm" class="w-full h-auto max-h-40 mx-auto rounded-lg bg-slate-900 p-2 border border-slate-700">
                             <!-- Grid lines -->
                             <path d="M 0,20 L 300,20 M 0,60 L 300,60 M 0,100 L 300,100 M 0,140 L 300,140" stroke="#334155" stroke-width="1" />
                             <path d="M 50,0 L 50,160 M 110,0 L 110,160 M 170,0 L 170,160 M 230,0 L 230,160" stroke="#334155" stroke-width="1" />
@@ -867,11 +920,13 @@
                             <line x1="50" y1="115" x2="170" y2="115" stroke="#34d399" stroke-width="1.5" />
                             <text x="110" y="130" text-anchor="middle" font-size="10" fill="#6ee7b7">5 cm on drawing</text>
                         </svg>
-                        <p class="text-xs text-slate-300">Architectural Blueprint blueprint layout visualization.</p>
+                        <p class="text-xs text-slate-300">Architectural blueprint layout visualization at a 1:100 scale (5 m real wall = 5 cm on paper).</p>
                     </div>
                 </div>
             </section>
+
            
+            <!-- Section I: Frequently Asked Questions (FAQ) -->
             <!-- Section I: Frequently Asked Questions (FAQ) -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -886,14 +941,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How do I calculate scale factor?
+                                    How do I find the scale factor from a drawing and real size?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        To calculate the scale factor, divide the real size length by the scaled size length in the same unit. For instance, if a real wall of 1000 cm is represented by 10 cm on paper, 1000 divided by 10 gives a scale ratio denominator of 100, which means a 1:100 scale factor.
+                                        Divide the real-world length by the scaled drawing length in matching units using Scale Factor (N) = Real Size ÷ Scaled Size. For example, if a 12 m (1,200 cm) wall is drawn as 12 cm, N = 100 (1:100). Select <strong>Find Scale</strong> in the calculator to compute the 1:N ratio automatically.
                                     </p>
                                 </div>
                             </div>
@@ -903,14 +958,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is the difference between scale and scale factor?
+                                    What is the difference between a scale ratio and a scale factor?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Scale is a proportional ratio comparing drawing or model dimensions to real-world measurements, such as 1:50 or 1/4 inch = 1 foot. Scale factor is the numerical multiplier or conversion factor used to scale dimensions up or down proportionately.
+                                        A scale ratio expresses the proportional comparison between a drawing or model and reality—such as 1:50 or 1/4&quot; = 1&apos;—whereas the scale factor is the numerical multiplier used to resize dimensions. In this scale conversion calculator, entering 50 in the <strong>1 : N</strong> field sets a 1:50 reduction ratio.
                                     </p>
                                 </div>
                             </div>
@@ -920,14 +975,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I use this for area and volume scaling?
+                                    Can I use this scale calculator for area and volume scaling?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        This scale calculator focuses on linear length dimensions. For area calculations, square the scale factor (N²). For volume calculations, cube the scale factor (N³). For example, a 1:10 linear scale equals a 1:100 area scale and a 1:1000 volume scale.
+                                        No, this tool calculates linear length dimensions only, so area and volume scale factors must be adjusted manually. Square the denominator for area (1:N²) and cube it for volume (1:N³): a 1:10 linear scale equals a 1:100 area ratio and a 1:1,000 volume ratio.
                                     </p>
                                 </div>
                             </div>
@@ -937,14 +992,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Which scale is used for floor plans?
+                                    Which architectural floor plan scale is best—1:100 or 1:50?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Architectural floor plans commonly use metric scales of 1:50 or 1:100 for residential layouts, and 1:200 for larger commercial site plans. Imperial blueprints frequently use 1/4 inch = 1 foot (1:48) or 1/8 inch = 1 foot (1:96).
+                                        Use 1:50 for detailed room layouts and interior elevations, and 1:100 or 1:200 for broader floor and site plans. Imperial blueprints commonly rely on 1/4&quot; = 1&apos; (1:48) or 1/8&quot; = 1&apos; (1:96), both available as quick preset ratios above.
                                     </p>
                                 </div>
                             </div>
@@ -954,14 +1009,99 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How to convert between different scales?
+                                    How do I convert a drawing from 1:50 to 1:100 scale?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        To convert a drawing from one scale to another, first determine the true real-world dimension by multiplying the original drawing size by its scale denominator. Then divide that real-world measurement by the new scale denominator to obtain the updated scale drawing length.
+                                        First switch to <strong>Scale → Real</strong> with denominator 50 to recover the true dimension (Real Size = Scaled Size × 50). Then switch to <strong>Real → Scale</strong> with denominator 100 to divide by 100—halving a 1:50 drawing length when moving to 1:100.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 6 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does a map scale calculator convert 1:25,000 cm to km?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Multiply the map distance in centimeters by 25,000, then divide by 100,000 to express the ground distance in kilometers. For example, 4 cm at 1:25,000 equals 100,000 cm or 1 km, which <strong>Scale → Real</strong> automatically surfaces in the multi-unit breakdown.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 7 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Can I mix metric and imperial scale conversion units like meters to feet?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Yes. The calculator normalizes inputs across m, cm, mm, km, in, ft, and yd through a base-meter table before applying the scale ratio, and displays equivalents in all six standard output units. For broader unit conversions, see our <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Unit Converter</a>.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 8 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does an enlargement scale factor like 2:1 work in mechanical drawing?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        An enlargement ratio such as 2:1 makes the drawing twice as large as the real part, corresponding to a 1:N denominator of 0.5 in <strong>Real → Scale</strong> (Real ÷ 0.5 = Real × 2). In <strong>Find Scale</strong>, entering a larger scaled value than real value produces a denominator below 1.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How do I use a scale model ratio like 1:72 or 1:35 for 3D printing?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Select <strong>Real → Scale</strong>, enter your part&apos;s real dimension, and click the 1:35 or 1:72 preset (or type another denominator) to get the target miniature length. Convert that result to your slicer&apos;s unit before exporting, and verify wall thickness separately for 3D printing.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Is this a free online scale factor calculator, and what if the denominator is zero?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Yes, it is free to use in your browser with no sign-up required. If the scale denominator is zero or blank in <strong>Real → Scale</strong> or <strong>Scale → Real</strong>, the script falls back to 1 to avoid division by zero; outputs round up to 4 decimals (2 in <strong>Find Scale</strong>).
                                     </p>
                                 </div>
                             </div>
@@ -974,7 +1114,7 @@
     </main>
 
     <!-- Section J: Related Calculators Grid -->
-    <section class="py-4 bg-white border-t border-slate-200">
+    <aside class="py-4 bg-white border-t border-slate-200">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
             <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Explore Related Calculators</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -1013,22 +1153,22 @@
                 </a>
             </div>
         </div>
-    </section>
+    </aside>
 
     <!-- Multi-column Footer -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
                 <!-- Brand Column -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 text-white font-bold text-lg">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                        <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white text-sm">
                             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                        <span>Calculator<span class="text-brand-300">-Pro</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
@@ -1040,10 +1180,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>

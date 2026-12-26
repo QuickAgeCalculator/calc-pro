@@ -7,7 +7,7 @@
     
     
 
-    <!-- === EDITABLE: SEO TITLE & META === -->
+    
     <title>Free Discount Calculator - Sale Price & Percent Off Calculator Online</title>
     <meta name="description" content="Use our free discount calculator online. Easily compute sale prices, percentage discounts, percent off, stacked double discounts, and savings with tax.">
     <meta name="keywords" content="discount calculator, sale price calculator, percent off calculator, discount percentage calculator, percentage discount calculator, sale price calculator online, discount calculator online">
@@ -25,9 +25,9 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free Discount Calculator - Sale Price & Percent Off Calculator Online">
     <meta name="twitter:description" content="Calculate sale prices, percentage off, double discounts, and tax instantly with Calculator Pro's free online discount calculator.">
-    <!-- === EDITABLE: SEO TITLE & META END === -->
+    
 
-    <!-- === LOCKED: START (TAILWIND V4 CDN & DESIGN SYSTEM) === -->
+    
     <!-- Tailwind CSS v4 Browser CDN -->
     
         <link rel="preload" href="./css/styles.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -37,83 +37,119 @@
     
     
     <!-- JSON-LD Structured Data for FAQ Schema -->
+    <!-- Structured Data: WebApplication & FAQPage Schema -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How many days between two dates calculator works accurately?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Our free days between dates calculator online measures exact calendar durations using the Gregorian calendar system. It accurately computes leap years, month length variations (28, 30, 31 days), and provides broken-down options for inclusive or exclusive day counting."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I calculate future date from today free?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Simply switch to the 'Add / Subtract Days' tab in our online date calculator, select your start date (or click 'Today'), choose 'Add', enter the number of days, weeks, months, or years, and the tool will instantly output the exact future target date."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does this date calculator account for leap years?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes! The free online date difference calculator completely accounts for all Gregorian leap years (including February 29th extra day every 4 years except century years not divisible by 400)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How to calculate business days calculator free online?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enable the 'Calculate Business Days' checkbox under the Date Difference tool. You can customize standard weekend days (e.g., Saturday & Sunday or Friday & Saturday) to filter out non-working days from your timeframe."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is inclusive vs exclusive counting in date calculators?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Exclusive counting calculates the time strictly between two dates (End Date minus Start Date). Inclusive counting adds +1 day so that both the starting date and ending date themselves are counted as full days."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I subtract days from a date online without signing up?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes! Calculator Pro is a free online date calculator no sign up required. Select the Add/Subtract mode, choose 'Subtract', input your values, and view your result immediately."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is this exact days between two dates calculator free for commercial projects?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, our date arithmetic tool is 100% free for personal, educational, project management, and commercial business planning without limits."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does the date calculator days weeks months years breakdown work?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The tool converts calendar spans into both a detailed composite metric (Years + Months + Days) and total individual units like Total Days, Total Weeks, Total Hours, and Total Minutes."
-              }
-            }
-          ]
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the order of stacked discounts matter (e.g., 20% off then 10% off vs. 10% off then 20% off)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the order of stacked discounts does not change the final price because multiplication is commutative. Applying 20% off then 10% off on ₹1,000 yields ₹720 (0.80 × 0.90 = 0.72), the exact same result as 10% off then 20% off. Use Double Discount mode to verify successive markdowns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate a discount on MRP or GST-inclusive prices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the MRP or tax-inclusive price as the Original Price and set Tax / GST to 0% to see the markdown directly on that sticker total. If an invoice requires stripping inclusive GST first for accounting, calculate the base amount with our GST Calculator before applying promotional discounts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is sales tax or GST calculated before or after a discount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sales tax or GST is calculated after the discount is subtracted from the list price in this calculator. For example, ₹2,000 minus 20% equals ₹1,600, and any entered tax rate applies to that ₹1,600 subtotal rather than the original ₹2,000."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert a BOGO (Buy One Get One) deal into a percentage discount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the free or discounted value by the combined price of all items in the bundle, then multiply by 100. Buy One Get One Free equals 50% off across two identical items, while Buy One Get One at 50% off equals a 25% effective discount."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't 20% off plus 20% off equal 40% off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stacked percentage discounts apply to smaller bases, not the original tag price. A 20% markdown leaves 80% of the price, and a second 20% markdown takes 20% of that 80% (0.80 × 0.80 = 0.64), resulting in 36% total off rather than 40%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate discount percentage from original price and final price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Subtract the sale price from the original price, divide by the original price, and multiply by 100: ((Original − Sale) ÷ Original) × 100. Switch to Discount % Finder mode to enter both prices and read the savings rate immediately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the reverse discount calculator find the original price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reverse/Original mode divides the sale price paid by (1 − Discount % / 100). For example, ₹1,200 after a 25% discount divides by 0.75 to recover ₹1,600 as the original list price; inputs are capped below 100% to avoid division by zero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a discount percentage and a profit margin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discount percentage measures how much a retail price is reduced relative to its list price, whereas profit margin measures net profit as a share of revenue after cost of goods sold. A 20% discount does not automatically leave a 20% profit margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine a flat coupon amount with a percentage discount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This calculator accepts percentage inputs rather than a separate fixed-currency coupon field. To model a flat voucher manually, subtract the voucher amount from your Original Price first, then enter the remaining subtotal into Standard Discount mode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate 30% off or 75% off quickly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the original price by 0.70 for 30% off or by 0.25 for 75% off. For example, 30% off ₹5,000 leaves ₹3,500, and 75% off ₹5,000 leaves ₹1,250; type 30 or 75 directly into the discount field for live tax breakdowns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why might my checkout total differ by a few cents from the calculator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Small differences usually come from per-item rounding, shipping fees, loyalty credits, or retailer tax rules that round at each line item rather than on the combined subtotal. The calculator keeps full precision until formatting to two decimal places."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does changing the currency selector convert exchange rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, switching the currency selector only swaps the display symbol (₹, $, €, £, or A$) and number formatting; it does not perform live foreign-exchange conversion. Enter prices already denominated in the currency you want to inspect."
+          }
         }
+      ]
+             
+    }
     </script>
-    <!-- === LOCKED: END === -->
+      
+    
+    
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
 
-    <!-- === LOCKED: START (HEADER NAVIGATION) === -->
+    
     <!-- Header Navigation -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -345,14 +381,14 @@
             </details>
         </div>
     </header>
-    <!-- === LOCKED: END === -->
+    
 
     <!-- Main Content -->
     <main class="grow">
         <!-- Hero Section -->
         <section class="relative pt-10 pb-6 bg-gradient-to-b from-brand-50/70 via-white to-slate-50 overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-                <!-- === EDITABLE: H1 & SUBTITLE === -->
+                
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold uppercase tracking-wider mb-5 shadow-sm">
                     <svg class="w-3.5 h-3.5 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -360,11 +396,10 @@
                     Ultimate Discount Calculator &amp; Sale Price Calculator Online
                 </div>
                 <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
-                    Free Date Calculator – <span class="text-brand-600">Calculate Days Between Dates &amp; Add/Subtract Days</span>
+                    Ultimate <span class="text-brand-600">Discount Calculator</span> & Sale Price Calculator Online
                 </h1>
                 <p class="mt-3 text-slate-600 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-                    Welcome to Calculator Pro, the ultimate online discount calculator. Instantly compute your final <span class="font-semibold text-slate-800">sale price</span>, total <span class="font-semibold text-slate-800">amount
-                        saved</span>, percentage off, stacked double discounts, and sales tax with absolute precision.
+                    Instantly calculate final sale prices, total amount saved, discount percentages, and reverse original prices—complete with stacked double discounts and sales tax or GST across multiple currencies.
                 </p>
                 <!-- === EDITABLE: H1 & SUBTITLE END === -->
             </div>
@@ -372,7 +407,7 @@
 
         <!-- CALCULATOR TOOL SECTION (Master CSS Architecture) -->
         <section id="calculator-tool" class="py-6 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- === EDITABLE: CALCULATOR TOOL UI === -->
+            
 
             <!-- Calculation Mode Selector Tabs -->
             <div class="flex justify-center mb-7">
@@ -587,59 +622,53 @@
                 </div>
 
             </div>
-            <!-- === EDITABLE: CALCULATOR TOOL UI END === -->
+            
         </section>
 
-        <!-- === LOCKED: START (FAQ SECTION) === -->
+        
         <!-- MAIN SECTION -->
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 my-14">
+            
+            <!-- Section 1: How to Use the Discount Calculator -->
             <!-- Section 1: How to Use the Discount Calculator -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        How to Use the Discount Calculator
+                        How to Calculate Discounts &amp; Sale Prices Using This Tool
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Navigating seasonal retail sales, promotional coupons, and shopping event discounts can be confusing when trying to
-                        work out your final cost. Calculator Pro’s <strong class="text-slate-900 font-semibold">sale price calculator
-                            online</strong> eliminates guesswork by generating immediate, precise calculations for various discount
-                        situations.
+                        Seasonal retail markdowns, stacked coupon codes, and post-discount sales taxes make mental math error-prone. Calculator Pro’s <strong class="text-slate-900 font-semibold">online discount and sale price calculator</strong> removes guesswork across four dedicated calculation modes:
                     </p>
                 </div>
             
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                <ol class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
-                        <h3 class="text-base font-bold text-slate-900">Standard Discount</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Input the initial list price alongside the percentage
-                            discount. Optionally add stacked discounts, custom fixed coupons, or sales tax rates.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Standard &amp; Double Discount</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Input the initial list price alongside the percentage discount. Optionally apply a second stacked discount, fixed coupon, or sales tax rate in one step.</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
-                        <h3 class="text-base font-bold text-slate-900">Reverse Discount</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Enter the final purchase price and the discount percentage
-                            applied to reveal the <strong class="text-slate-800 font-semibold">original price from sale price
-                                calculator</strong> workflow.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Reverse / Original Price</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Enter the final sale price paid and the discount percentage applied to reverse-calculate the item's <strong class="text-slate-800 font-semibold">original pre-sale list price</strong>.</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
                         <h3 class="text-base font-bold text-slate-900">Discount % Finder</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Enter both original list price and sale price to immediately
-                            <strong class="text-slate-800 font-semibold">calculate discount percentage</strong> offered on the item.
-                        </p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Enter both the original retail price and final sale price to immediately <strong class="text-slate-800 font-semibold">calculate the exact percentage discount</strong> and total savings.</p>
+                    </li>
+                </ol>
             
                 <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100 text-slate-700 text-sm leading-relaxed space-y-2">
                     <h3 class="text-base font-bold text-brand-900">Why Use Calculator Pro's Savings Calculator?</h3>
                     <p class="text-xs sm:text-sm leading-relaxed text-slate-700">
-                        Whether you are shopping during holiday clearance sales, calculating retail margins, or verifying promotional
-                        coupons, our online <strong class="text-slate-900 font-semibold">savings calculator</strong> and <strong class="text-slate-900 font-semibold">amount
-                            saved</strong> tracker eliminates manual arithmetic errors. It computes the exact <strong class="text-slate-900 font-semibold">final price after discount</strong> instantly across all currencies.
+                        In standard retail billing, percentage discounts are deducted from the original list price <strong class="text-slate-900 font-semibold">before</strong> sales tax or GST is applied—meaning a markdown also lowers the tax you pay. Calculator Pro follows this pre-tax discount sequence across USD ($), INR (₹), EUR (€), GBP (£), and AUD (A$), and you can also use our <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">GST Calculator</a> to separate inclusive and exclusive tax components.
                     </p>
                 </div>
             </section>
+
             
+            <!-- H2: Discount Calculation Formulas & Scale Factor -->
             <!-- H2: Discount Calculation Formulas & Scale Factor -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
@@ -647,55 +676,51 @@
                         Discount Calculation Formulas &amp; Scale Factor
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Understanding how percentage discounts work mathematically empowers you to make smarter buying and pricing
-                        decisions. Below are the key mathematical formulas utilized by our percentage discount calculator.
+                        Understanding <strong class="text-slate-900 font-semibold">how to calculate discounts</strong> mathematically empowers you to verify single markdowns, stacked <strong class="text-slate-900 font-semibold">double discounts</strong>, discount percentages, and reverse original prices. Below are the core formulas used across all four modes of our calculator, or you can explore general percentage increases and decreases with our <a href="percentage-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Percentage Calculator</a>.
                     </p>
                 </div>
             
                 <!-- Scale Factor Explanation Box -->
                 <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100 space-y-2">
-                    <h3 class="text-base font-bold text-brand-950">What is a Scale Factor?</h3>
+                    <h3 class="text-base font-bold text-brand-950">What Is a Discount Scale Factor (Single &amp; Double Discount Multiplier)?</h3>
                     <p class="text-xs sm:text-sm leading-relaxed text-brand-900">
-                        A <strong class="font-bold text-brand-950">scale factor</strong> in discount calculations represents the decimal multiplier used to find the
-                        final price directly. For instance, a 20% discount leaves 80% of the original cost. The scale factor is
-                        calculated as <code class="bg-white px-2 py-0.5 rounded-lg text-brand-700 font-mono font-bold border border-brand-200">1 - (Discount % / 100)</code>
-                        or <code class="bg-white px-2 py-0.5 rounded-lg text-brand-700 font-mono font-bold border border-brand-200">1 - 0.20 = 0.80</code>.
+                        A <strong class="font-bold text-brand-950">discount scale factor</strong> is the decimal multiplier representing the portion of the original price you actually pay after a markdown. Calculated as <code class="bg-white px-2 py-0.5 rounded-lg text-brand-700 font-mono font-bold border border-brand-200">1 - (Discount % / 100)</code>, a 20% discount produces a scale factor of <code class="bg-white px-2 py-0.5 rounded-lg text-brand-700 font-mono font-bold border border-brand-200">1 - 0.20 = 0.80</code>. In <strong class="font-bold text-brand-950">Double Discount</strong> mode, two sequential discounts (such as 20% + 10%) multiply their scale factors (<code class="bg-white px-2 py-0.5 rounded-lg text-brand-700 font-mono font-bold border border-brand-200">0.80 &times; 0.90 = 0.72</code>, or 28% combined off—never 30%).
                     </p>
                 </div>
             
                 <!-- Formula Grid Cards -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">Formula 1</div>
-                        <h3 class="text-base font-bold text-slate-900">Sale Price Formula</h3>
+                <ul class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider" aria-hidden="true">Formula 1</div>
+                        <h3 class="text-base font-bold text-slate-900">Standard Sale Price Formula</h3>
                         <div class="bg-slate-900 text-brand-300 p-3 rounded-xl font-mono text-xs font-semibold text-center">
-                            Sale Price = Original Price × (1 – Discount % / 100)
+                            Sale Price = Original Price &times; (1 &ndash; Discount % / 100)
                         </div>
-                        <p class="text-xs leading-relaxed text-slate-600">To <strong class="text-slate-800 font-semibold">calculate sale price after
-                                discount</strong>, multiply the original price by 1 minus the discount rate in decimal form</p>
-                    </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Multiply the original price by the discount scale factor <strong class="text-slate-800 font-semibold">(1 &ndash; Discount % / 100)</strong> to compute the final discounted price directly.</p>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">Formula 2</div>
-                        <h3 class="text-base font-bold text-slate-900">Discount Amount Formula</h3>
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider" aria-hidden="true">Formula 2</div>
+                        <h3 class="text-base font-bold text-slate-900">Discount % Finder Formula</h3>
                         <div class="bg-slate-900 text-brand-300 p-3 rounded-xl font-mono text-xs font-semibold text-center">
-                            Discount Amount = Original Price × (Discount % / 100)
+                            Discount % = ((Original &minus; Sale) &divide; Original) &times; 100
                         </div>
-                        <p class="text-xs leading-relaxed text-slate-600">To find the exact <strong class="text-slate-800 font-semibold">amount
-                                saved</strong> on a purchase.</p>
-                    </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Subtract the sale price from the original price to find the <strong class="text-slate-800 font-semibold">amount saved</strong>, then divide by the original price and multiply by 100 for the exact percentage off.</p>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">Formula 3</div>
-                        <h3 class="text-base font-bold text-slate-900">Original Price Formula</h3>
+                    <li class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider" aria-hidden="true">Formula 3</div>
+                        <h3 class="text-base font-bold text-slate-900">Reverse Original Price Formula</h3>
                         <div class="bg-slate-900 text-brand-300 p-3 rounded-xl font-mono text-xs font-semibold text-center">
-                            Original Price = Sale Price ÷ (1 – Discount % / 100)
+                            Original Price = Sale Price &divide; (1 &ndash; Discount % / 100)
                         </div>
-                        <p class="text-xs leading-relaxed text-slate-600">To <strong class="text-slate-800 font-semibold">find original price from
-                                discounted price</strong> (reverse discount calculation).</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Divide the discounted sale price by the remaining price fraction <strong class="text-slate-800 font-semibold">(1 &ndash; Discount % / 100)</strong> to recover the original pre-sale list price.</p>
+                    </li>
+                </ul>
             </section>
+
+
+
             
             <!-- Dynamic Visual Infographic Diagram: Discount vs Sale Price Breakdown -->
             <section class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 space-y-6">
@@ -729,101 +754,149 @@
             </section>
             
             <!-- H2: Worked Examples -->
+            <!-- H2: Worked Examples -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Worked Calculation Examples
+                        Real-World Discount Calculation Examples
                     </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Review these three practical retail scenarios to see how <strong class="text-slate-900 font-semibold">standard markdowns</strong>, <strong class="text-slate-900 font-semibold">reverse original price calculations</strong>, and <strong class="text-slate-900 font-semibold">stacked double discounts</strong> work step by step. Notice in Example 3 how successive discounts multiply sequentially rather than adding together—similar to the reverse of compounding growth in our <a href="Compound-Interest-Calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Compound Interest Calculator</a>.
+                    </p>
                 </div>
             
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <!-- Example 1 -->
                     <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs">Example 1</div>
-                        <h3 class="text-base font-bold text-slate-900">20% Off on ₹2,000 Product</h3>
-                        <ul class="text-xs text-slate-600 space-y-1.5 font-mono">
-                            <li class="flex justify-between"><span>Original Price:</span><span class="font-bold text-slate-800">₹2,000</span></li>
-                            <li class="flex justify-between"><span>Discount %:</span><span class="font-bold text-slate-800">20%</span></li>
-                            <li class="flex justify-between text-emerald-600 font-semibold"><span>Discount
-                                    Amount:</span><span>₹400</span></li>
-                            <li class="flex justify-between text-brand-600 font-extrabold pt-2 border-t border-slate-200">
-                                <span>Final Sale Price:</span><span>₹1,600</span>
-                            </li>
-                        </ul>
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs" aria-hidden="true">Example 1</div>
+                        <h3 class="text-base font-bold text-slate-900">Standard Discount: 20% Off ₹2,000</h3>
+                        <dl class="text-xs text-slate-600 space-y-1.5 font-mono">
+                            <div class="flex justify-between">
+                                <dt>Original Price:</dt>
+                                <dd class="font-bold text-slate-800">₹2,000</dd>
+                            </div>
+                            <div class="flex justify-between">
+                                <dt>Discount %:</dt>
+                                <dd class="font-bold text-slate-800">20% (Scale: 0.80)</dd>
+                            </div>
+                            <div class="flex justify-between text-emerald-600 font-semibold">
+                                <dt>Discount Amount:</dt>
+                                <dd>₹400</dd>
+                            </div>
+                            <div class="flex justify-between text-brand-600 font-extrabold pt-2 border-t border-slate-200">
+                                <dt>Final Sale Price:</dt>
+                                <dd>₹1,600</dd>
+                            </div>
+                        </dl>
                     </div>
             
                     <!-- Example 2 -->
                     <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs">Example 2</div>
-                        <h3 class="text-base font-bold text-slate-900">Find Original Price</h3>
-                        <ul class="text-xs text-slate-600 space-y-1.5 font-mono">
-                            <li class="flex justify-between"><span>Sale Price Paid:</span><span class="font-bold text-slate-800">₹1,200</span></li>
-                            <li class="flex justify-between"><span>Discount %:</span><span class="font-bold text-slate-800">25%</span></li>
-                            <li class="flex justify-between text-slate-500"><span>Scale Factor:</span><span>1 - 0.25 = 0.75</span></li>
-                            <li class="flex justify-between text-brand-600 font-extrabold pt-2 border-t border-slate-200">
-                                <span>Original Price:</span><span>₹1,600</span>
-                            </li>
-                        </ul>
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs" aria-hidden="true">Example 2</div>
+                        <h3 class="text-base font-bold text-slate-900">Reverse Price: ₹1,200 at 25% Off</h3>
+                        <dl class="text-xs text-slate-600 space-y-1.5 font-mono">
+                            <div class="flex justify-between">
+                                <dt>Sale Price Paid:</dt>
+                                <dd class="font-bold text-slate-800">₹1,200</dd>
+                            </div>
+                            <div class="flex justify-between">
+                                <dt>Discount %:</dt>
+                                <dd class="font-bold text-slate-800">25%</dd>
+                            </div>
+                            <div class="flex justify-between text-slate-500">
+                                <dt>Scale Factor:</dt>
+                                <dd>1 - 0.25 = 0.75</dd>
+                            </div>
+                            <div class="flex justify-between text-brand-600 font-extrabold pt-2 border-t border-slate-200">
+                                <dt>Original Price:</dt>
+                                <dd>₹1,200 ÷ 0.75 = ₹1,600</dd>
+                            </div>
+                        </dl>
                     </div>
             
                     <!-- Example 3 -->
                     <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-3">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs">Example 3</div>
-                        <h3 class="text-base font-bold text-slate-900">Double Discount (20% + 10%)</h3>
-                        <ul class="text-xs text-slate-600 space-y-1.5 font-mono">
-                            <li class="flex justify-between"><span>Original Price:</span><span class="font-bold text-slate-800">₹1,000</span></li>
-                            <li class="flex justify-between"><span>After 1st (20%):</span><span>₹800</span></li>
-                            <li class="flex justify-between"><span>After 2nd (10%):</span><span>₹720</span></li>
-                            <li class="flex justify-between text-emerald-600 font-extrabold pt-2 border-t border-slate-200">
-                                <span>Effective Discount:</span><span>28% (₹280)</span>
-                            </li>
-                        </ul>
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-bold text-xs" aria-hidden="true">Example 3</div>
+                        <h3 class="text-base font-bold text-slate-900">Double Discount: 20% + 10% Off</h3>
+                        <dl class="text-xs text-slate-600 space-y-1.5 font-mono">
+                            <div class="flex justify-between">
+                                <dt>Original Price:</dt>
+                                <dd class="font-bold text-slate-800">₹1,000</dd>
+                            </div>
+                            <div class="flex justify-between">
+                                <dt>After 1st (20%):</dt>
+                                <dd>₹800</dd>
+                            </div>
+                            <div class="flex justify-between">
+                                <dt>Final Sale (10%):</dt>
+                                <dd class="font-bold text-slate-800">₹720</dd>
+                            </div>
+                            <div class="flex justify-between text-emerald-600 font-extrabold pt-2 border-t border-slate-200">
+                                <dt>Effective Discount:</dt>
+                                <dd>28% (₹280 Saved)</dd>
+                            </div>
+                        </dl>
                     </div>
                 </div>
             </section>
+
+
             
             <!-- H2: Common Discount Scenarios (Table) -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Common Discount Scenarios Reference Table
+                        Quick Discount Chart: 10%, 15%, 20%, 25%, 30% &amp; 50% Off Reference Table
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Quick cheat-sheet showing final sale prices across standard discount rates and prices:
+                        Use this quick <strong class="text-slate-900 font-semibold">percentage off reference chart</strong> to compare final pre-tax sale prices and exact money saved across popular retail markdown tiers:
                     </p>
                 </div>
             
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Quick Discount Percentage Off Reference Chart for ₹1,000, ₹5,000, and ₹10,000</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th class="p-3 rounded-l-xl">Discount Rate</th>
-                                <th class="p-3">On ₹1,000</th>
-                                <th class="p-3">On ₹5,000</th>
-                                <th class="p-3 rounded-r-xl">On ₹10,000</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Discount Rate</th>
+                                <th scope="col" class="p-3">On ₹1,000</th>
+                                <th scope="col" class="p-3">On ₹5,000</th>
+                                <th scope="col" class="p-3 rounded-r-xl">On ₹10,000</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-brand-600">10% Off</td>
+                                <th scope="row" class="p-3 font-bold text-brand-600">10% Off</th>
                                 <td class="p-3 font-semibold text-slate-800">₹900 <span class="text-xs font-normal text-slate-500 block">(Save ₹100)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹4,500 <span class="text-xs font-normal text-slate-500 block">(Save ₹500)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹9,000 <span class="text-xs font-normal text-slate-500 block">(Save ₹1,000)</span></td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-brand-600">20% Off</td>
+                                <th scope="row" class="p-3 font-bold text-brand-600">15% Off</th>
+                                <td class="p-3 font-semibold text-slate-800">₹850 <span class="text-xs font-normal text-slate-500 block">(Save ₹150)</span></td>
+                                <td class="p-3 font-semibold text-slate-800">₹4,250 <span class="text-xs font-normal text-slate-500 block">(Save ₹750)</span></td>
+                                <td class="p-3 font-semibold text-slate-800">₹8,500 <span class="text-xs font-normal text-slate-500 block">(Save ₹1,500)</span></td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-brand-600">20% Off</th>
                                 <td class="p-3 font-semibold text-slate-800">₹800 <span class="text-xs font-normal text-slate-500 block">(Save ₹200)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹4,000 <span class="text-xs font-normal text-slate-500 block">(Save ₹1,000)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹8,000 <span class="text-xs font-normal text-slate-500 block">(Save ₹2,000)</span></td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-brand-600">25% Off</td>
+                                <th scope="row" class="p-3 font-bold text-brand-600">25% Off</th>
                                 <td class="p-3 font-semibold text-slate-800">₹750 <span class="text-xs font-normal text-slate-500 block">(Save ₹250)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹3,750 <span class="text-xs font-normal text-slate-500 block">(Save ₹1,250)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹7,500 <span class="text-xs font-normal text-slate-500 block">(Save ₹2,500)</span></td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-brand-600">50% Off</td>
+                                <th scope="row" class="p-3 font-bold text-brand-600">30% Off</th>
+                                <td class="p-3 font-semibold text-slate-800">₹700 <span class="text-xs font-normal text-slate-500 block">(Save ₹300)</span></td>
+                                <td class="p-3 font-semibold text-slate-800">₹3,500 <span class="text-xs font-normal text-slate-500 block">(Save ₹1,500)</span></td>
+                                <td class="p-3 font-semibold text-slate-800">₹7,000 <span class="text-xs font-normal text-slate-500 block">(Save ₹3,000)</span></td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-brand-600">50% Off</th>
                                 <td class="p-3 font-semibold text-slate-800">₹500 <span class="text-xs font-normal text-slate-500 block">(Save ₹500)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹2,500 <span class="text-xs font-normal text-slate-500 block">(Save ₹2,500)</span></td>
                                 <td class="p-3 font-semibold text-slate-800">₹5,000 <span class="text-xs font-normal text-slate-500 block">(Save ₹5,000)</span></td>
@@ -832,17 +905,21 @@
                     </table>
                 </div>
             </section>
+
             
             <!-- H2: Types of Discounts -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Types of Promotional Discounts
+                        Common Types of Retail &amp; Promotional Discounts
                     </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Retailers structure markdowns in different ways depending on inventory goals and promotional campaigns, following standard pricing transparency principles such as the <a href="https://ftc.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">FTC Guides Against Deceptive Pricing</a>. Here is how each discount type works:
+                    </p>
                 </div>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <span class="inline-flex items-center gap-1.5">
                                 <svg class="size-4 fill-current text-rose-600 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
@@ -851,12 +928,11 @@
                             </span> Percentage Discount
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            A relative price deduction calculated as a fixed percentage off the retail tag price (e.g., 20% off apparel
-                            during seasonal clearance).
+                            A relative price deduction calculated as a fixed percentage off the retail tag price (e.g., 20% off apparel during seasonal clearance).
                         </p>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <span class="inline-flex items-center gap-1.5">
                                 <svg class="size-4 fill-current text-emerald-600 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
@@ -865,12 +941,11 @@
                             </span> Flat Discount
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            A fixed monetary cash reduction subtracted regardless of total purchase percentage (e.g., $50 flat off
-                            orders above $200).
+                            A fixed monetary cash reduction subtracted regardless of total purchase percentage (e.g., $50 flat off orders above $200).
                         </p>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <span class="inline-flex items-center gap-1.5">
                                 <svg class="size-4 fill-current text-amber-500 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
@@ -879,12 +954,11 @@
                             </span> Buy One Get One (BOGO)
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Promotions where purchasing an item grants an additional item free or at half price (e.g., Buy 1 Get 1 at
-                            50% = overall 25% discount).
+                            Promotions where purchasing an item grants an additional item free or at half price (e.g., Buy 1 Get 1 at 50% = overall 25% discount).
                         </p>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <span class="inline-flex items-center gap-1.5">
                                 <svg class="size-4 fill-current text-brand-600 -translate-y-px" viewBox="0 0 448 512">
@@ -893,12 +967,11 @@
                             </span> Successive / Stacked Discounts
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Multiple consecutive discounts where the second percentage applies after deducting the first (e.g., 20% sale
-                            plus extra 10% coupon code).
+                            Multiple consecutive discounts where the second percentage applies after deducting the first (e.g., 20% sale plus extra 10% coupon code).
                         </p>
-                    </div>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2 sm:col-span-2 lg:col-span-2">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2 sm:col-span-2 lg:col-span-2">
                         <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
                             <span class="inline-flex items-center gap-1.5">
                                 <svg class="size-4 fill-current text-amber-600 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
@@ -907,55 +980,68 @@
                             </span> Seasonal &amp; Festival Offers
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Time-sensitive shopping events such as Black Friday, Diwali sale events, or festive holiday promotions
-                            featuring bundled percentage price cuts.
+                            Time-sensitive shopping events such as Black Friday, Diwali sale events, or festive holiday promotions featuring bundled percentage price cuts—use our <a href="date-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Date Calculator</a> to track promotional sale windows and coupon expiration dates.
                         </p>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </section>
+
             
+            <!-- H2: Benefits of Using a Discount Calculator -->
             <!-- H2: Benefits of Using a Discount Calculator -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        <span class="icon icon-circle-check text-brand-600"></span> Benefits of Using Calculator Pro's Discount Tool
+                        Key Features &amp; Benefits of Calculator Pro's Discount Tool
                     </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Built for fast checkout verification and retail pricing accuracy, our <strong class="text-slate-900 font-semibold">free online discount calculator</strong> combines live math, stacked promotions, and tax adjustments in one clean interface:
+                    </p>
                 </div>
             
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Instant Live Calculation:</strong> Results update dynamically as you type, eliminating extra
-                            button clicks.</span>
-                    </div>
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Stacked Double Discount Support:</strong> Accurately computes store-wide sales combined with extra
-                            promotional coupons.</span>
-                    </div>
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Sales Tax &amp; VAT Integration:</strong> Enter regional sales tax percentages to see your exact final
-                            checkout price.</span>
-                    </div>
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Multi-Currency Support:</strong> Switch between $, €, £, ₹, and other currencies with one
-                            click.</span>
-                    </div>
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Useful for Shoppers &amp; Sellers:</strong> E-commerce store owners can plan margins while shoppers
-                            calculate final checkout bills.</span>
-                    </div>
-                    <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="icon icon-check text-emerald-500 mt-0.5"></span>
-                        <span><strong class="text-slate-900 font-semibold">Includes Taxes &amp; Stacked Codes:</strong> Effortlessly factors in sales tax, GST, and double coupon
-                            discounts.</span>
-                    </div>
-                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Instant Live Calculation:</strong> Sale prices, savings, and tax totals update dynamically as you type—no extra button clicks or page reloads.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Stacked Double Discount Support:</strong> Accurately computes store-wide percentage markdowns combined with extra promotional coupon discounts.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Sales Tax, VAT &amp; GST Integration:</strong> Apply regional tax rates post-discount in line with <a href="https://oecd.org" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">OECD consumption tax standards</a>, or use our <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">GST Calculator</a> for tax breakdowns.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Multi-Currency Support:</strong> Switch seamlessly between USD ($), EUR (€), GBP (£), INR (₹), and AUD (A$) currency formatting with one click.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Built for Shoppers &amp; Sellers:</strong> E-commerce sellers can test promotional margins alongside our <a href="percentage-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Percentage Calculator</a>, while shoppers verify final checkout bills.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <svg class="size-4 fill-current text-emerald-500 mt-0.5 shrink-0" viewBox="0 0 448 512" aria-hidden="true">
+                            <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                        </svg>
+                        <span><strong class="text-slate-900 font-semibold">Visual Chart &amp; 1-Click Copy:</strong> View your savings-to-spend ratio on a live donut chart and copy a formatted price breakdown with one click.</span>
+                    </li>
+                </ul>
             </section>
 
+
+
+            <!-- Section: Frequently Asked Questions -->
             <!-- Section: Frequently Asked Questions -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -970,15 +1056,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How do I calculate discount percentage on an item?
+                                    Does the order of stacked discounts matter (e.g., 20% off then 10% off vs. 10% off then 20% off)?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        To calculate the discount percentage, subtract the sale price from the original price, divide that
-                                        difference by the original price, and then multiply the result by 100
+                                        No, the order of stacked discounts does not change the final price because multiplication is commutative. Applying 20% off then 10% off on ₹1,000 yields ₹720 (0.80 &times; 0.90 = 0.72), the exact same result as 10% off then 20% off. Use Double Discount mode to verify successive markdowns.
                                     </p>
                                 </div>
                             </div>
@@ -988,15 +1073,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does a 20% off calculator work?
+                                    How do I calculate a discount on MRP or GST-inclusive prices?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A 20% off calculator multiplies the original price by 0.80 (or 1 - 0.20) to find the final discounted sale
-                                        price, and subtracts that from the original price to show your total savings.
+                                        Enter the MRP or tax-inclusive price as the Original Price and set Tax / GST to 0% to see the markdown directly on that sticker total. If an invoice requires stripping inclusive GST first for accounting, calculate the base amount with our GST Calculator before applying promotional discounts.
                                     </p>
                                 </div>
                             </div>
@@ -1006,15 +1090,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I calculate stacked or double discounts?
+                                    Is sales tax or GST calculated before or after a discount?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes! Stacked or double discounts apply the first discount percentage to the original price, and then apply
-                                        the second percentage discount to the resulting reduced intermediate price.
+                                        Sales tax or GST is calculated after the discount is subtracted from the list price in this calculator. For example, ₹2,000 minus 20% equals ₹1,600, and any entered tax rate applies to that ₹1,600 subtotal rather than the original ₹2,000.
                                     </p>
                                 </div>
                             </div>
@@ -1024,15 +1107,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How do I find the original price from a discounted price?
+                                    How do I convert a BOGO (Buy One Get One) deal into a percentage discount?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Using a reverse discount calculator, you divide the final sale price by (1 - discount percentage as a
-                                        decimal) to find the original pre-sale retail price.
+                                        Divide the free or discounted value by the combined price of all items in the bundle, then multiply by 100. Buy One Get One Free equals 50% off across two identical items, while Buy One Get One at 50% off equals a 25% effective discount.
                                     </p>
                                 </div>
                             </div>
@@ -1042,15 +1124,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does a discount calculator with tax work?
+                                    Why doesn't 20% off plus 20% off equal 40% off?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A discount calculator with tax first subtracts the markdown percentage from the original amount to determine
-                                        the sale price, and then adds the specified sales tax percentage to the discounted total.
+                                        Stacked percentage discounts apply to smaller bases, not the original tag price. A 20% markdown leaves 80% of the price, and a second 20% markdown takes 20% of that 80% (0.80 &times; 0.80 = 0.64), resulting in 36% total off rather than 40%.
                                     </p>
                                 </div>
                             </div>
@@ -1060,14 +1141,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is the formula for sale price after discount?
+                                    How do I calculate discount percentage from original price and final price?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        The sale price formula is: Sale Price = Original Price × (1 - (Discount % / 100)).
+                                        Subtract the sale price from the original price, divide by the original price, and multiply by 100: ((Original &minus; Sale) &divide; Original) &times; 100. Switch to Discount % Finder mode to enter both prices and read the savings rate immediately.
                                     </p>
                                 </div>
                             </div>
@@ -1077,14 +1158,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Is this discount calculator online free to use?
+                                    How does the reverse discount calculator find the original price?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes, Calculator Pro's online discount tool is 100% free, fast, and requires no downloads or registration.
+                                        Reverse/Original mode divides the sale price paid by (1 &minus; Discount % / 100). For example, ₹1,200 after a 25% discount divides by 0.75 to recover ₹1,600 as the original list price; inputs are capped below 100% to avoid division by zero.
                                     </p>
                                 </div>
                             </div>
@@ -1094,15 +1175,82 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How do I calculate a 50% off discount?
+                                    What is the difference between a discount percentage and a profit margin?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A 50% off calculation cuts the original item price exactly in half. You simply divide the original price by
-                                        2.
+                                        Discount percentage measures how much a retail price is reduced relative to its list price, whereas profit margin measures net profit as a share of revenue after cost of goods sold. A 20% discount does not automatically leave a 20% profit margin.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Can I combine a flat coupon amount with a percentage discount?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        This calculator accepts percentage inputs rather than a separate fixed-currency coupon field. To model a flat voucher manually, subtract the voucher amount from your Original Price first, then enter the remaining subtotal into Standard Discount mode.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How do I calculate 30% off or 75% off quickly?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Multiply the original price by 0.70 for 30% off or by 0.25 for 75% off. For example, 30% off ₹5,000 leaves ₹3,500, and 75% off ₹5,000 leaves ₹1,250; type 30 or 75 directly into the discount field for live tax breakdowns.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Why might my checkout total differ by a few cents from the calculator?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Small differences usually come from per-item rounding, shipping fees, loyalty credits, or retailer tax rules that round at each line item rather than on the combined subtotal. The calculator keeps full precision until formatting to two decimal places.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Does changing the currency selector convert exchange rates?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        No, switching the currency selector only swaps the display symbol (₹, $, €, £, or A$) and number formatting; it does not perform live foreign-exchange conversion. Enter prices already denominated in the currency you want to inspect.
                                     </p>
                                 </div>
                             </div>
@@ -1111,13 +1259,14 @@
                     </div>
                 </div>
             </section>
+            
         </div>
-        <!-- === LOCKED: END === -->
+        
     </main>
 
-    <!-- === LOCKED: START (RELATED CALCULATORS & FOOTER) === -->
+    
     <!-- RELATED CALCULATORS SECTION -->
-    <section class="py-4 bg-white border-t border-slate-200">
+    <aside class="py-4 bg-white border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
             <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Explore Related Calculators</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -1156,10 +1305,10 @@
                 </a>
             </div>
         </div>
-    </section>
+    </aside>
 
     <!-- Multi-column Footer -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
@@ -1183,10 +1332,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>
@@ -1224,7 +1373,7 @@
             </div>
         </div>
     </footer>
-    <!-- === LOCKED: END === -->
+    
 
     <!-- Vanilla JavaScript Application Logic -->
     <script>

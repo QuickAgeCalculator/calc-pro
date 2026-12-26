@@ -23,91 +23,116 @@
         <link rel="stylesheet" href="./css/styles.min.css">
     </noscript>
     
+    
+   
+
+    <!-- Structured Data: WebApplication & FAQPage Schema -->
     <!-- Structured Data: WebApplication & FAQPage Schema -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
-          "@graph": [
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
             {
-              "@type": "WebApplication",
-              "name": "BMI Calculator Pro",
-              "url": "https://calculatorpro.com/bmi-calculator",
-              "applicationCategory": "HealthApplication",
-              "operatingSystem": "All",
-              "description": "Free instant Body Mass Index Calculator online supporting metric and imperial units for men, women, and adults."
+              "@type": "Question",
+              "name": "How is BMI calculated using metric (kg/cm) and imperial (lbs/ft-in) formulas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To see how to calculate BMI in kg and cm, divide weight in kilograms by height in meters squared (kg/m²). For the BMI formula in feet, inches, and pounds (703), convert height to inches and compute [lbs × 703] ÷ inches²; this calculator converts units using 1 in = 2.54 cm and 1 lb = 0.45359237 kg."
+              }
             },
             {
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What is a Free Instant BMI Calculator?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A Free Instant BMI Calculator is a web tool that calculates your Body Mass Index (kg/m²) immediately without requiring payment, sign-up, or registration."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How accurate is this BMI Calculator for Women and Men?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Our calculator strictly adheres to World Health Organization (WHO) formulas. While mathematical accuracy is exact, users with high muscle mass should also consult waist circumference measurements."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can I use this BMI Calculator with kg and cm or pounds and inches?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes! You can toggle seamlessly between Metric units (kilograms and centimeters) and Imperial units (pounds, feet, and inches)."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What is the Healthy BMI Range Calculator status?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A standard healthy BMI range for adults is between 18.5 and 24.9. Our tool dynamically calculates the exact weight range in kg or lbs required for your height."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Is this BMI Calculator safe to use with children?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "While our calculator provides an estimated value, child and pediatric health assessments require age-specific percentiles from CDC growth charts."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How often should I calculate my BMI?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Checking your BMI once a month or during quarterly fitness updates is ideal to monitor weight trends effectively."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What is Ponderal Index?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The Ponderal Index (kg/m³) is a related body mass metric that factors height cubically, providing elevated precision for taller individuals."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Do I need to sign up to save my results?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No sign-up is required! You can use our Copy button to instantly copy your calculated results to your clipboard."
-                  }
-                }
-              ]
+              "@type": "Question",
+              "name": "What is a healthy BMI range and how does the calculator estimate target weight changes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The healthy weight range for your height in kg and lbs corresponds to adult WHO BMI values from 18.5 to 24.9 kg/m² (18.5×m² to 24.9×m²). If you want to know how much weight to lose to reach a normal BMI—or gain—the results card compares your current weight against those bounds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does choosing Male or Female change the BMI formula on this calculator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No—selecting Male or Female does not change the BMI calculation itself, because adult WHO formulas and thresholds are identical for both sexes. The toggle only records your selection in the UI; women naturally carry more body fat at the same BMI, so context still matters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do WHO BMI cutoffs compare with South Asian (Asia-Pacific / ICMR) guidelines?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The WHO BMI chart vs. Asia-Pacific and ICMR cutoffs differs because regional metabolic risks can appear at lower body mass. While global WHO thresholds classify overweight at 25.0 kg/m² and obesity at 30.0+, regional South Asian guidance often flags overweight from 23.0 and obesity from 25.0."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the Ponderal Index and how does it differ from BMI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To understand what the Ponderal Index is and how it is calculated, divide weight in kilograms by height in meters cubed (kg/m³). Compared with BMI for tall adults, cubing height reduces extreme height distortion, with a typical reference band around 11 to 14 kg/m³."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does decimal rounding affect borderline BMI categories like 24.9?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Understanding why BMI rounds 24.96 to overweight comes down to one-decimal display rounding after internal floating-point division. A value of 24.94 displays as 24.9 (Normal Weight), whereas 24.96 displays as 25.0 (Overweight), so borderline numbers warrant a second look."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why can muscular athletes get an \"Overweight\" or \"Obese\" BMI reading?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, muscular athletes can have a high BMI because the formula measures total mass relative to height, not lean muscle versus fat. When comparing waist-to-hip ratio vs. BMI, abdominal measurements and body-composition checks help separate athletic build from excess visceral fat."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How should BMI be interpreted for children and teens (ages 2–19)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For BMI percentiles for children and teens aged 2 to 19, adult WHO cutoffs do not apply because growth varies by age and sex. Clinicians evaluate pediatric readings using CDC/WHO growth charts (underweight <5th, healthy 5th–84th, overweight 85th–94th, obesity ≥95th percentile)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does healthy BMI interpretation change for older adults (65+)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A BMI calculator for seniors (65+) still uses the standard formula, but clinicians often interpret slightly higher values (around 23–27 kg/m²) more cautiously because sarcopenia and bone-density loss can mask visceral fat. Pair age-based checks with strength and metabolic review."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is BMI reliable during pregnancy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, BMI is not reliable for assessing weight status during pregnancy because gestational weight gain, fluid shifts, and fetal tissue alter body mass rapidly. Obstetricians track progress using pre-pregnancy baseline weight and trimester-specific guidance instead."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should you check your BMI to track progress?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Checking how often you should check your BMI once a month or every quarter usually works best, since water retention and digestion cause short-term scale noise. Track trends under consistent conditions—such as morning, after restroom use, and before meals."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my height, weight, and age inputs stored or uploaded when I calculate BMI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No—this private BMI calculator with no data stored in the browser runs all math client-side in JavaScript without requiring sign-up. You can copy your summary with the Copy button or click Reset Defaults to clear inputs."
+              }
             }
-          ]
+          ]   
         }
     </script>
+    
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
 
@@ -348,21 +373,23 @@
         <section class="relative overflow-hidden pt-12 pb-14 bg-gradient-to-b from-brand-50/60 via-white to-slate-50 min-h-[290px] flex items-center">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold uppercase tracking-wider mb-6 shadow-sm">
-                    <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
-                    Updated WHO Health Standard
+                    Updated WHO Health Standard · Reviewed 2026
                 </div>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-tight">
-                    Free <span class="text-brand-600">BMI Calculator</span> for Body Mass Index
+                    Free <span class="text-brand-600">BMI Calculator</span> – Check Your Body Mass Index &amp; Healthy Weight
                 </h1>
                 <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-                    Welcome to Calculator Pro's free <strong class="text-slate-900 font-semibold">BMI Calculator</strong>. Calculate your
-                    Body Mass Index (BMI) instantly using metric (kg/cm) or imperial (lbs/ft-in) units to determine your health status
-                    category and ideal healthy weight range.
+                    Calculate your Body Mass Index (BMI) instantly using metric (kg/cm) or imperial (lbs/ft-in) units. View your WHO weight status category, healthy weight range for your height, target weight adjustment, and Ponderal Index with real-time visual gauge feedback.
                 </p>
+        
             </div>
         </section>
+
+
+
 
         <!-- CALCULATOR TOOL SECTION (LOCKED 2-COLUMN OUTER SHELL) -->
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
@@ -605,79 +632,92 @@
 
             <!-- How to Use Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Use This BMI Calculator</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Calculating your body mass index with our online tool is quick, accurate, and seamless. Follow these three simple steps to calculate your weight category and ideal healthy body weight:
+                        Follow these three simple steps to calculate your Body Mass Index (BMI) score, WHO weight category, ideal healthy weight range, and Ponderal Index online:
                     </p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="mod-group space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
+                </header>
+            
+                <ol class="grid grid-cols-1 md:grid-cols-3 gap-4 list-none">
+                    <li class="mod-group space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">1</div>
                         <h3 class="text-base font-bold text-slate-900">Select Measurement Unit</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Choose between <strong class="font-semibold text-slate-800">Metric (kg/cm)</strong> or <strong class="font-semibold text-slate-800">Imperial (lbs/ft-in)</strong> measurement modes based on your local unit system.
+                            Choose between <strong class="font-semibold text-slate-800">Metric (kg/cm)</strong> or <strong class="font-semibold text-slate-800">Imperial (lbs/ft-in)</strong> units based on your preferred measurement system.
                         </p>
-                    </div>
-
-                    <div class="mod-group space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
-                        <h3 class="text-base font-bold text-slate-900">Input Height and Weight</h3>
+                    </li>
+            
+                    <li class="mod-group space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">2</div>
+                        <h3 class="text-base font-bold text-slate-900">Enter Height, Weight &amp; Age</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Enter your current weight and accurate height alongside your age and gender for calculated contextual feedback.
+                            Input your height and weight using the fields or sliders, along with your age and sex to apply adult WHO thresholds or pediatric growth percentiles.
                         </p>
-                    </div>
-
-                    <div class="mod-group space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
-                        <h3 class="text-base font-bold text-slate-900">Review Instant Results</h3>
+                    </li>
+            
+                    <li class="mod-group space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">3</div>
+                        <h3 class="text-base font-bold text-slate-900">View Your BMI Results</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            View your exact <strong class="font-semibold text-slate-800">Body Mass Index</strong> rating, WHO weight classification badge, ideal healthy weight range, and gauge meter placement.
+                            Review your exact <strong class="font-semibold text-slate-800">Body Mass Index</strong> score, WHO category badge, healthy weight range, target weight adjustment, Ponderal Index, and visual gauge position.
                         </p>
-                    </div>
-                </div>
+                    </li>
+                </ol>
             </section>
+
+
+
 
             <!-- What is BMI Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is BMI (Body Mass Index)?</h2>
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is Body Mass Index (BMI) and How Is It Used?</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        <strong class="font-semibold text-slate-900">Body Mass Index (BMI)</strong> is a standardized health screening measurement that estimates whether an adult has a healthy body weight relative to their height. Developed by Belgian statistician Adolphe Quetelet in the 19th century, BMI divides body mass by height squared (kg/m<sup>2</sup>) to classify adults into <em class="italic">Underweight</em>, <em class="italic">Normal weight</em>, <em class="italic">Overweight</em>, and <em class="italic">Obese</em> categories.
+                    </p>
+                </header>
                 <div class="space-y-4 text-sm sm:text-base leading-relaxed text-slate-600">
                     <p>
-                        <strong class="font-semibold text-slate-900">Body Mass Index (BMI)</strong> is a standardized medical numerical measurement used to evaluate whether an individual has a healthy weight status relative to their height. Developed by Belgian polymath Adolphe Quetelet in the 19th century, BMI provides a straightforward screening technique used globally by doctors, health organizations, and fitness specialists.
-                    </p>
-                    <p>
-                        BMI helps classify individuals into specific body weight categories, including <em class="italic">Underweight</em>, <em class="italic">Normal weight</em>, <em class="italic">Overweight</em>, and <em class="italic">Obese</em>. By categorizing body mass, individuals and medical professionals can identify potential health risks associated with high body fat percentage or excessive undernourishment.
+                        Because BMI is a non-diagnostic screening tool rather than a direct measure of <a href="body-fat-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">body fat percentage</a> or muscle mass, healthcare providers and fitness specialists pair it with waist circumference, metabolic markers, and the <strong class="font-semibold text-slate-900">Ponderal Index</strong> (kg/m<sup>3</sup>, which cubes height to improve accuracy for very tall or short individuals) before making personalized health recommendations.
                     </p>
                 </div>
             </section>
 
+
+
+           
+
             <!-- BMI Formula Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI Formula</h2>
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI Formula (Metric &amp; Imperial Equations with Examples)</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        The standard mathematical formula calculates your body mass index by dividing total weight in kilograms by height in meters squared ($\text{kg/m}^2$).
+                        The metric BMI formula is <strong class="font-semibold text-slate-800">BMI = Weight (kg) &divide; Height (m)<sup>2</sup></strong>, while the imperial formula is <strong class="font-semibold text-slate-800">BMI = [Weight (lbs) &times; 703] &divide; Height (inches)<sup>2</sup></strong>. Both equations divide body mass by squared height (kg/m<sup>2</sup>) to standardize adult weight screening:
                     </p>
-                </div>
-
+                </header>
+            
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <!-- Metric Formula Card -->
                     <div class="mod-group space-y-3">
                         <h3 class="text-base font-bold text-brand-900 flex items-center gap-2">
-                            <svg class="w-5 h-5 fill-current text-brand-600 shrink-0" viewBox="0 0 640 512" aria-hidden="true">
+                            <svg class="w-5 h-5 fill-current text-brand-600 shrink-0" viewBox="0 0 512 512" aria-hidden="true">
                                 <path d="M.2 468.9C2.7 493.1 23.1 512 48 512h416c26.5 0 48-21.5 48-48v-96c0-26.5-21.5-48-48-48h-48v80c0 8.8-7.2 16-16 16s-16-7.2-16-16v-80h-64v80c0 8.8-7.2 16-16 16s-16-7.2-16-16v-80h-64v80c0 8.8-7.2 16-16 16s-16-7.2-16-16v-80h-80c-8.8 0-16-7.2-16-16s7.2-16 16-16h80v-64h-80c-8.8 0-16-7.2-16-16s7.2-16 16-16h80v-64h-80c-8.8 0-16-7.2-16-16s7.2-16 16-16h80V48c0-26.5-21.5-48-48-48H48C21.5 0 0 21.5 0 48v416c0 1.7.1 3.3.2 4.9" />
                             </svg>
                             <span>Metric BMI Formula</span>
                         </h3>
-                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-center text-sm sm:text-base font-mono font-bold text-slate-800">
-                            $$\text{BMI} = \frac{\text{Weight (kg)}}{\left[\text{Height (m)}\right]^2}$$
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-center text-sm sm:text-base font-mono font-bold text-slate-800 flex items-center justify-center gap-2">
+                            <span>BMI =</span>
+                            <span class="inline-flex flex-col text-center">
+                                <span class="border-b border-slate-800 px-2">Weight (kg)</span>
+                                <span>[Height (m)]<sup>2</sup></span>
+                            </span>
                         </div>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Example: For a person weighing $70\text{ kg}$ with a height of $1.75\text{ m}$ ($175\text{ cm}$): $70 / (1.75 \times 1.75) = 22.86\text{ kg/m}^2$.
+                            Example: For an adult weighing 70 kg with a height of 1.75 m (175 cm): 70 &divide; (1.75 &times; 1.75) = <strong>22.86 kg/m<sup>2</sup></strong> (Normal weight).
                         </p>
                     </div>
-
+            
                     <!-- Imperial Formula Card -->
                     <div class="mod-group space-y-3">
                         <h3 class="text-base font-bold text-brand-900 flex items-center gap-2">
@@ -686,87 +726,103 @@
                             </svg>
                             <span>Imperial BMI Formula</span>
                         </h3>
-                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-center text-sm sm:text-base font-mono font-bold text-slate-800">
-                            $$\text{BMI} = \frac{\text{Weight (lbs)} \times 703}{\left[\text{Height (inches)}\right]^2}$$
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-center text-sm sm:text-base font-mono font-bold text-slate-800 flex items-center justify-center gap-2">
+                            <span>BMI =</span>
+                            <span class="inline-flex flex-col text-center">
+                                <span class="border-b border-slate-800 px-2">Weight (lbs) &times; 703</span>
+                                <span>[Height (inches)]<sup>2</sup></span>
+                            </span>
                         </div>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Example: For a person weighing $154\text{ lbs}$ standing $69\text{ inches}$ tall: $(154 \times 703) / (69 \times 69) = 22.73$.
+                            Example: For an adult weighing 154 lbs standing 5 ft 9 in (69 inches) tall: (154 &times; 703) &divide; (69 &times; 69) = <strong>22.73 kg/m<sup>2</sup></strong> (Normal weight).
                         </p>
                     </div>
                 </div>
+            
+                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                    <strong class="text-slate-900">Healthy Weight Range &amp; Ponderal Index Formulas:</strong> To determine your ideal adult weight range for a given height, the calculator multiplies your squared height in meters by the lower and upper WHO normal BMI bounds (<span class="font-mono text-slate-800">18.5 &times; height<sup>2</sup></span> to <span class="font-mono text-slate-800">24.9 &times; height<sup>2</sup></span>). It also computes the <strong class="text-slate-900">Ponderal Index</strong> (<span class="font-mono text-slate-800">Weight (kg) &divide; Height (m)<sup>3</sup></span>, with a typical adult normal range of 11 to 14 kg/m<sup>3</sup>), which scales weight against cubed height to reduce height-related distortion in unusually tall or short adults.
+                </p>
             </section>
+
+
+
+
 
             <!-- BMI Categories Chart Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI Categories Chart (WHO Standard)</h2>
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">WHO BMI Categories Chart for Adults (Weight Status &amp; Risk)</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Below is the official World Health Organization (WHO) adult weight status classification table used by medical practitioners worldwide:
+                        Below is the official World Health Organization (WHO) adult (ages 20 and older) weight classification table used for health screening worldwide (children and teens aged 2–19 are assessed using age- and sex-specific BMI percentiles). <strong class="font-semibold text-slate-800">Note for South Asian and Asian populations:</strong> Because metabolic risks can occur at lower body mass levels, regional clinical guidelines (such as WHO Asia-Pacific and ICMR) often define <em class="italic">Overweight</em> starting at <strong class="font-semibold text-slate-800">23.0 kg/m<sup>2</sup></strong> and <em class="italic">Obesity</em> starting at <strong class="font-semibold text-slate-800">25.0 kg/m<sup>2</sup></strong>.
                     </p>
-                </div>
-
+                </header>
+            
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">World Health Organization (WHO) Adult BMI Categories and Associated Health Risk Levels</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th class="p-3 rounded-l-xl">BMI Range ($\text{kg/m}^2$)</th>
-                                <th class="p-3">Weight Category Status</th>
-                                <th class="p-3 rounded-r-xl">Associated Health Risk Level</th>
+                                <th scope="col" class="p-3 rounded-l-xl">BMI Range (kg/m<sup>2</sup>)</th>
+                                <th scope="col" class="p-3">Weight Category Status</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Associated Health Risk Level</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-amber-600">&lt; 18.5</td>
+                                <th scope="row" class="p-3 font-bold text-amber-600">&lt; 18.5</th>
                                 <td class="p-3 font-semibold text-slate-800">Underweight</td>
-                                <td class="p-3 text-slate-600">Increased risk for nutritional deficiency &amp; immunity issues</td>
+                                <td class="p-3 text-slate-600">Increased risk for nutritional deficiency, bone loss &amp; lowered immunity</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-emerald-600">18.5 – 24.9</td>
+                                <th scope="row" class="p-3 font-bold text-emerald-600">18.5 – 24.9</th>
                                 <td class="p-3 font-semibold text-slate-800">Normal Weight</td>
-                                <td class="p-3 text-slate-600">Lowest risk for chronic metabolic complications</td>
+                                <td class="p-3 text-slate-600">Lowest population risk for weight-related metabolic complications</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-amber-600">25.0 – 29.9</td>
+                                <th scope="row" class="p-3 font-bold text-amber-600">25.0 – 29.9</th>
                                 <td class="p-3 font-semibold text-slate-800">Overweight</td>
                                 <td class="p-3 text-slate-600">Moderate risk for cardiovascular strain and hypertension</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-rose-600">30.0 – 34.9</td>
+                                <th scope="row" class="p-3 font-bold text-rose-600">30.0 – 34.9</th>
                                 <td class="p-3 font-semibold text-slate-800">Obese (Class I)</td>
-                                <td class="p-3 text-slate-600">High risk for type 2 diabetes and heart conditions</td>
+                                <td class="p-3 text-slate-600">High risk for type 2 diabetes and cardiovascular disease</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-rose-700">35.0 – 39.9</td>
+                                <th scope="row" class="p-3 font-bold text-rose-700">35.0 – 39.9</th>
                                 <td class="p-3 font-semibold text-slate-800">Obese (Class II)</td>
-                                <td class="p-3 text-slate-600">Very high risk for cardiovascular complications</td>
+                                <td class="p-3 text-slate-600">Very high risk for serious metabolic and cardiovascular conditions</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-bold text-rose-700">≥ 40.0</td>
+                                <th scope="row" class="p-3 font-bold text-rose-700">&ge; 40.0</th>
                                 <td class="p-3 font-semibold text-slate-800">Obese (Class III / Severe)</td>
-                                <td class="p-3 text-slate-600">Extremely critical medical health risk</td>
+                                <td class="p-3 text-slate-600">Extremely high risk requiring clinical medical guidance</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
 
+
+
+
             <!-- Limitations Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Limitations of BMI</h2>
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Limitations of BMI: Muscle Mass, Age, Fat Distribution &amp; Ethnicity</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        While the standard <strong class="font-semibold text-slate-900">Body Mass Index Calculator</strong> provides an excellent general population metric, it has essential physiological limitations:
+                        While a <strong class="font-semibold text-slate-900">Body Mass Index (BMI)</strong> calculator provides a practical general screening metric, it is not a direct measure of body fat or overall health and has important physiological limitations:
                     </p>
-                </div>
-
+                </header>
+            
                 <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-slate-600">
                     <li class="mod-group flex gap-3">
-                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 448 512" aria-hidden="true">
-                            <path d="M96 64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32v384c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-64H64c-17.7 0-32-14.3-32-32v-64c-17.7 0-32-14.3-32-32s14.3-32 32-32v-64c0-17.7 14.3-32 32-32h32zm448 0v64h32c17.7 0 32 14.3 32 32v64c17.7 0 32 14.3 32 32s-14.3 32-32 32v64c0 17.7-14.3 32-32 32h-32v64c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32M416 224v64H224v-64z" />
+                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 640 512" aria-hidden="true">
+                            <path d="M96 64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32v384c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-64H64c-17.7 0-32-14.3-32-32v-64c0-17.7 14.3-32 32-32v-64c0-17.7 14.3-32 32-32h32zm448 0v64h32c17.7 0 32 14.3 32 32v64c0 17.7 0 32 14.3 32 32s-14.3 32-32 32v64c0 17.7-14.3 32-32 32h-32v64c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32M416 224v64H224v-64z" />
                         </svg>
                         <div>
-                            <strong class="text-slate-900 font-bold block mb-1">Muscle Mass vs Fat Mass</strong>
-                            BMI does not differentiate between lean muscle mass and adipose body fat. Trained athletes or bodybuilders may score as "overweight" despite extremely low fat levels.
+                            <h3 class="text-slate-900 font-bold block mb-1">Muscle Mass vs. Fat Mass</h3>
+                            <p>BMI cannot distinguish between dense lean muscle mass and adipose body fat. Trained athletes, weightlifters, or bodybuilders often fall into the "overweight" range despite having low body fat percentages.</p>
                         </div>
                     </li>
                     <li class="mod-group flex gap-3">
@@ -774,95 +830,116 @@
                             <path d="M272 48a48 48 0 1 0-96 0a48 48 0 1 0 96 0m-8 187.3l47.4 57.1c11.3 13.6 31.5 15.5 45.1 4.2s15.5-31.5 4.2-45.1L287 162.6c-18.2-22-45.3-34.7-73.9-34.7h-35.9c-33.7 0-64.9 17.7-82.3 46.6l-58.3 97c-9.1 15.1-4.2 34.8 10.9 43.9s34.8 4.2 43.9-10.9l28.6-47.6V480c0 17.7 14.3 32 32 32s32-14.3 32-32V352h16v128c0 17.7 14.3 32 32 32s32-14.3 32-32zM352 376c0-4.4 3.6-8 8-8s8 3.6 8 8v112c0 13.3 10.7 24 24 24s24-10.7 24-24V376c0-30.9-25.1-56-56-56s-56 25.1-56 56v8c0 13.3 10.7 24 24 24s24-10.7 24-24z" />
                         </svg>
                         <div>
-                            <strong class="text-slate-900 font-bold block mb-1">Age &amp; Bone Density Factor</strong>
-                            Older adults naturally lose bone density and lean mass while gaining visceral body fat, which may understate health risks at normal BMI ratings.
+                            <h3 class="text-slate-900 font-bold block mb-1">Age, Sex &amp; Bone Density</h3>
+                            <p>Older adults naturally experience sarcopenia (loss of lean muscle and bone density) alongside higher visceral fat, while women typically carry more body fat than men at the same BMI—causing standard thresholds to understate or misclassify risk.</p>
                         </div>
                     </li>
                     <li class="mod-group flex gap-3">
-                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 448 512" aria-hidden="true">
+                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 576 512" aria-hidden="true">
                             <path d="M380.8 416c41.5-40.7 67.2-97.3 67.2-160c0-123.7-100.3-224-224-224S0 132.3 0 256s100.3 224 224 224h320c17.7 0 32-14.3 32-32s-14.3-32-32-32zM224 160a96 96 0 1 1 0 192a96 96 0 1 1 0-192m64 96a64 64 0 1 0-128 0a64 64 0 1 0 128 0" />
                         </svg>
                         <div>
-                            <strong class="text-slate-900 font-bold block mb-1">Fat Distribution &amp; Waist Size</strong>
-                            BMI ignores fat distribution. Abdominal visceral fat around organs carries higher risk than subcutaneous fat on limbs, regardless of BMI score.
+                            <h3 class="text-slate-900 font-bold block mb-1">Fat Distribution &amp; Waist Circumference</h3>
+                            <p>BMI ignores where body fat is stored. Excess abdominal visceral fat surrounding internal organs carries significantly higher cardiometabolic risk than subcutaneous fat on the hips or limbs, even at a "normal" BMI—making a <a href="waist-to-hip-ratio-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Waist to Hip Ratio Calculator</a> a useful complementary check alongside clinical evaluation.</p>
                         </div>
                     </li>
                     <li class="mod-group flex gap-3">
-                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 448 512" aria-hidden="true">
+                        <svg class="inline-block w-5 h-5 fill-current text-brand-600 shrink-0 mt-0.5" viewBox="0 0 512 512" aria-hidden="true">
                             <path d="m57.7 193l9.4 16.4c8.3 14.5 21.9 25.2 38 29.8l57.9 16.5c17.2 4.9 29 20.6 29 38.5v39.9c0 11 6.2 21 16 25.9s16 14.9 16 25.9v39c0 15.6 14.9 26.9 29.9 22.6c16.1-4.6 28.6-17.5 32.7-33.8l2.8-11.2c4.2-16.9 15.2-31.4 30.3-40l8.1-4.6c15-8.5 24.2-24.5 24.2-41.7v-8.3c0-12.7-5.1-24.9-14.1-33.9l-3.9-3.9c-9-9-21.2-14.1-33.9-14.1H257c-11.1 0-22.1-2.9-31.8-8.4l-34.5-19.7c-4.3-2.5-7.6-6.5-9.2-11.2c-3.2-9.6 1.1-20 10.2-24.5l5.9-3c6.6-3.3 14.3-3.9 21.3-1.5l23.2 7.7c8.2 2.7 17.2-.4 21.9-7.5c4.7-7 4.2-16.3-1.2-22.8l-13.6-16.3c-10-12-9.9-29.5.3-41.3l15.7-18.3c8.8-10.3 10.2-25 3.5-36.7l-2.4-4.2c-3.5-.2-6.9-.3-10.4-.3c-92.8 0-171.5 60.9-198.2 145M464 256c0-36.8-9.6-71.4-26.4-101.5L412 164.8c-15.7 6.3-23.8 23.8-18.5 39.8l16.9 50.7c3.5 10.4 12 18.3 22.6 20.9l29.1 7.3c1.2-9 1.8-18.2 1.8-27.5zM0 256a256 256 0 1 1 512 0a256 256 0 1 1-512 0" />
                         </svg>
                         <div>
-                            <strong class="text-slate-900 font-bold block mb-1">Ethnic Variations</strong>
-                            Different ethnic populations (e.g., South Asian vs. Caucasian backgrounds) experience metabolic risk factors at varying BMI thresholds.
+                            <h3 class="text-slate-900 font-bold block mb-1">Ethnic &amp; Height Variations</h3>
+                            <p>Different ethnic populations (such as South Asian vs. Caucasian groups) experience metabolic risks at lower BMI cutoffs, while standard height-squared formulas can distort scores for very tall or very short adults—where the Ponderal Index offers better scaling.</p>
                         </div>
                     </li>
                 </ul>
+            
+                <p class="text-xs sm:text-sm leading-relaxed text-slate-600">
+                    <strong class="font-semibold text-slate-900">Clinical Guidance Note:</strong> Standard BMI thresholds do not apply during pregnancy and do not account for individual muscle mass, bone density, or fat distribution. Always pair BMI with waist-to-hip measurements and consult a qualified healthcare provider before making weight, fitness, or dietary changes.
+                </p>
             </section>
+
+
+
 
             <!-- BMI for Men, Women & Age Groups Section -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI for Men, Women &amp; Different Age Groups</h2>
-
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI for Men, Women, Seniors &amp; Children (Age &amp; Sex Differences)</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Standard adult BMI formulas and WHO weight categories are identical for men and women, though natural differences in muscle mass, age, and body fat distribution affect how scores are interpreted. For children and teenagers aged 2 to 19, BMI must instead be evaluated using age- and sex-specific growth percentiles.
+                    </p>
+                </header>
+            
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="mod-group space-y-2">
-                        <h3 class="text-base font-bold text-slate-900">BMI Calculator for Women</h3>
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">BMI for Women (Adults 20+)</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Women naturally carry a higher percentage of essential body fat than men due to reproductive biology. Although standard WHO adult BMI ranges remain the same across genders, women generally store more subcutaneous fat at identical BMI values.
+                            Adult women use the same standard WHO BMI cutoff ranges (18.5–24.9 kg/m<sup>2</sup>) as men, even though women naturally carry a higher percentage of essential and subcutaneous body fat at the same BMI due to biological differences.
                         </p>
-                    </div>
-
-                    <div class="mod-group space-y-2">
-                        <h3 class="text-base font-bold text-slate-900">BMI Calculator for Men</h3>
+                    </article>
+            
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">BMI for Men &amp; Older Seniors</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            Men typically possess higher bone density and muscle mass than women. As a result, men may occasionally register slightly higher BMIs without carrying excessive adipose tissue.
+                            Adult men follow the exact same WHO thresholds, though higher skeletal muscle mass can elevate scores without excess fat. For <strong class="font-semibold text-slate-800">seniors (65+)</strong>, age-related muscle loss means slightly higher healthy BMI ranges (around 23–27 kg/m<sup>2</sup>) are often considered protective by clinicians.
                         </p>
-                    </div>
-
-                    <div class="mod-group space-y-2">
-                        <h3 class="text-base font-bold text-slate-900">Child and Pediatric BMI Percentiles</h3>
+                    </article>
+            
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">BMI for Kids &amp; Teens (Ages 2–19)</h3>
                         <p class="text-xs leading-relaxed text-slate-600">
-                            For children and teens aged 2 through 19, BMI is calculated using age and sex-specific growth percentiles (CDC/WHO growth charts) because body fat composition alters rapidly during physical growth stages.
+                            For children and teens aged 2 to 19, adult cutoffs do not apply. After confirming exact age in years and months with an <a href="age-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Age Calculator</a>, BMI is plotted as an <strong class="font-semibold text-slate-800">age- and sex-specific percentile</strong> on CDC/WHO growth charts (<em class="italic">Underweight</em> &lt;5th, <em class="italic">Healthy Weight</em> 5th–84th, <em class="italic">Overweight</em> 85th–94th, <em class="italic">Obesity</em> &ge;95th percentile).
                         </p>
-                    </div>
+                    </article>
                 </div>
             </section>
 
-            <!-- Why Use Our BMI Calculator Section -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Why Use Our BMI Calculator?</h2>
 
+
+
+            <!-- Why Use Our BMI Calculator Section -->
+
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Why Use Our Online BMI Calculator?</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Designed around <strong class="font-semibold text-slate-800">World Health Organization (WHO)</strong> adult standards, our free body mass index calculator pairs instant browser-based calculations with practical body weight insights:
+                    </p>
+                </header>
+            
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="mod-group text-center space-y-2">
+                    <article class="mod-group text-center space-y-2">
                         <div class="w-10 h-10 mx-auto bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                             </svg>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Instant Results</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">No waiting time or dynamic page reloads. Compute your body mass index instantly.</p>
-                    </div>
-
-                    <div class="mod-group text-center space-y-2">
+                        <h3 class="font-bold text-slate-900 text-sm">Instant Real-Time Results</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">No waiting time or page reloads. Calculate your exact BMI, WHO weight category, and Ponderal Index as you adjust height or weight.</p>
+                    </article>
+            
+                    <article class="mod-group text-center space-y-2">
                         <div class="w-10 h-10 mx-auto bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center">
                             <svg class="w-5 h-5 fill-current" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M224 256a128 128 0 1 0 0-256a128 128 0 1 0 0 256m-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512h388.6c1.8 0 3.5-.2 5.3-.5c-76.3-55.1-99.8-141-103.1-200.2c-16.1-4.8-33.1-7.3-50.7-7.3h-91.4zm308.8-78.3l-120 48C358 277.4 352 286.2 352 296c0 63.3 25.9 168.8 134.8 214.2c5.9 2.5 12.6 2.5 18.5 0C614.1 464.8 640 359.3 640 296c0-9.8-6-18.6-15.1-22.3l-120-48c-5.7-2.3-12.1-2.3-17.8 0M591.4 312c-3.9 50.7-27.2 116.7-95.4 149.7V273.9z" />
                             </svg>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm">100% Private</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Zero sign-ups required. We never store, log, or track your personal health data.</p>
-                    </div>
-
-                    <div class="mod-group text-center space-y-2">
+                        <h3 class="font-bold text-slate-900 text-sm">100% Private &amp; Client-Side</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Zero sign-ups required. All calculations run locally in your browser—we never store, log, or transmit your personal health metrics.</p>
+                    </article>
+            
+                    <article class="mod-group text-center space-y-2">
                         <div class="w-10 h-10 mx-auto bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Fully Responsive</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Engineered for perfection across all screen resolutions and mobile devices.</p>
-                    </div>
-
-                    <div class="mod-group text-center space-y-2">
+                        <h3 class="font-bold text-slate-900 text-sm">Dual Metric &amp; Imperial Units</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Seamlessly switch between Metric (kg/cm) and Imperial (lbs/ft-in) units with synchronized inputs on any mobile or desktop screen.</p>
+                    </article>
+            
+                    <article class="mod-group text-center space-y-2">
                         <div class="w-10 h-10 mx-auto bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <circle cx="12" cy="12" r="9" />
@@ -870,11 +947,128 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v2m0 16v2M2 12h2m16 0h2" />
                             </svg>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Target Weight Insights</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Provides exact weight difference needed to achieve a healthy BMI category.</p>
-                    </div>
+                        <h3 class="font-bold text-slate-900 text-sm">Healthy &amp; Target Weight Insights</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Displays your reference healthy weight range (18.5–24.9 kg/m<sup>2</sup>) and the estimated weight difference to enter the normal WHO range.</p>
+                    </article>
                 </div>
             </section>
+
+            <!-- Section: Healthy Weight Chart by Height (Feet/Inches & cm) -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Healthy Weight Chart by Height (Feet/Inches &amp; cm)</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Use this quick reference chart to look up the WHO adult normal weight range (BMI 18.5 to 24.9 kg/m<sup>2</sup>) across common heights in both Imperial (feet/inches, pounds) and Metric (centimeters, kilograms) units:
+                    </p>
+                </header>
+            
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Healthy Adult Weight Range Chart by Height in Feet, Inches, Centimeters, Kilograms, and Pounds</caption>
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
+                                <th scope="col" class="p-3 rounded-l-xl">Height (ft / in)</th>
+                                <th scope="col" class="p-3">Height (cm)</th>
+                                <th scope="col" class="p-3">Healthy Weight (kg)</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Healthy Weight (lbs)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm">
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 0 in (60")</th>
+                                <td class="p-3 text-slate-600">152.4 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">43.0 – 57.8 kg</td>
+                                <td class="p-3 text-slate-600">95 – 127 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 2 in (62")</th>
+                                <td class="p-3 text-slate-600">157.5 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">45.9 – 61.8 kg</td>
+                                <td class="p-3 text-slate-600">101 – 136 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 4 in (64")</th>
+                                <td class="p-3 text-slate-600">162.6 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">48.9 – 65.8 kg</td>
+                                <td class="p-3 text-slate-600">108 – 145 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 6 in (66")</th>
+                                <td class="p-3 text-slate-600">167.6 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">52.0 – 70.0 kg</td>
+                                <td class="p-3 text-slate-600">115 – 154 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 8 in (68")</th>
+                                <td class="p-3 text-slate-600">172.7 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">55.2 – 74.3 kg</td>
+                                <td class="p-3 text-slate-600">122 – 164 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">5 ft 10 in (70")</th>
+                                <td class="p-3 text-slate-600">177.8 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">58.5 – 78.7 kg</td>
+                                <td class="p-3 text-slate-600">129 – 173 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">6 ft 0 in (72")</th>
+                                <td class="p-3 text-slate-600">182.9 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">61.9 – 83.3 kg</td>
+                                <td class="p-3 text-slate-600">136 – 184 lbs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-800">6 ft 2 in (74")</th>
+                                <td class="p-3 text-slate-600">188.0 cm</td>
+                                <td class="p-3 font-semibold text-emerald-600">65.4 – 88.0 kg</td>
+                                <td class="p-3 text-slate-600">144 – 194 lbs</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+
+            <!-- Section: BMI Calculation Methodology & Rounding Limitations -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">BMI Calculation Methodology &amp; Precision Limitations</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        To guarantee transparent and consistent health screening outputs, our calculator applies international unit conversion standards and WHO classification thresholds. Keep these technical rules in mind when reviewing your score:
+                    </p>
+                </header>
+            
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Exact Unit Conversion Standards</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            When switching between Imperial and Metric modes, inputs are converted using exact international standards (1 inch = 2.54 cm and 1 pound = 0.45359237 kg) rather than rounded estimates—or convert individual units directly with a <a href="unit-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">unit converter</a>.
+                        </p>
+                    </article>
+            
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Decimal Rounding &amp; Threshold Cutoffs</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            Full floating-point precision is retained during internal math before rounding the displayed BMI score to one or two decimal places. A borderline score such as 24.94 rounds to 24.9 (Normal Weight), whereas 24.96 rounds to 25.0 (Overweight).
+                        </p>
+                    </article>
+            
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Healthy Weight Range Boundaries</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            Reference healthy weight bounds are calculated strictly from standard global WHO adult cutoffs (18.5 to 24.9 kg/m<sup>2</sup>). Individuals of South Asian or East Asian descent may have lower clinical risk thresholds (18.5 to 22.9 kg/m<sup>2</sup>) recommended by regional health authorities.
+                        </p>
+                    </article>
+            
+                    <article class="mod-group space-y-2">
+                        <h3 class="text-base font-bold text-slate-900">Non-Diagnostic Screening Scope</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            BMI is an informational screening indicator, not a medical diagnosis. Factors such as pregnancy, fluid retention, high athletic muscle mass, or clinical conditions require direct evaluation by a qualified healthcare professional.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+
 
             <!-- Section: Frequently Asked Questions (LOCKED) -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
@@ -890,14 +1084,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is a Free Instant BMI Calculator?
+                                    How is BMI calculated using metric (kg/cm) and imperial (lbs/ft-in) formulas?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A Free Instant BMI Calculator is a web tool that calculates your Body Mass Index ($\text{kg/m}^2$) immediately without requiring payment, sign-up, or registration.
+                                        To see how to calculate BMI in kg and cm, divide weight in kilograms by height in meters squared (kg/m&sup2;). For the BMI formula in feet, inches, and pounds (703), convert height to inches and compute [lbs &times; 703] &divide; inches&sup2;; this calculator converts units using 1 in = 2.54 cm and 1 lb = 0.45359237 kg.
                                     </p>
                                 </div>
                             </div>
@@ -907,14 +1101,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How accurate is this BMI Calculator for Women and Men?
+                                    What is a healthy BMI range and how does the calculator estimate target weight changes?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Our calculator strictly adheres to World Health Organization (WHO) formulas. While mathematical accuracy is exact, users with high muscle mass should also consult waist circumference measurements.
+                                        The healthy weight range for your height in kg and lbs corresponds to adult WHO BMI values from 18.5 to 24.9 kg/m&sup2; (18.5&times;m&sup2; to 24.9&times;m&sup2;). If you want to know how much weight to lose to reach a normal BMI—or gain—the results card compares your current weight against those bounds.
                                     </p>
                                 </div>
                             </div>
@@ -924,14 +1118,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I use this BMI Calculator with kg and cm or pounds and inches?
+                                    Does choosing Male or Female change the BMI formula on this calculator?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes! You can toggle seamlessly between Metric units (kilograms and centimeters) and Imperial units (pounds, feet, and inches).
+                                        No—selecting Male or Female does not change the BMI calculation itself, because adult WHO formulas and thresholds are identical for both sexes. The toggle only records your selection in the UI; women naturally carry more body fat at the same BMI, so context still matters.
                                     </p>
                                 </div>
                             </div>
@@ -941,14 +1135,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is the Healthy BMI Range Calculator status?
+                                    How do WHO BMI cutoffs compare with South Asian (Asia-Pacific / ICMR) guidelines?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A standard healthy BMI range for adults is between 18.5 and 24.9. Our tool dynamically calculates the exact weight range in kg or lbs required for your height.
+                                        The WHO BMI chart vs. Asia-Pacific and ICMR cutoffs differs because regional metabolic risks can appear at lower body mass. While global WHO thresholds classify overweight at 25.0 kg/m&sup2; and obesity at 30.0+, regional South Asian guidance often flags overweight from 23.0 and obesity from 25.0.
                                     </p>
                                 </div>
                             </div>
@@ -958,14 +1152,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Is this BMI Calculator safe to use with children?
+                                    What is the Ponderal Index and how does it differ from BMI?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        While our calculator provides an estimated value, child and pediatric health assessments require age-specific percentiles from CDC growth charts.
+                                        To understand what the Ponderal Index is and how it is calculated, divide weight in kilograms by height in meters cubed (kg/m&sup3;). Compared with BMI for tall adults, cubing height reduces extreme height distortion, with a typical reference band around 11 to 14 kg/m&sup3;.
                                     </p>
                                 </div>
                             </div>
@@ -975,14 +1169,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How often should I calculate my BMI?
+                                    How does decimal rounding affect borderline BMI categories like 24.9?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Checking your BMI once a month or during quarterly fitness updates is ideal to monitor weight trends effectively.
+                                        Understanding why BMI rounds 24.96 to overweight comes down to one-decimal display rounding after internal floating-point division. A value of 24.94 displays as 24.9 (Normal Weight), whereas 24.96 displays as 25.0 (Overweight), so borderline numbers warrant a second look.
                                     </p>
                                 </div>
                             </div>
@@ -992,14 +1186,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is Ponderal Index?
+                                    Why can muscular athletes get an &ldquo;Overweight&rdquo; or &ldquo;Obese&rdquo; BMI reading?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        The Ponderal Index ($\text{kg/m}^3$) is a related body mass metric that factors height cubically, providing elevated precision for taller individuals.
+                                        Yes, muscular athletes can have a high BMI because the formula measures total mass relative to height, not lean muscle versus fat. When comparing waist-to-hip ratio vs. BMI, abdominal measurements and body-composition checks help separate athletic build from excess visceral fat.
                                     </p>
                                 </div>
                             </div>
@@ -1009,14 +1203,82 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Do I need to sign up to save my results?
+                                    How should BMI be interpreted for children and teens (ages 2&ndash;19)?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        No sign-up is required! You can use our "Copy" button to instantly copy your calculated results to your clipboard.
+                                        For BMI percentiles for children and teens aged 2 to 19, adult WHO cutoffs do not apply because growth varies by age and sex. Clinicians evaluate pediatric readings using CDC/WHO growth charts (underweight &lt;5th, healthy 5th&ndash;84th, overweight 85th&ndash;94th, obesity &ge;95th percentile).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does healthy BMI interpretation change for older adults (65+)?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        A BMI calculator for seniors (65+) still uses the standard formula, but clinicians often interpret slightly higher values (around 23&ndash;27 kg/m&sup2;) more cautiously because sarcopenia and bone-density loss can mask visceral fat. Pair age-based checks with strength and metabolic review.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Is BMI reliable during pregnancy?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        No, BMI is not reliable for assessing weight status during pregnancy because gestational weight gain, fluid shifts, and fetal tissue alter body mass rapidly. Obstetricians track progress using pre-pregnancy baseline weight and trimester-specific guidance instead.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How often should you check your BMI to track progress?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Checking how often you should check your BMI once a month or every quarter usually works best, since water retention and digestion cause short-term scale noise. Track trends under consistent conditions—such as morning, after restroom use, and before meals.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Are my height, weight, and age inputs stored or uploaded when I calculate BMI?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        No—this private BMI calculator with no data stored in the browser runs all math client-side in JavaScript without requiring sign-up. You can copy your summary with the Copy button or click Reset Defaults to clear inputs.
                                     </p>
                                 </div>
                             </div>
@@ -1025,6 +1287,26 @@
                     </div>
                 </div>
             </section>
+
+            <!-- Section: Medical Disclaimer Section -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Medical &amp; Health Disclaimer</h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        The results and health information provided by this <strong class="font-semibold text-slate-900">Body Mass Index (BMI) Calculator</strong> are intended strictly for general educational and informational screening purposes only.
+                    </p>
+                </header>
+            
+                <div class="mod-group space-y-2 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    <p>
+                        <strong class="font-semibold text-slate-900">Not Medical Advice:</strong> BMI is a population-level screening metric and does not constitute a medical diagnosis, clinical assessment, or personalized treatment plan. It does not measure direct body fat percentage, muscle mass, bone density, or underlying metabolic health.
+                    </p>
+                    <p>
+                        <strong class="font-semibold text-slate-900">Consult a Healthcare Professional:</strong> Always seek the advice of a qualified physician, registered dietitian, or licensed healthcare provider before starting any weight-loss program, fitness regimen, or dietary change—especially if you are pregnant, nursing, under 20 years of age, an athlete, or managing a medical condition.
+                    </p>
+                </div>
+            </section>
+
 
             <!-- Section: Other Useful Calculators (LOCKED) -->
             <section class="py-4 bg-white border-t border-slate-200">
@@ -1071,19 +1353,19 @@
     </main>
 
     <!-- Multi-Column Footer (LOCKED) -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
                 <!-- Brand Column -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 text-white font-bold text-lg">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                        <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white text-sm">
                             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                        <span>Calculator<span class="text-brand-300">-Pro</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
@@ -1095,10 +1377,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>

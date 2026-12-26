@@ -34,76 +34,113 @@
     <!-- JSON-LD Structured Data for FAQ Schema -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
           "@type": "FAQPage",
+          "@id": "https://github.io",
+          "url": "https://github.io",
+          "about": {
+            "@id": "https://github.io"
+          },
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How many days between two dates calculator works accurately?",
+              "name": "How does the Days Between Dates calculator measure exact spans?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our free days between dates calculator online measures exact calendar durations using the Gregorian calendar system. It accurately computes leap years, month length variations (28, 30, 31 days), and provides broken-down options for inclusive or exclusive day counting."
+                "text": "The days between two dates calculator computes exact spans from local midnight calendar dates and applies Gregorian rules across 28-, 30-, and 31-day months plus leap years. It also reports a composite breakdown in years, months, and days alongside weeks and hours."
               }
             },
             {
               "@type": "Question",
-              "name": "How do I calculate future date from today free?",
+              "name": "What does Include End Date (+1 Day) do for same-day and multi-day spans?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Simply switch to the 'Add / Subtract Days' tab in our online date calculator, select your start date (or click 'Today'), choose 'Add', enter the number of days, weeks, months, or years, and the tool will instantly output the exact future target date."
+                "text": "For inclusive vs exclusive days between dates, leaving the toggle off returns elapsed intervals (0 days on the same date), while turning it on adds 1 day so both endpoints count (1 day on the same date). Use inclusive counting for PTO or sprints and exclusive counting for nights or interest."
               }
             },
             {
               "@type": "Question",
-              "name": "Does this date calculator account for leap years?",
+              "name": "How do I find a future date from today using presets or custom offsets?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! The free online date difference calculator completely accounts for all Gregorian leap years (including February 29th extra day every 4 years except century years not divisible by 400)."
+                "text": "To learn how to add 90 days to a date or any custom offset, open Add or Subtract Days, click Today, keep + Add to Date selected, and tap +30d, +90d, or +180d. You can also enter custom years, months, weeks, and days."
               }
             },
             {
               "@type": "Question",
-              "name": "How to calculate business days calculator free online?",
+              "name": "How do I subtract days, weeks, months, or years from a date?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Enable the 'Calculate Business Days' checkbox under the Date Difference tool. You can customize standard weekend days (e.g., Saturday & Sunday or Friday & Saturday) to filter out non-working days from your timeframe."
+                "text": "To subtract days, months, or years from a date online, pick your Starting Date, switch Operation to - Subtract from Date, enter the offset values, and select Calculate Target Date. The resulting card updates the weekday, ISO date, quarter, and leap status."
               }
             },
             {
               "@type": "Question",
-              "name": "What is inclusive vs exclusive counting in date calculators?",
+              "name": "What happens when you add 1 month to January 31?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Exclusive counting calculates the time strictly between two dates (End Date minus Start Date). Inclusive counting adds +1 day so that both the starting date and ending date themselves are counted as full days."
+                "text": "Adding 1 month to January 31 in a leap year clamps to February 29 (or February 28 in a standard year) rather than overflowing into March. The calculator applies year and month shifts before weeks and days to prevent month-end drift."
               }
             },
             {
               "@type": "Question",
-              "name": "Can I subtract days from a date online without signing up?",
+              "name": "Does this date calculator handle leap years and century years?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Calculator Pro is a free online date calculator no sign up required. Select the Add/Subtract mode, choose 'Subtract', input your values, and view your result immediately."
+                "text": "Yes, the leap year rule for century years is built in: years divisible by 4 are leap years except century years not divisible by 400 (so 2000 is a leap year and 1900 is not). February 29 is included automatically whenever a range crosses it."
               }
             },
             {
               "@type": "Question",
-              "name": "Is this exact days between two dates calculator free for commercial projects?",
+              "name": "How do I count working or business days across different weekend schedules?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, our date arithmetic tool is 100% free for personal, educational, project management, and commercial business planning without limits."
+                "text": "To count business days between two dates excluding weekends, enable Working / Business Days Only and choose Saturday & Sunday, Friday & Saturday, or Sunday Only (6-day workweek). Statutory holidays are not excluded here; use the Work Days Calculator for custom holidays."
               }
             },
             {
               "@type": "Question",
-              "name": "How does the date calculator days weeks months years breakdown work?",
+              "name": "What happens if the End Date is earlier than the Start Date?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The tool converts calendar spans into both a detailed composite metric (Years + Months + Days) and total individual units like Total Days, Total Weeks, Total Hours, and Total Minutes."
+                "text": "When you calculate days between dates in reverse order, the tool swaps the endpoints internally for its breakdown and returns the absolute day, week, hour, and working-day counts without errors. Check the selected dates to confirm which milestone came first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What units and formats appear in the duration and target-date outputs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "This date calculator with ISO format and quarter details shows Total Calendar Days, Weeks & Extra Days, Total Hours, and optional Business Days in tab 1. Tab 2 adds the weekday, YYYY-MM-DD ISO date, calendar quarter (Q1-Q4), and leap-year status."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does Daylight Saving Time (DST) affect date calculations vs. the countdown?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Daylight Saving Time shifts do not cause off-by-one errors in days between dates because day counts round integer calendar differences rather than raw 23- or 25-hour spans. The Live Event Countdown, however, ticks against your local device clock in real time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the Live Event Countdown stay updated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A live event countdown timer updates every second using your device clock once you enter an event name, target date and time, and click Start Live Countdown. It displays remaining days, hours, minutes, and seconds until arrival."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this date calculator free for commercial work without signing up?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, this free date calculator with no signup works for personal, academic, and commercial planning without accounts, downloads, or fees. All date arithmetic and countdowns run locally in your browser."
               }
             }
           ]
         }
     </script>
+    
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
 
@@ -354,7 +391,7 @@
                     Free Date Calculator – <span class="text-brand-600">Days Between Dates &amp; Date Arithmetic</span>
                 </h1>
                 <p class="mt-3 text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-                    Instantly find exact days between dates, calculate working business days, or add and subtract days, weeks, months, and years from any date.
+                    Instantly count exact or inclusive days between dates, calculate working business days, add or subtract calendar units, or launch a live event countdown—all with automatic leap-year precision.
                 </p>
             </div>
         </section>
@@ -721,185 +758,245 @@
 
         <!-- MAIN SECTION -->
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
+
             <!-- Section 1: Introduction -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         What Is a Date Calculator?
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        A <strong class="text-slate-900 font-semibold">Date calculator</strong> is a specialized online temporal tool designed to perform rapid calendar
-                        arithmetic. Whether you are seeking a <strong class="text-slate-900 font-semibold">free date calculator</strong> to count exact <strong class="text-slate-900 font-semibold">days between
-                            dates</strong>, compute deadline intervals, or calculate business day shifts, our tool offers seamless calendar
-                        calculations. It eliminates manual counting mistakes caused by leap years, varying month lengths (28, 30, or 31
-                        days), and weekend variations.
+                        A <strong class="text-slate-900 font-semibold">date calculator</strong> is an online Gregorian calendar arithmetic tool that measures the exact duration between two calendar dates or finds a future or past date by <strong class="text-slate-900 font-semibold">adding or subtracting days</strong>, weeks, months, and years. It automatically adjusts for varying month lengths (28, 30, or 31 days), leap years, and custom weekend schedules.
                     </p>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Using our <strong class="text-slate-900 font-semibold">online date calculator</strong>, you can perform two primary operations: measuring time
-                        differences between two dates (duration breakdown) and performing forward/backward date arithmetic (adding or
-                        subtracting days, weeks, or years).
-                    </p>
-                </div>
+                </header>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                    Using Calculator Pro's free <strong class="text-slate-900 font-semibold">days between dates calculator</strong>, you can seamlessly switch between three modes: counting total calendar or <a href="work-days-calculator.html" class="text-brand-600 hover:text-brand-700 underline font-medium">business days</a> between two dates, adding or subtracting time units from any start date, and tracking remaining hours, minutes, and seconds with a live event countdown timer. For birth-date milestones or exact time intervals, you can also explore our <a href="age-calculator.html" class="text-brand-600 hover:text-brand-700 underline font-medium">age calculator</a> and <a href="time-calculator.html" class="text-brand-600 hover:text-brand-700 underline font-medium">time calculator</a>.
+                </p>
             </section>
+
+
             
             <!-- Section 2: How to Use -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         How to Use This Date Calculator
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Navigating through our <strong class="text-slate-900 font-semibold">free days between dates calculator online</strong> is designed to be completely
-                        effortless with no registration required.
+                        Calculate any date duration, business day count, or target future/past date in three quick steps—no signup required:
                     </p>
-                </div>
+                </header>
             
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
-                        <h3 class="text-base font-bold text-slate-900">Select Mode</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Choose between <strong class="text-slate-800">Days Between Dates</strong>, <strong class="text-slate-800">Add or Subtract
-                                Days Calculator</strong>, or Live Event Countdown.</p>
-                    </div>
+                <ol class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">1</div>
+                        <h3 class="text-base font-bold text-slate-900">Choose Your Date Calculation Mode</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Select <strong class="text-slate-800">Days Between Dates</strong> to count duration, <strong class="text-slate-800">Add or Subtract Days</strong> to find a target date, or <strong class="text-slate-800">Event Countdown</strong> for live tracking.</p>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
-                        <h3 class="text-base font-bold text-slate-900">Input Calendar Parameters</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Enter start date, end date, or amount of time units. Choose inclusive toggle
-                            or business day filter if needed.</p>
-                    </div>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">2</div>
+                        <h3 class="text-base font-bold text-slate-900">Enter Start Date, End Date, or Time Units</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Pick your start and end dates (or enter days, weeks, months, and years) and toggle <strong class="text-slate-800">Include End Date (+1 Day)</strong> or <strong class="text-slate-800">Business Days Only</strong> to exclude weekends.</p>
+                    </li>
             
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
-                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
-                        <h3 class="text-base font-bold text-slate-900">Get Instant Breakdown</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Review full breakdown results including total days, total weeks, hours, and
-                            business day tallies.</p>
-                    </div>
-                </div>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center" aria-hidden="true">3</div>
+                        <h3 class="text-base font-bold text-slate-900">View &amp; Copy Your Exact Date Breakdown</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">Instantly get total calendar days, years/months/days, weeks, hours, and working days—or copy your result in one click.</p>
+                    </li>
+                </ol>
             </section>
+
+
             
             <!-- Section 3: Capabilities -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        What Can You Calculate With This Date Calculator?
+                        Key Date Calculations &amp; Supported Modes
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Our versatile <strong class="text-slate-900 font-semibold">calendar date calculator</strong> handles diverse real-world time-tracking operations:
+                        Our versatile online <strong class="text-slate-900 font-semibold">date calculator</strong> handles a wide range of calendar arithmetic, deadline planning, and time-tracking operations:
                     </p>
-                </div>
+                </header>
                 <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700">
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span><strong class="text-slate-900">Calculate days between two dates free</strong> with total breakdown.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Count Days Between Two Dates:</strong> Measure exact or inclusive date durations in years, months, weeks, days, and hours (or use our <a href="time-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Time Calculator</a> for exact clock intervals).</span>
                     </li>
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span><strong class="text-slate-900">Add days to a date calculator free</strong> for contract maturities.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Add Days, Weeks, Months, or Years:</strong> Calculate exact future target dates for contract maturities, warranty expirations, or SLA deadlines.</span>
                     </li>
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span><strong class="text-slate-900">Subtract days from a date online</strong> to trace historic events.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Subtract Time Units from a Date:</strong> Count backward to determine past dates, legal notice triggers, or project kickoff timelines.</span>
                     </li>
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span><strong class="text-slate-900">Days since date calculator</strong> to track elapsed project duration.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Track Days Since a Past Date:</strong> Measure elapsed days since a milestone, launch, or birth date (or use our <a href="age-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Age Calculator</a> for exact chronological age).</span>
                     </li>
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span><strong class="text-slate-900">Days until date calculator free</strong> for upcoming deadlines.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Count Days Until a Future Date:</strong> Find remaining calendar days or run a live second-by-second countdown timer to any upcoming event.</span>
                     </li>
                     <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
-                        <span>Working day / business day filter for project sprint planning.</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                        <span><strong class="text-slate-900">Filter Working &amp; Business Days:</strong> Exclude standard (<code class="text-xs">Sat–Sun</code>), Middle East (<code class="text-xs">Fri–Sat</code>), or 6-day (<code class="text-xs">Sun-only</code>) weekends—or try our dedicated <a href="work-days-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Work Days Calculator</a> for sprint and billing schedules.</span>
                     </li>
                 </ul>
             </section>
+
+
             
             <!-- Section 4: Add / Subtract Explanation -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        How to Add or Subtract Days From a Date
+                        How to Add or Subtract Days, Weeks, Months, or Years From a Date
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Date arithmetic requires adjusting dates across variable month lengths and leap years. When asking <strong class="text-slate-900 font-semibold">what date
-                            will it be in X days calculator</strong>, our algorithm steps through full Gregorian calendar years and months
-                        sequentially before adjusting individual days.
+                        Accurate calendar date arithmetic requires handling unequal month lengths (28 to 31 days) and leap years carefully. To find what date it will be <strong class="text-slate-900 font-semibold">30, 60, or 90 days from today</strong> or in the past, our calculator applies whole years and months first before adding or subtracting weeks (7 days each) and individual days.
                     </p>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        For example, adding 1 Month to January 31st results in February 28th (or Feb 29 in a leap year), preserving standard
-                        calendar convention rather than overshooting into March.
-                    </p>
-                </div>
+                </header>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                    Applying larger calendar units first prevents month-end overflow errors. For example, adding <strong class="text-slate-900 font-semibold">1 month to January 31</strong> automatically clamps to <strong class="text-slate-900 font-semibold">February 28</strong> in a standard 365-day year or <strong class="text-slate-900 font-semibold">February 29</strong> in a leap year—following standard <a href="https://nist.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">NIST Gregorian calendar rules</a>—rather than rolling over into March.
+                </p>
             </section>
+
+
             
             <!-- Section 5: Business Days -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Working Days / Business Days Calculation
+                        How to Calculate Working &amp; Business Days Between Two Dates
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Our <strong class="text-slate-900 font-semibold">business days calculator free online</strong> mode allows professionals to measure actual operational
-                        workdays between two dates. By excluding Saturdays and Sundays (or custom Friday/Saturday weekend profiles),
-                        corporate teams can establish realistic project schedules, invoice payment terms, and delivery timelines.
+                        Enabling <strong class="text-slate-900 font-semibold">Working / Business Days Only</strong> counts operational weekdays between two dates by subtracting non-working weekend days from the total calendar span—ideal for project deadlines, payroll cycles, SLA tracking, and shipping estimates. You can exclude standard <strong class="text-slate-900 font-semibold">Saturday &amp; Sunday</strong> weekends, <strong class="text-slate-900 font-semibold">Friday &amp; Saturday</strong> schedules (common across the Middle East), or <strong class="text-slate-900 font-semibold">Sunday Only</strong> for 6-day workweeks. Note that statutory public holidays are not excluded in this mode; for custom holiday presets and holiday-adjusted counts, use our dedicated <a href="work-days-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Work Days Calculator</a>.
                     </p>
-                </div>
+                </header>
             </section>
+
+
             
             <!-- Section 6: Math Logic -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                         How Does a Date Calculator Work?
                     </h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Behind the scenes, our <strong class="text-slate-900 font-semibold">date difference calculator</strong> converts inputs into UTC timestamp
-                        representations, counts elapsed milliseconds, and translates them back into human-readable <strong class="text-slate-900 font-semibold">date calculator
-                            days weeks months years</strong> breakdowns. It factors in Gregorian calendar rules where leap years occur every
-                        4 years (excluding century years unless divisible by 400).
+                        Under the hood, our date difference algorithm normalizes calendar inputs to local midnight timestamps and computes exact elapsed day intervals alongside a composite <strong class="text-slate-900 font-semibold">years, months, and days</strong> breakdown, total weeks, and hours. All calculations strictly follow <a href="https://nist.gov" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">NIST time and measurement standards</a> and Gregorian leap-year rules—where leap years occur every 4 years, except century years not divisible by 400 (such as 1900 vs. 2000).
                     </p>
+                </header>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                    For edge-case accuracy, <strong class="text-slate-900 font-semibold">Timezone and Daylight Saving Time (DST)</strong> shifts are handled cleanly: date-difference calculations use integer day rounding on local calendar dates so 23-hour spring-forward or 25-hour fall-back DST transitions never cause off-by-one errors, while the Live Event Countdown tracks exact local device clock milliseconds (you can also compare global offsets with our <a href="time-zone-converter.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Time Zone Converter</a>).
+                </p>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                    Additionally, if you enter a <strong class="text-slate-900 font-semibold">reverse or earlier End Date</strong> before the Start Date, the engine still returns the exact absolute day, week, hour, and composite duration without errors. Note that <strong class="text-slate-900 font-semibold">public and statutory holidays</strong> are not automatically deducted—weekend filtering only excludes recurring weekly rest days (Saturday &amp; Sunday, Friday &amp; Saturday, or Sunday only), whereas our <a href="work-days-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Work Days Calculator</a> supports holiday exclusions.
+                </p>
+            </section>
+
+
+
+            <!-- Section 6.5: Inclusive vs Exclusive & Leap-Year Rules -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                        Inclusive vs. Exclusive Date Counting &amp; Leap-Year Rules
+                    </h2>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        When calculating <strong class="text-slate-900 font-semibold">inclusive vs. exclusive days between dates</strong>, choosing whether to count both endpoints shifts the total by one day—such as hotel nights or interest accrual (exclusive) versus PTO leave requests, rental agreements, or event schedules (inclusive). Our calendar engine also automatically adds <strong class="text-slate-900 font-semibold">February 29</strong> during leap years (366 days instead of 365) whenever a date range crosses a leap day.
+                    </p>
+                </header>
+            
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Comparison of Inclusive vs. Exclusive Date Counting and Leap-Year Spans</caption>
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
+                                <th scope="col" class="p-3 rounded-l-xl">Counting Rule / Scenario</th>
+                                <th scope="col" class="p-3">Exclusive Count (Default)</th>
+                                <th scope="col" class="p-3 rounded-r-xl text-brand-700">Inclusive Count (+1 Day)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm">
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Formula &amp; Counting Method</th>
+                                <td class="p-3 text-slate-600">End date &minus; Start date (elapsed intervals)</td>
+                                <td class="p-3 font-semibold text-brand-600">End date &minus; Start date + 1 (both endpoints)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Typical Real-World Use Cases</th>
+                                <td class="p-3 text-slate-600">Hotel nights, loan interest, countdowns</td>
+                                <td class="p-3 font-semibold text-brand-600">PTO / vacation days, multi-day events, sprints</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Same Start &amp; End Date (e.g., Dec 10, 2026)</th>
+                                <td class="p-3 text-slate-600">0 days</td>
+                                <td class="p-3 font-semibold text-brand-600">1 day</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Standard Year Span (Jan 1, 2026 &ndash; Dec 31, 2026)</th>
+                                <td class="p-3 text-slate-600">364 days</td>
+                                <td class="p-3 font-semibold text-brand-600">365 days</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-bold text-slate-900">Leap Year Feb Span (Feb 1, 2028 &ndash; Mar 1, 2028)</th>
+                                <td class="p-3 text-slate-600">29 days (includes Feb 29)</td>
+                                <td class="p-3 font-semibold text-brand-600">30 days (includes Feb 29 &amp; both endpoints)</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </section>
+
+
             
             <!-- Section 7: Use Cases -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Use Cases &amp; Applications
+                        Real-World Use Cases for Date &amp; Duration Calculations
                     </h2>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        From legal compliance and sprint scheduling to personal milestones and billing cycles, an accurate <strong class="text-slate-900 font-semibold">date duration calculator</strong> simplifies everyday planning:
+                    </p>
+                </header>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
                         <h3 class="text-base font-bold text-slate-900">Legal &amp; Contracts</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Determine 30, 60, or 90-day notice periods, tenant lease expiration dates, and
-                            grace periods.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                        <p class="text-xs leading-relaxed text-slate-600">Determine 30, 60, or 90-day notice periods, tenant lease expiration dates, warranty windows, and contractual grace periods with precision.</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
                         <h3 class="text-base font-bold text-slate-900">Project Management</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Calculate total working sprint days and calculate target delivery milestones.
-                        </p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                        <p class="text-xs leading-relaxed text-slate-600">Calculate total working sprint days, forecast target delivery milestones, and track SLA timelines (or use our <a href="work-days-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Work Days Calculator</a> to exclude holidays).</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
                         <h3 class="text-base font-bold text-slate-900">Event Countdown</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Track exact days until weddings, baby due dates, retirement dates, or
-                            holidays.</p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
+                        <p class="text-xs leading-relaxed text-slate-600">Track exact days until weddings, baby due dates, retirement dates, or holidays (or use our <a href="time-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Time Calculator</a> to add or subtract exact hours and minutes).</p>
+                    </li>
+                    <li class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-1.5">
                         <h3 class="text-base font-bold text-slate-900">Financial Invoicing</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">Calculate Net 30/60 billing cycles and interest accrual days accurately.</p>
-                    </div>
-                </div>
+                        <p class="text-xs leading-relaxed text-slate-600">Calculate Net 30/60/90 billing cycles, payment due dates, and interest accrual days accurately alongside our <a href="Compound-Interest-Calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Compound Interest Calculator</a>.</p>
+                    </li>
+                </ul>
             </section>
+
+
             
             <!-- Section 8: Real Examples -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
+                <header class="space-y-2">
                     <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-                        Date Calculator Real Examples
+                        Step-by-Step Date Calculation Examples
                     </h2>
-                </div>
+                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        See how our <strong class="text-slate-900 font-semibold">date calculator</strong> handles inclusive day counts, forward/backward day offsets across unequal months, and business-day filtering:
+                    </p>
+                </header>
                 <div class="bg-slate-900 text-white rounded-2xl p-6 space-y-4">
                     <div class="flex items-center justify-between border-b border-slate-800 pb-3">
                         <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Calendar Calculation Examples</span>
@@ -907,23 +1004,30 @@
                             Gregorian Calendar
                         </span>
                     </div>
-                    <div class="space-y-2 text-sm text-slate-300">
+                    <dl class="space-y-2 text-sm text-slate-300">
                         <div class="result-row">
-                            <span class="text-slate-400">Example 1 (Days Between Dates):</span>
-                            <span class="font-semibold text-white text-right">Jan 1, 2026 to Dec 31, 2026 = 364 days (365 inclusive)</span>
+                            <dt class="text-slate-400">Example 1 (Days Between Dates):</dt>
+                            <dd class="font-semibold text-white text-right">Jan 1, 2026 to Dec 31, 2026 &rarr; 365 &minus; 1 = 364 days (365 inclusive)</dd>
                         </div>
                         <div class="result-row">
-                            <span class="text-slate-400">Example 2 (Add Days):</span>
-                            <span class="font-semibold text-brand-400 text-right">March 1, 2026 + 45 Days = April 15, 2026</span>
+                            <dt class="text-slate-400">Example 2 (Add 45 Days):</dt>
+                            <dd class="font-semibold text-brand-400 text-right">March 1, 2026 + 45 Days (30 left in Mar + 15 in Apr) = April 15, 2026</dd>
+                        </div>
+                        <div class="result-row">
+                            <dt class="text-slate-400">Example 3 (Subtract 90 Days):</dt>
+                            <dd class="font-semibold text-emerald-300 text-right">Oct 8, 2026 &minus; 90 Days (&minus;8 Oct, &minus;30 Sep, &minus;31 Aug, &minus;21 Jul) = July 10, 2026</dd>
                         </div>
                         <div class="result-row border-b-0">
-                            <span class="text-slate-400">Example 3 (Subtract Days):</span>
-                            <span class="font-semibold text-emerald-300 text-right">Oct 8, 2026 - 90 Days = July 10, 2026</span>
+                            <dt class="text-slate-400">Example 4 (Business Days Only):</dt>
+                            <dd class="font-semibold text-amber-300 text-right">Mon, Jun 1 to Fri, Jun 12, 2026 &rarr; 12 inclusive days &minus; 2 weekend days = 10 workdays</dd>
                         </div>
-                    </div>
+                    </dl>
                 </div>
             </section>
 
+
+
+            <!-- Section: Frequently Asked Questions -->
             <!-- Section: Frequently Asked Questions -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -938,16 +1042,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How many days between two dates calculator works accurately?
+                                    How does the Days Between Dates calculator measure exact spans?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Our <strong>free days between dates calculator online</strong> measures exact calendar durations using
-                                        standard UTC timestamps. It accurately accounts for Gregorian leap years, variable month lengths (28, 30,
-                                        and 31 days), and offers options for inclusive day counting.
+                                        The days between two dates calculator computes exact spans from local midnight calendar dates and applies Gregorian rules across 28-, 30-, and 31-day months plus leap years. It also reports a composite breakdown in years, months, and days alongside weeks and hours.
                                     </p>
                                 </div>
                             </div>
@@ -957,16 +1059,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How do I calculate future date from today free?
+                                    What does Include End Date (+1 Day) do for same-day and multi-day spans?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Simply switch to the 'Add / Subtract Days' tab in our <strong>free online date calculator no sign
-                                            up</strong>, choose 'Add', enter the desired days or months, and view your calculated target future
-                                        date.
+                                        For inclusive vs exclusive days between dates, leaving the toggle off returns elapsed intervals (0 days on the same date), while turning it on adds 1 day so both endpoints count (1 day on the same date). Use inclusive counting for PTO or sprints and exclusive counting for nights or interest.
                                     </p>
                                 </div>
                             </div>
@@ -976,15 +1076,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Does this date calculator account for leap years?
+                                    How do I find a future date from today using presets or custom offsets?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes! The <strong>free online date difference calculator</strong> completely accounts for all Gregorian leap
-                                        years (including Feb 29), ensuring total precision.
+                                        To learn how to add 90 days to a date or any custom offset, open Add or Subtract Days, click Today, keep + Add to Date selected, and tap +30d, +90d, or +180d. You can also enter custom years, months, weeks, and days.
                                     </p>
                                 </div>
                             </div>
@@ -994,15 +1093,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How to calculate business days calculator free online?
+                                    How do I subtract days, weeks, months, or years from a date?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Enable the 'Calculate Working Days / Business Days' checkbox under the Date Difference tool. You can select
-                                        your standard weekend setup to exclude non-working days from your count.
+                                        To subtract days, months, or years from a date online, pick your Starting Date, switch Operation to - Subtract from Date, enter the offset values, and select Calculate Target Date. The resulting card updates the weekday, ISO date, quarter, and leap status.
                                     </p>
                                 </div>
                             </div>
@@ -1012,15 +1110,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is inclusive vs exclusive counting in date calculators?
+                                    What happens when you add 1 month to January 31?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Exclusive counting measures time strictly between two dates (End Date minus Start Date). Inclusive counting
-                                        adds +1 day so that both the starting and ending dates themselves are counted.
+                                        Adding 1 month to January 31 in a leap year clamps to February 29 (or February 28 in a standard year) rather than overflowing into March. The calculator applies year and month shifts before weeks and days to prevent month-end drift.
                                     </p>
                                 </div>
                             </div>
@@ -1030,14 +1127,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I subtract days from a date online without signing up?
+                                    Does this date calculator handle leap years and century years?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes! Calculator Pro requires zero signups, downloads, or payment info.
+                                        Yes, the leap year rule for century years is built in: years divisible by 4 are leap years except century years not divisible by 400 (so 2000 is a leap year and 1900 is not). February 29 is included automatically whenever a range crosses it.
                                     </p>
                                 </div>
                             </div>
@@ -1047,14 +1144,14 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Is this exact days between two dates calculator free for commercial use?
+                                    How do I count working or business days across different weekend schedules?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes, our date arithmetic tool is 100% free for commercial, professional, personal, and educational projects.
+                                        To count business days between two dates excluding weekends, enable Working / Business Days Only and choose Saturday &amp; Sunday, Friday &amp; Saturday, or Sunday Only (6-day workweek). Statutory holidays are not excluded here; use the Work Days Calculator for custom holidays.
                                     </p>
                                 </div>
                             </div>
@@ -1064,15 +1161,82 @@
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does the date calculator days weeks months years breakdown work?
+                                    What happens if the End Date is earlier than the Start Date?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        The tool outputs both composite units (Years + Months + Days) and total singular units (Total Days, Total
-                                        Weeks, Total Hours).
+                                        When you calculate days between dates in reverse order, the tool swaps the endpoints internally for its breakdown and returns the absolute day, week, hour, and working-day counts without errors. Check the selected dates to confirm which milestone came first.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    What units and formats appear in the duration and target-date outputs?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        This date calculator with ISO format and quarter details shows Total Calendar Days, Weeks &amp; Extra Days, Total Hours, and optional Business Days in tab 1. Tab 2 adds the weekday, YYYY-MM-DD ISO date, calendar quarter (Q1&ndash;Q4), and leap-year status.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does Daylight Saving Time (DST) affect date calculations vs. the countdown?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Daylight Saving Time shifts do not cause off-by-one errors in days between dates because day counts round integer calendar differences rather than raw 23- or 25-hour spans. The Live Event Countdown, however, ticks against your local device clock in real time.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How does the Live Event Countdown stay updated?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        A live event countdown timer updates every second using your device clock once you enter an event name, target date and time, and click Start Live Countdown. It displays remaining days, hours, minutes, and seconds until arrival.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Is this date calculator free for commercial work without signing up?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Yes, this free date calculator with no signup works for personal, academic, and commercial planning without accounts, downloads, or fees. All date arithmetic and countdowns run locally in your browser.
                                     </p>
                                 </div>
                             </div>
@@ -1085,7 +1249,7 @@
     </main>
 
     <!-- RELATED CALCULATORS SECTION -->
-    <section class="py-10 bg-white border-t border-slate-200">
+    <aside class="py-10 bg-white border-t border-slate-200">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mb-16">
             <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Explore Related Calculators</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -1124,10 +1288,10 @@
                 </a>
             </div>
         </div>
-    </section>
+    </aside>
 
     <!-- Multi-column Footer -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
@@ -1151,10 +1315,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>

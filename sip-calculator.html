@@ -28,87 +28,107 @@
     <!-- Structured Data: WebApplication & FAQPage Schema -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "WebApplication",
-              "name": "SIP Calculator Pro",
-              "url": "https://calculatorpro.com/sip-calculator",
-              "applicationCategory": "FinanceApplication",
-              "operatingSystem": "All",
-              "description": "Calculate your Systematic Investment Plan returns, future maturity value, step-up returns, and inflation-adjusted financial goals."
-            },
-            {
+              "@context": "https://schema.org",
               "@type": "FAQPage",
               "mainEntity": [
                 {
                   "@type": "Question",
-                  "name": "What is a SIP Calculator and how accurate is it?",
+                  "name": "How accurate is this SIP calculator compared to actual mutual fund returns?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "A SIP calculator estimates future maturity value based on expected rate of return and compounding formula. While actual mutual fund returns vary based on market conditions, the calculator provides highly accurate math models for financial planning."
+                    "text": "This SIP calculator produces mathematically accurate projections based on a constant monthly compounding rate derived from your entered CAGR. Actual mutual fund returns differ because market NAVs fluctuate daily instead of growing at a fixed rate every month. Use the tool as a reliable planning benchmark for estimating future maturity value rather than a guaranteed payout figure."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "How much monthly SIP is needed for ₹1 Crore corpus?",
+                  "name": "What formula does Calculator Pro use to calculate SIP maturity and step-up growth?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Assuming a 12% annual rate of return: 10 Years: ~₹43,000 / month, 15 Years: ~₹20,017 / month, 20 Years: ~₹10,010 / month."
+                    "text": "Calculator Pro uses the beginning-of-month compounding formula FV = P × [((1 + i)^n − 1) / i] × (1 + i), where i equals your annual return rate divided by 12 and n is total monthly installments. Each month compounds as (balance + deposit) × (1 + i), and when Step-Up SIP is enabled, P increases by your chosen percentage after every 12 months."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "What is Step-Up SIP and why should I use it?",
+                  "name": "How much monthly SIP is needed for ₹1 Crore (and how does Step-Up change it)?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Step-Up SIP allows you to raise your monthly investment annually by a fixed percentage (e.g. 10%). This aligns investments with salary hikes and significantly speeds up wealth accumulation."
+                    "text": "At an assumed 12% annual return using a fixed regular SIP, reaching a ₹1 Crore corpus requires roughly ₹43,000 per month for 10 years, ₹20,017 per month for 15 years, or ₹10,010 per month for 20 years. Adding an annual Step-Up percentage lets you start with a lower monthly contribution while still reaching the same target corpus over your tenure."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "Can I pause or stop my SIP anytime?",
+                  "name": "How does the Step-Up SIP calculator model annual salary increments?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, open-ended mutual fund SIPs offer full flexibility. You can pause, modify the amount, or stop contributions anytime without penalty fees."
+                    "text": "Inside Advanced Options, the Annual Step-Up SIP setting lets you increase your monthly installment by 0% to 25% at the start of every new 12-month cycle. For example, a ₹10,000 monthly SIP with a 10% step-up becomes ₹11,000 in Year 2 and ₹12,100 in Year 3, aligning contributions with annual salary hikes and accelerating compounding."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "Is SIP better than Lumpsum investment?",
+                  "name": "What is the difference between nominal maturity value and inflation-adjusted value?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "SIP reduces market volatility risk via rupee cost averaging and suits regular income earners. Lumpsum is ideal if you have a cash windfall and market valuations are favorable."
+                    "text": "Nominal maturity value is the total future amount before accounting for rising living costs, while inflation-adjusted value shows that corpus in today’s purchasing power. When you set an expected inflation rate above 0%, the calculator divides the nominal maturity amount by (1 + inflation)^years so you can judge whether your goal keeps pace with future expenses."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "What is expected rate of return for equity SIP in India?",
+                  "name": "Is SIP better than lumpsum investing for volatile markets?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Historically, diversified equity mutual funds in India have generated compound annual growth rates (CAGR) between 12% to 15% over 10+ year periods."
+                    "text": "SIP is generally better suited for volatile markets and regular income earners because rupee cost averaging buys more units when NAV prices fall and fewer when markets peak. Lumpsum investing works better when you hold a large one-time windfall and invest during favorable valuations, letting the full principal compound from day one."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "How does inflation affect my SIP returns?",
+                  "name": "What expected rate of return (CAGR) should I use in the calculator?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Inflation erodes purchasing power. A maturity amount calculated without inflation shows nominal wealth. Enabling the inflation rate setting shows the true purchasing power value of your maturity corpus in present-day terms."
+                    "text": "The calculator accepts expected annual returns from 1% to 30%, with 12% as the default benchmark for diversified equity mutual funds in India over 10+ year horizons. For conservative planning, you can test 8% to 10% CAGR, or compare multiple scenarios to see how small return changes affect your long-term wealth corpus."
                   }
                 },
                 {
                   "@type": "Question",
-                  "name": "Are SIP returns tax-free in India?",
+                  "name": "Does this SIP calculator include expense ratio, stamp duty, or exit load?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Equity mutual fund gains above ₹1.25 Lakh per financial year are taxed as Long-Term Capital Gains (LTCG) at 12.5% without indexation benefits. Short-term gains held under 1 year are taxed at 20%."
+                    "text": "No, the projected figures are gross pre-tax estimates that do not separately deduct Total Expense Ratio (TER), stamp duty (0.005%), or applicable exit loads. To account for fund charges when comparing direct versus regular plans, simply enter a slightly lower expected annual return rate in the Expected Rate of Return field."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How are SIP returns taxed in India when I redeem in installments?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Mutual fund SIP redemptions are taxed on a First-In, First-Out (FIFO) basis, meaning each monthly installment has its own holding period. For equity mutual funds in India, gains on units held over 12 months qualify as Long-Term Capital Gains (taxed at 12.5% above ₹1.25 Lakh per financial year), while units held under 12 months attract 20% Short-Term Capital Gains tax."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I pause, modify, or stop a SIP without affecting past compounding?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, open-ended mutual fund SIPs let you pause, modify, or stop future installments anytime without penalty fees. Stopping new contributions only halts upcoming purchases; units already allotted remain invested in the fund and continue compounding with market movements until you choose to redeem them."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the Year-by-Year Growth Schedule and CSV export show?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Clicking View Year-by-Year Growth Schedule opens a table showing your Year number, Yearly Deposit, cumulative Total Invested amount, and Total Wealth for each year of your tenure. You can click Export CSV to download these exact nominal yearly figures for spreadsheet tracking, budgeting, or financial review."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What happens if I switch to Goal-Based mode with inflation enabled?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Goal-Based mode reverse-calculates the required monthly SIP to reach your entered target wealth corpus (defaulting to ₹1 Crore) assuming a regular fixed contribution over your chosen tenure. If you also enter an inflation rate, the summary displays the inflation-adjusted purchasing power of that target corpus alongside your total invested amount and wealth gain."
                   }
                 }
               ]
             }
-          ]
-        }
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
@@ -350,7 +370,7 @@
         <section class="relative overflow-hidden pt-12 pb-14 bg-gradient-to-b from-brand-50/60 via-white to-slate-50 min-h-[290px] flex items-center">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold uppercase tracking-wider mb-6 shadow-sm">
-                    <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
                     Trusted by 2M+ Investors
@@ -359,12 +379,11 @@
                     Advanced <span class="text-brand-600">SIP Calculator</span> for Mutual Fund Growth
                 </h1>
                 <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-                    Welcome to our professional <strong class="text-slate-900 font-semibold">SIP Calculator</strong>. Plan your
-                    Systematic Investment Plan effortlessly, factor in annual step-up increases, account for inflation, and
-                    visualize your long-term mutual fund wealth creation with precision.
+                    Calculate your mutual fund <strong class="text-slate-900 font-semibold">Systematic Investment Plan (SIP)</strong> returns, reverse-plan a ₹1 Crore goal corpus, model annual step-up increases, and adjust for inflation in seconds—complete with a year-by-year compounding schedule.
                 </p>
             </div>
         </section>
+
 
         <!-- CALCULATOR TOOL SECTION (LOCKED 2-COLUMN OUTER SHELL) -->
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
@@ -608,313 +627,381 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
         
             <!-- Section: How to Use -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Use the SIP Calculator</h2>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Plan your Systematic Investment Plan with our online SIP return calculator in three clear steps.
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">How to Use the Online SIP Calculator</h2>
+                    <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Use this free online SIP return calculator in Regular SIP or Goal-Based mode to estimate mutual fund returns and long-term wealth creation—or compare single-deposit lumpsum compounding with our <a href="Compound-Interest-Calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Compound Interest Calculator</a>.
                     </p>
-                </div>
-        
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                </header>
+                <ol class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <li itemprop="step" itemscope itemtype="https://schema.org" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">1</div>
-                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Set Monthly Amount</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">
-                            Enter or slide to choose your preferred monthly contribution towards your systematic investment plan.
+                        <h3 itemprop="name" class="text-base sm:text-lg font-bold text-slate-900">Enter Monthly SIP Amount</h3>
+                        <p itemprop="text" class="text-xs leading-relaxed text-slate-600">
+                            Enter your monthly SIP investment amount (starting from ₹500) in Regular mode, or switch to Goal-Based SIP mode to set your target wealth corpus.
                         </p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    </li>
+                    <li itemprop="step" itemscope itemtype="https://schema.org" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">2</div>
-                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Define Rate &amp; Tenure</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">
-                            Input your expected annual rate of return (CAGR) and total time horizon in years for your mutual fund portfolio.
+                        <h3 itemprop="name" class="text-base sm:text-lg font-bold text-slate-900">Set Expected Return &amp; Tenure</h3>
+                        <p itemprop="text" class="text-xs leading-relaxed text-slate-600">
+                            Choose your expected annual rate of return (CAGR %) and investment period in years, along with optional annual step-up SIP percentage or inflation rate.
                         </p>
-                    </div>
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                    </li>
+                    <li itemprop="step" itemscope itemtype="https://schema.org" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <div class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center">3</div>
-                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Analyze Results &amp; Schedule</h3>
-                        <p class="text-xs leading-relaxed text-slate-600">
-                            Review real-time maturity corpus, wealth gains, tax implications, and year-by-year growth table instantly.
+                        <h3 itemprop="name" class="text-base sm:text-lg font-bold text-slate-900">Check Maturity Value &amp; Schedule</h3>
+                        <p itemprop="text" class="text-xs leading-relaxed text-slate-600">
+                            Instantly view your estimated maturity amount, total invested capital vs. wealth gained, inflation-adjusted value, and downloadable year-by-year SIP amortization schedule.
                         </p>
-                    </div>
-                </div>
+                    </li>
+                </ol>
             </section>
+
+
         
             <!-- Section: What is a SIP Calculator -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                     <div class="lg:col-span-7 space-y-4">
-                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is a SIP Calculator?</h2>
-                        <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                            A <strong class="font-bold text-slate-900">SIP Calculator</strong> is an indispensable digital financial instrument engineered to compute the future prospective value of mutual fund investments made through a <strong class="font-bold text-slate-900">Systematic Investment Plan</strong>. By depositing small, periodic sums (monthly or quarterly) into equity or debt mutual funds rather than a bulk lumpsum, investors harness the incredible <strong class="font-bold text-slate-900">Power of Compounding</strong> and <strong class="font-bold text-slate-900">Rupee Cost Averaging</strong>.
+                        <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">What is a SIP Calculator?</h2>
+                        <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                            A <strong class="font-bold text-slate-900">SIP Calculator</strong> is a free online mutual fund tool that estimates the future maturity value of regular monthly investments made into a <strong class="font-bold text-slate-900">Systematic Investment Plan (SIP)</strong>. By entering your monthly SIP amount, expected annual return rate (CAGR), and investment tenure, it accurately calculates your total invested amount, estimated returns, and inflation-adjusted wealth corpus.
                         </p>
                         <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                            Whether you are targeting early retirement, child education planning, buying a home, or creating a massive financial corpus, our <strong class="font-bold text-slate-900">Online SIP Calculator</strong> eliminates manual computation errors and gives you clear clarity on your financial goals.
+                            Whether you are planning a retirement corpus, funding higher education, or saving for a home down payment alongside our <a href="emi-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">EMI Calculator</a>, this <strong class="font-bold text-slate-900">Mutual Fund SIP Calculator</strong> models both regular fixed SIPs and annual step-up SIP contributions with instant precision.
                         </p>
                     </div>
-        
+            
                     <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
                         <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
                             <svg class="w-5 h-5 text-brand-600 shrink-0" fill="currentColor" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M144 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160m368 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160M0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96H21.3C9.6 320 0 310.4 0 298.7M405.3 320h-.7c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7c58.9 0 106.7 47.8 106.7 106.7c0 11.8-9.6 21.3-21.3 21.3H405.4zM224 224a96 96 0 1 1 192 0a96 96 0 1 1-192 0m-96 261.3c0-73.6 59.7-133.3 133.3-133.3h117.3c73.7 0 133.4 59.7 133.4 133.3c0 14.7-11.9 26.7-26.7 26.7H154.6c-14.7 0-26.7-11.9-26.7-26.7z" />
                             </svg>
-                            <span>Who Should Use It?</span>
+                            <span>Who Should Use a SIP Return Calculator?</span>
                         </h3>
                         <ul class="space-y-2 text-sm text-slate-600">
                             <li class="flex items-start gap-2">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
-                                <span><strong class="font-bold text-slate-900">Salaried Individuals:</strong> Planning monthly wealth accumulation from regular income.</span>
+                                <span><strong class="font-bold text-slate-900">Salaried Professionals:</strong> Planning consistent monthly wealth creation and tax-saving ELSS mutual fund investments.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
-                                <span><strong class="font-bold text-slate-900">First-Time Investors:</strong> Wanting to build disciplined savings without timing the market.</span>
+                                <span><strong class="font-bold text-slate-900">First-Time Mutual Fund Investors:</strong> Building disciplined savings with rupee-cost averaging without timing the stock market.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
-                                <span><strong class="font-bold text-slate-900">Goal Seekers:</strong> Calculating required SIP amount for retirement, children's higher education, or buying a home.</span>
+                                <span><strong class="font-bold text-slate-900">Long-Term Goal Seekers:</strong> Estimating the exact monthly SIP needed for retirement planning, child education, or buying a house.</span>
                             </li>
                         </ul>
                     </div>
                 </div>
             </section>
+
+
         
             <!-- Section: SIP Calculator Formula -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">SIP Calculator Formula &amp; Mathematical Model</h2>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Understanding the mathematical formula behind mutual fund compounding helps demystify how your regular savings multiply over long tenures.
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">SIP Calculation Formula &amp; How Mutual Fund Returns Are Computed</h2>
+                    <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        The standard <strong class="font-bold text-slate-900">SIP maturity formula</strong> is <strong class="font-bold text-slate-900">FV = P × [({1 + i}^n - 1) / i] × (1 + i)</strong>, where <strong class="font-bold text-slate-900">P</strong> is your monthly SIP investment amount, <strong class="font-bold text-slate-900">i</strong> is the monthly periodic interest rate (<code>Expected Annual Return ÷ 12 ÷ 100</code>), and <strong class="font-bold text-slate-900">n</strong> is the total number of monthly SIP installments (<code>Tenure in Years × 12</code>). The trailing <code>(1 + i)</code> factor accounts for beginning-of-month compounding used by Indian mutual funds.
                     </p>
-                </div>
-        
-                <div class="bg-slate-900 text-white p-6 rounded-xl font-mono text-center text-base sm:text-xl font-bold tracking-wider">
+                </header>
+            
+                <div class="bg-slate-900 text-white p-6 rounded-xl font-mono text-center text-base sm:text-xl font-bold tracking-wider" role="math" aria-label="SIP Future Value Formula: FV equals P multiplied by open bracket open parenthesis 1 plus i close parenthesis to the power n minus 1 divided by i close bracket multiplied by open parenthesis 1 plus i close parenthesis">
                     FV = P × [({1 + i}^n - 1) / i] × (1 + i)
                 </div>
-        
+            
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
-                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Variable Breakdown</h3>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">SIP Formula Variable Breakdown</h3>
                         <ul class="space-y-2 text-sm text-slate-600">
-                            <li><strong class="font-bold text-slate-900">P:</strong> Monthly investment amount (Periodic payment)</li>
-                            <li><strong class="font-bold text-slate-900">i:</strong> Periodic rate of return (Annual Return Rate / 12 / 100)</li>
-                            <li><strong class="font-bold text-slate-900">n:</strong> Total number of payment periods (Years × 12)</li>
-                            <li><strong class="font-bold text-slate-900">FV:</strong> Future Value or total Maturity Amount</li>
+                            <li><strong class="font-bold text-slate-900">P (Principal):</strong> Monthly SIP installment amount invested regularly</li>
+                            <li><strong class="font-bold text-slate-900">i (Periodic Rate):</strong> Monthly compounded rate of return (Annual CAGR / 12 / 100)</li>
+                            <li><strong class="font-bold text-slate-900">n (Tenure):</strong> Total number of monthly SIP payments (Years × 12)</li>
+                            <li><strong class="font-bold text-slate-900">FV (Future Value):</strong> Total estimated SIP maturity amount at the end of tenure</li>
                         </ul>
                     </div>
                     <div class="bg-brand-50 rounded-xl p-4 border border-brand-100 space-y-2">
-                        <h3 class="text-base sm:text-lg font-bold text-brand-900">Worked Example (₹10,000 for 10 Years @ 12%)</h3>
+                        <h3 class="text-base sm:text-lg font-bold text-brand-900">SIP Calculation Example: ₹10,000 Monthly for 10 Years @ 12%</h3>
                         <p class="text-sm leading-relaxed text-brand-900">
-                            If you invest <strong class="font-bold">₹10,000</strong> every month for <strong class="font-bold">10 years (120 months)</strong> at an expected annual return of <strong class="font-bold">12% (i = 0.01)</strong>:
+                            If you invest <strong class="font-bold">₹10,000 per month</strong> at the start of every month for <strong class="font-bold">10 years (120 months)</strong> at an expected annual return rate of <strong class="font-bold">12% CAGR (i = 0.01)</strong>:
                         </p>
                         <ul class="space-y-1 text-sm text-brand-900">
-                            <li>• Total Invested: ₹12,00,000</li>
-                            <li>• Estimated Wealth Gain: ₹11,23,393</li>
-                            <li>• <strong class="font-bold">Total Maturity Corpus: ₹23,23,393</strong></li>
+                            <li>• <strong class="font-bold">Total Invested Amount:</strong> ₹12,00,000</li>
+                            <li>• <strong class="font-bold">Estimated Wealth Gain:</strong> ₹11,23,391</li>
+                            <li>• <strong class="font-bold">Total Maturity Corpus: ₹23,23,391</strong></li>
                         </ul>
                     </div>
                 </div>
             </section>
+
+
         
             <!-- Section: Worked Examples / Popular Scenarios -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Worked Examples &amp; Popular Investment Scenarios</h2>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Explore how different investment amounts and time horizons impact your cumulative wealth growth across common planning scenarios.
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">SIP Return Chart &amp; Wealth Creation Scenarios (5, 10, 15 &amp; 20 Years)</h2>
+                    <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        Compare how different monthly SIP investments (₹5,000 to ₹25,000), annual step-up increments, and investment tenures grow your mutual fund maturity corpus over 5, 10, 15, and 20 years at a 12% expected CAGR.
                     </p>
-                </div>
-        
+                </header>
+            
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">Mutual Fund SIP Return Table for 5, 10, 15, and 20 Years at 12% Annual Return</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th class="p-3 rounded-l-xl">Scenario / Goal</th>
-                                <th class="p-3">Monthly SIP</th>
-                                <th class="p-3">Tenure</th>
-                                <th class="p-3">Expected Return</th>
-                                <th class="p-3 rounded-r-xl">Estimated Corpus</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Investment Goal / Scenario</th>
+                                <th scope="col" class="p-3">Monthly SIP Amount</th>
+                                <th scope="col" class="p-3">Investment Tenure</th>
+                                <th scope="col" class="p-3">Expected Return (CAGR)</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Estimated Maturity Value</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm font-medium text-slate-700">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Moderate Starter</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Short-Term Savings (₹5,000 SIP for 5 Years)</th>
+                                <td class="p-3">₹5,000</td>
+                                <td class="p-3">5 Years</td>
+                                <td class="p-3">12% p.a.</td>
+                                <td class="p-3 font-bold text-brand-600">₹4,12,432</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Medium-Term Goal (₹5,000 SIP for 10 Years)</th>
                                 <td class="p-3">₹5,000</td>
                                 <td class="p-3">10 Years</td>
                                 <td class="p-3">12% p.a.</td>
-                                <td class="p-3 font-bold text-brand-600">₹11,61,697</td>
+                                <td class="p-3 font-bold text-brand-600">₹11,61,695</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Wealth Builder</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">₹50 Lakh Corpus (₹10,000 SIP for 15 Years)</th>
                                 <td class="p-3">₹10,000</td>
                                 <td class="p-3">15 Years</td>
                                 <td class="p-3">12% p.a.</td>
-                                <td class="p-3 font-bold text-brand-600">₹50,45,765</td>
+                                <td class="p-3 font-bold text-brand-600">₹50,45,760</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Retirement Corpus (with 10% Step-up)</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">₹2.5 Crore Wealth (₹25,000 SIP for 20 Years)</th>
+                                <td class="p-3">₹25,000</td>
+                                <td class="p-3">20 Years</td>
+                                <td class="p-3">12% p.a.</td>
+                                <td class="p-3 font-bold text-brand-600">₹2,49,78,698</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Retirement Fund (₹15,000 SIP + 10% Step-Up)</th>
                                 <td class="p-3">₹15,000</td>
                                 <td class="p-3">20 Years</td>
-                                <td class="p-3">12% (+10% Step)</td>
-                                <td class="p-3 font-bold text-brand-600">₹2,14,58,920</td>
+                                <td class="p-3">12% (+10% Step-Up)</td>
+                                <td class="p-3 font-bold text-brand-600">₹2,14,58,923</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
+
+
         
             <!-- Section: Benefits of SIP Investing & Using Calculator -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        
+            
                     <!-- Left Column: Benefits of SIP Investing -->
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
-                        <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
+                    <section itemscope itemtype="https://schema.org" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
+                        <h2 itemprop="name" class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
                             <svg class="w-5 h-5 text-brand-600 shrink-0" fill="currentColor" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M400 96v.7c-5.3-.4-10.6-.7-16-.7H256c-16.5 0-32.5 2.1-47.8 6c-.1-2-.2-4-.2-6c0-53 43-96 96-96s96 43 96 96m-16 32c3.5 0 7 .1 10.4.3c4.2.3 8.4.7 12.6 1.3c17.6-20.5 43.8-33.6 73-33.6h11.5c10.4 0 18 9.8 15.5 19.9l-13.8 55.2c15.8 14.8 28.7 32.8 37.5 52.9H544c17.7 0 32 14.3 32 32v96c0 17.7-14.3 32-32 32h-32c-9.1 12.1-19.9 22.9-32 32v64c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-32H256v32c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-64c-34.9-26.2-58.7-66.3-63.2-112H68c-37.6 0-68-30.4-68-68s30.4-68 68-68h4c13.3 0 24 10.7 24 24s-10.7 24-24 24h-4c-11 0-20 9-20 20s9 20 20 20h31.2c12.1-59.8 57.7-107.5 116.3-122.8c12.9-3.4 26.5-5.2 40.5-5.2zm64 136a24 24 0 1 0-48 0a24 24 0 1 0 48 0" />
                             </svg>
-                            <span>Benefits of SIP Investing in Mutual Funds</span>
+                            <span>Key Benefits of SIP Investing in Mutual Funds</span>
                         </h2>
-        
-                        <div class="space-y-3">
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">1. Rupee Cost Averaging</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Automatically buy more units when markets are down and fewer units when markets are high, lowering your average cost.
+            
+                        <ol class="space-y-3">
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="1" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">1. Rupee Cost Averaging in Volatile Markets</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Automatically buy more mutual fund units when NAV prices dip and fewer units when markets peak, lowering your average investment cost over time.
                                 </p>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">2. Power of Compounding</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Reinvesting your earnings generates returns on top of previous returns, supercharging your long-term corpus growth.
+                            </li>
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="2" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">2. Power of Compounding Returns</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Reinvesting your mutual fund returns generates exponential gains on prior earnings, accelerating long-term wealth creation.
                                 </p>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">3. Financial Discipline</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Automated monthly debits cultivate consistent savings habits without emotional market timing interference.
+                            </li>
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="3" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">3. Disciplined Monthly Savings</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Automated monthly bank debits build consistent investing habits and eliminate emotional stock market timing mistakes.
                                 </p>
-                            </div>
-                        </div>
-                    </div>
-        
+                            </li>
+                        </ol>
+                    </section>
+            
                     <!-- Right Column: Benefits of Using Calculator -->
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
-                        <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
+                    <section itemscope itemtype="https://schema.org" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-4">
+                        <h2 itemprop="name" class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
                             <svg class="w-5 h-5 text-brand-600 shrink-0" fill="currentColor" viewBox="0 0 640 512" aria-hidden="true">
-                                <path d="M64 96c0-35.3 28.7-64 64-64h384c35.3 0 64 28.7 64 64v256h-64V96H128v256H64zM0 403.2C0 392.6 8.6 384 19.2 384h601.6c10.6 0 19.2 8.6 19.2 19.2c0 42.4-34.4 76.8-76.8 76.8H76.8C34.4 480 0 445.6 0 403.2M281 209l-31 31l31 31c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-48-48c-9.4-9.4-9.4-24.6 0-33.9l48-48c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9zm112-34l48 48c9.4 9.4 9.4 24.6 0 33.9l-48 48c9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l31-31l-31-31c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0z" />
+                                <path d="M64 96c0-35.3 28.7-64 64-64h384c35.3 0 64 28.7 64 64v256h-64V96H128v256H64zM0 403.2C0 392.6 8.6 384 19.2 384h601.6c10.6 0 19.2 8.6 19.2 19.2c0 42.4-34.4 76.8-76.8 76.8H76.8C34.4 480 0 445.6 0 403.2M281 209l-31 31l31 31c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-48-48c-9.4-9.4-9.4-24.6 0-33.9l48-48c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9zm112-34l48 48c9.4 9.4 9.4 24.6 0 33.9l-48 48c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l31-31l-31-31c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0z" />
                             </svg>
-                            <span>Benefits of Using Calculator</span>
+                            <span>Why Use Our Online SIP Return Calculator?</span>
                         </h2>
-        
-                        <div class="space-y-3">
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">1. Instant Financial Accuracy</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Eliminates manual calculation errors with live formula-driven maturity estimates.
+            
+                        <ol class="space-y-3">
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="1" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">1. Instant &amp; Error-Free Estimates</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Eliminates complex spreadsheet formulas with real-time, accurate SIP maturity value projections.
                                 </p>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">2. Step-Up &amp; Inflation Realism</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Calculates annual step-up increments and real inflation-adjusted purchasing power value.
+                            </li>
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="2" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">2. Step-Up SIP &amp; Inflation Adjustment</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Models annual SIP top-up increments alongside real inflation-adjusted purchasing power of your future corpus.
                                 </p>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900">3. Goal-Oriented Planning</h3>
-                                <p class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
-                                    Allows backward calculation to determine exact monthly investment amounts required for corpus targets.
+                            </li>
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org">
+                                <meta itemprop="position" content="3" />
+                                <h3 itemprop="name" class="text-base font-bold text-slate-900">3. Reverse Goal-Based SIP Planning</h3>
+                                <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-600 mt-1">
+                                    Calculates the exact monthly SIP amount required to achieve specific financial goals like a ₹1 Crore corpus.
                                 </p>
-                            </div>
-                        </div>
-                    </div>
-        
+                            </li>
+                        </ol>
+                    </section>
+            
                 </div>
             </section>
+
+
         
             <!-- Section: Step-up SIP & Inflation Adjusted Returns -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Step-up SIP &amp; Inflation-Adjusted Returns Explained</h2>
-                    <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        As your income increases annually through promotions and salary hikes, keeping your investment constant can limit your true potential. A <strong class="font-bold text-slate-900">Step-up SIP Calculator</strong> enables you to scale up your contribution percentage every year. Furthermore, factoring in an <strong class="font-bold text-slate-900">inflation rate</strong> reveals your real purchasing power, ensuring your retirement or child education goals account for rising living costs.
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Step-Up SIP Calculator &amp; Inflation-Adjusted Return Calculation</h2>
+                    <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        As your income grows annually with appraisals and salary hikes, keeping your monthly SIP static can limit long-term wealth creation. Using a <strong class="font-bold text-slate-900">Step-Up SIP Calculator</strong> lets you increase your monthly mutual fund investment by a fixed percentage every year—which you can also compute separately with our <a href="percentage-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">Percentage Calculator</a>—while factoring in an <strong class="font-bold text-slate-900">inflation rate</strong> reveals the true future purchasing power of your maturity corpus.
                     </p>
-                </div>
-        
+                </header>
+            
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 space-y-2">
-                        <h3 class="text-base sm:text-lg font-bold text-emerald-400 flex items-center gap-2">
+                    <div itemprop="hasDefinedTerm" itemscope itemtype="https://schema.org" class="bg-slate-900 rounded-xl p-6 border border-slate-800 space-y-2">
+                        <h3 itemprop="name" class="text-base sm:text-lg font-bold text-emerald-400 flex items-center gap-2">
                             <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M384 160c-17.7 0-32-14.3-32-32s14.3-32 32-32h160c17.7 0 32 14.3 32 32v160c0 17.7-14.3 32-32 32s-32-14.3-32-32v-82.7L342.6 374.6c-12.5 12.5-32.8 12.5-45.3 0L192 269.3L54.6 406.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l160-160c12.5-12.5 32.8-12.5 45.3 0L320 306.7L466.7 160z" />
                             </svg>
-                            <span>What is Step-Up SIP?</span>
+                            <span>What is a Step-Up SIP (Top-Up SIP)?</span>
                         </h3>
-                        <p class="text-xs sm:text-sm leading-relaxed text-slate-300">
-                            A Step-Up or Top-Up SIP allows you to automatically increase your monthly investment amount by a fixed percentage (e.g., 10%) every year in line with your salary increments. Step-up investments can build up to 50% larger corpus compared to fixed SIPs over 15 years.
+                        <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-300">
+                            A <strong class="font-bold text-white">Step-Up SIP</strong> (or Top-Up SIP) allows you to automatically increase your monthly SIP installment by a fixed percentage (such as 10% annually) in line with your yearly salary growth. A 10% annual step-up SIP can generate up to 50% higher maturity wealth compared to a regular fixed SIP over 15 years.
                         </p>
                     </div>
-        
-                    <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 space-y-2">
-                        <h3 class="text-base sm:text-lg font-bold text-amber-300 flex items-center gap-2">
+            
+                    <div itemprop="hasDefinedTerm" itemscope itemtype="https://schema.org" class="bg-slate-900 rounded-xl p-6 border border-slate-800 space-y-2">
+                        <h3 itemprop="name" class="text-base sm:text-lg font-bold text-amber-300 flex items-center gap-2">
                             <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 640 512" aria-hidden="true">
                                 <path d="M522.1 62.4c16.8-5.6 25.8-23.7 20.2-40.5S518.6-3.9 501.9 1.6l-113 37.7C375 15.8 349.3 0 320 0c-44.2 0-80 35.8-80 80c0 3 .2 5.9.5 8.8l-122.6 40.8c-16.8 5.6-25.8 23.7-20.2 40.5s23.7 25.8 40.5 20.2l135.5-45.2c4.5 3.2 9.3 5.9 14.4 8.2L288 480c0 17.7 14.3 32 32 32h192c17.7 0 32-14.3 32-32s-14.3-32-32-32H352V153.3c21-9.2 37.2-27 44.2-49l125.9-42zM439.6 288L512 163.8L584.4 288H439.5zm72.4 96c62.9 0 115.2-34 126-78.9c2.6-11-1-22.3-6.7-32.1l-95.2-163.2c-5-8.6-14.2-13.8-24.1-13.8s-19.1 5.3-24.1 13.8l-95.2 163.3c-5.7 9.8-9.3 21.1-6.7 32.1C396.8 350 449.1 384 512 384m-382.8-92.2L201.6 416H56.7l72.4-124.2zM3.2 433.1C14 478 66.3 512 129.2 512s115.2-34 126-78.9c2.6-11-1-22.3-6.7-32.1l-95.3-163.2c-5-8.6-14.2-13.8-24.1-13.8s-19.1 5.3-24.1 13.8L9.9 401.1c-5.7 9.8-9.3 21.1-6.7 32.1z" />
                             </svg>
-                            <span>Inflation Adjusted Returns</span>
+                            <span>What are Inflation-Adjusted SIP Returns?</span>
                         </h3>
-                        <p class="text-xs sm:text-sm leading-relaxed text-slate-300">
-                            Inflation reduces purchasing power over time. A maturity value of ₹1 Crore in 20 years may only buy goods worth ₹31 Lakh in today's terms at 6% average inflation. Our calculator computes real wealth value so you set realistic targets.
+                        <p itemprop="description" class="text-xs sm:text-sm leading-relaxed text-slate-300">
+                            <strong class="font-bold text-white">Inflation-adjusted returns</strong> measure the real purchasing power of your mutual fund corpus after accounting for rising living costs. At 6% average Indian inflation, a ₹1 Crore maturity value after 20 years equals roughly ₹31.18 Lakh in today's money—helping you plan realistic retirement and education goals.
                         </p>
                     </div>
                 </div>
             </section>
+
+
         
             <!-- Section: SIP vs Lumpsum -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
-                <div class="space-y-2">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">SIP vs Lumpsum Investment Comparison</h2>
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                <header class="space-y-2">
+                    <h2 itemprop="about" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">SIP vs Lumpsum Mutual Fund Investment: Which is Better?</h2>
                     <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                        Compare Systematic Investment Plans against one-time Lumpsum allocations across capital, risk, and investor profile.
+                        Compare <strong class="font-bold text-slate-900">SIP vs Lumpsum</strong> mutual fund investments across minimum investment amount, rupee cost averaging, market timing risk, and ideal investor profile—or use our <a href="gst-calculator.html" class="text-brand-600 font-semibold underline hover:text-brand-700">GST Calculator</a> for quick tax and billing calculations.
                     </p>
-                </div>
-        
+                </header>
+            
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse">
+                        <caption class="sr-only">SIP vs Lumpsum Mutual Fund Investment Comparison Table</caption>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700 text-xs uppercase font-bold tracking-wider">
-                                <th class="p-3 rounded-l-xl">Parameter</th>
-                                <th class="p-3">SIP (Systematic Investment Plan)</th>
-                                <th class="p-3 rounded-r-xl">Lumpsum Investment</th>
+                                <th scope="col" class="p-3 rounded-l-xl">Comparison Factor</th>
+                                <th scope="col" class="p-3">SIP (Systematic Investment Plan)</th>
+                                <th scope="col" class="p-3 rounded-r-xl">Lumpsum Investment (One-Time)</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200 text-sm font-medium text-slate-700">
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Capital Requirement</td>
-                                <td class="p-3">Low (Starts at ₹500/month)</td>
-                                <td class="p-3">High (Large single capital required)</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Minimum Capital Required</th>
+                                <td class="p-3">Low (Starts from ₹500 per month)</td>
+                                <td class="p-3">High (Requires a large one-time sum, e.g., ₹5,000+)</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Market Timing Risk</td>
-                                <td class="p-3">Mitigated via Rupee Cost Averaging</td>
-                                <td class="p-3">High if invested at market peak</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Market Timing &amp; Volatility Risk</th>
+                                <td class="p-3">Low — mitigated automatically via Rupee Cost Averaging</td>
+                                <td class="p-3">High — returns suffer if invested at a market peak</td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
-                                <td class="p-3 font-semibold text-slate-900">Ideal For</td>
-                                <td class="p-3">Salaried professionals and regular savers</td>
-                                <td class="p-3">Investors with windfall gains or bonuses</td>
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Compounding Benefit</th>
+                                <td class="p-3">Progressive compounding on each monthly SIP installment</td>
+                                <td class="p-3">Full capital compounds from Day 1 during bull markets</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors duration-200 ease-out">
+                                <th scope="row" class="p-3 font-semibold text-slate-900">Best Suited For</th>
+                                <td class="p-3">Salaried individuals and regular monthly savers</td>
+                                <td class="p-3">Investors with annual bonuses, inheritance, or windfall gains</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
+
+
         
             <!-- Section: Benefits of Using SIP Calculator -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Benefits of Using SIP Calculator Pro</h2>
-                <p class="text-sm sm:text-base leading-relaxed text-slate-600">
-                    Our <strong class="font-bold text-slate-900">Free SIP Calculator</strong> provides instant calculations, advanced step-up projections, tax adjustments, and complete amortization schedules. It empowers you to compare equity mutual funds, debt funds, and hybrid allocations with 100% accuracy and lightning-fast speed.
-                </p>
+            <section itemscope itemtype="https://schema.org" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+                <header class="space-y-2">
+                    <h2 itemprop="name" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Important Assumptions, Mutual Fund SIP Taxation &amp; Limitations</h2>
+                    <p itemprop="description" class="text-sm sm:text-base leading-relaxed text-slate-600">
+                        This online SIP calculator projects estimated maturity corpus using constant periodic compounding and downloadable year-by-year amortization schedules. Before investing, review standard mutual fund market risks, fund charges, and Indian capital gains tax regulations issued by the <a href="https://sebi.gov.in" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">Securities and Exchange Board of India (SEBI)</a>, the <a href="https://amfiindia.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">Association of Mutual Funds in India (AMFI)</a>, and the <a href="https://incometaxindia.gov.in" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold underline hover:text-brand-700">Income Tax Department of India</a>.
+                    </p>
+                </header>
+            
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Market Volatility &amp; CAGR Assumptions</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            Mutual fund investments are subject to market risks, and actual returns fluctuate with daily Net Asset Value (NAV) movements rather than compounding at a fixed guaranteed rate every month.
+                        </p>
+                    </div>
+            
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Taxation on Mutual Fund SIP Gains (LTCG &amp; STCG)</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            Projected SIP maturity figures are pre-tax. For Indian equity mutual funds, each SIP installment is taxed separately on a First-In, First-Out (FIFO) basis: Long-Term Capital Gains (LTCG above ₹1.25 Lakh/year after 12 months) are taxed at 12.5%, while Short-Term Capital Gains (STCG) are taxed at 20%.
+                        </p>
+                    </div>
+            
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Step-Up SIP, Expense Ratio &amp; Exit Load</h3>
+                        <p class="text-xs leading-relaxed text-slate-600">
+                            Annual step-up increments apply at the start of each new 12-month cycle. Realized net returns may vary slightly based on your mutual fund scheme's Total Expense Ratio (TER), stamp duty (0.005%), and applicable exit loads.
+                        </p>
+                    </div>
+                </div>
             </section>
+
+
         
+            <!-- Section: Frequently Asked Questions -->
             <!-- Section: Frequently Asked Questions -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -922,151 +1009,213 @@
                         <h2 id="faq-heading" class="mt-1.5 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Frequently Asked Questions</h2>
                         <p class="mt-2 text-sm sm:text-base text-slate-600">Clear answers about how Calculator Pro processes your inputs and formulas.</p>
                     </div>
-        
+            
                     <div class="space-y-3 sm:space-y-4" id="faq-accordion">
-        
+            
                         <!-- FAQ 1 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is a SIP Calculator and how accurate is it?
+                                    How accurate is this SIP calculator compared to actual mutual fund returns?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        A SIP calculator estimates future maturity value based on expected rate of return and compounding formula. While actual mutual fund returns vary based on market conditions, the calculator provides highly accurate math models for financial planning.
+                                        This SIP calculator produces mathematically accurate projections based on a constant monthly compounding rate derived from your entered CAGR. Actual mutual fund returns differ because market NAVs fluctuate daily instead of growing at a fixed rate every month. Use the tool as a reliable planning benchmark for estimating future maturity value rather than a guaranteed payout figure.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 2 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How much monthly SIP is needed for ₹1 Crore corpus?
+                                    What formula does Calculator Pro use to calculate SIP maturity and step-up growth?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Assuming a 12% annual rate of return:
+                                        Calculator Pro uses the beginning-of-month compounding formula FV = P × [((1 + i)^n − 1) / i] × (1 + i), where i equals your annual return rate divided by 12 and n is total monthly installments. Each month compounds as (balance + deposit) × (1 + i), and when Step-Up SIP is enabled, P increases by your chosen percentage after every 12 months.
                                     </p>
-                                    <ul class="list-disc pl-5 mt-2 space-y-1">
-                                        <li><strong>10 Years:</strong> ~₹43,000 / month</li>
-                                        <li><strong>15 Years:</strong> ~₹20,017 / month</li>
-                                        <li><strong>20 Years:</strong> ~₹10,010 / month</li>
-                                    </ul>
-                                    <p></p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 3 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is Step-Up SIP and why should I use it?
+                                    How much monthly SIP is needed for ₹1 Crore (and how does Step-Up change it)?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Step-Up SIP allows you to raise your monthly investment annually by a fixed percentage (e.g. 10%). This aligns investments with salary hikes and significantly speeds up wealth accumulation.
+                                        At an assumed 12% annual return using a fixed regular SIP, reaching a ₹1 Crore corpus requires roughly ₹43,000 per month for 10 years, ₹20,017 per month for 15 years, or ₹10,010 per month for 20 years. Adding an annual Step-Up percentage lets you start with a lower monthly contribution while still reaching the same target corpus over your tenure.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 4 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Can I pause or stop my SIP anytime?
+                                    How does the Step-Up SIP calculator model annual salary increments?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Yes, open-ended mutual fund SIPs offer full flexibility. You can pause, modify the amount, or stop contributions anytime without penalty fees.
+                                        Inside Advanced Options, the Annual Step-Up SIP setting lets you increase your monthly installment by 0% to 25% at the start of every new 12-month cycle. For example, a ₹10,000 monthly SIP with a 10% step-up becomes ₹11,000 in Year 2 and ₹12,100 in Year 3, aligning contributions with annual salary hikes and accelerating compounding.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 5 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Is SIP better than Lumpsum investment?
+                                    What is the difference between nominal maturity value and inflation-adjusted value?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        SIP reduces market volatility risk via rupee cost averaging and suits regular income earners. Lumpsum is ideal if you have a cash windfall and market valuations are favorable.
+                                        Nominal maturity value is the total future amount before accounting for rising living costs, while inflation-adjusted value shows that corpus in today’s purchasing power. When you set an expected inflation rate above 0%, the calculator divides the nominal maturity amount by (1 + inflation)^years so you can judge whether your goal keeps pace with future expenses.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 6 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    What is expected rate of return for equity SIP in India?
+                                    Is SIP better than lumpsum investing for volatile markets?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Historically, diversified equity mutual funds in India have generated compound annual growth rates (CAGR) between 12% to 15% over 10+ year periods.
+                                        SIP is generally better suited for volatile markets and regular income earners because rupee cost averaging buys more units when NAV prices fall and fewer when markets peak. Lumpsum investing works better when you hold a large one-time windfall and invest during favorable valuations, letting the full principal compound from day one.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 7 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    How does inflation affect my SIP returns?
+                                    What expected rate of return (CAGR) should I use in the calculator?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Inflation erodes purchasing power. A maturity amount calculated without inflation shows nominal wealth. Enabling the inflation rate setting shows the true purchasing power value of your maturity corpus in present-day terms.
+                                        The calculator accepts expected annual returns from 1% to 30%, with 12% as the default benchmark for diversified equity mutual funds in India over 10+ year horizons. For conservative planning, you can test 8% to 10% CAGR, or compare multiple scenarios to see how small return changes affect your long-term wealth corpus.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
                         <!-- FAQ 8 -->
                         <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
                             <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
                                 <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
-                                    Are SIP returns tax-free in India?
+                                    Does this SIP calculator include expense ratio, stamp duty, or exit load?
                                 </span>
                                 <span class="icon-chevron-down w-4 h-4"></span>
                             </button>
                             <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
                                 <div class="overflow-hidden">
                                     <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-                                        Equity mutual fund gains above ₹1.25 Lakh per financial year are taxed as Long-Term Capital Gains (LTCG) at 12.5% without indexation benefits. Short-term gains held under 1 year are taxed at 20%.
+                                        No, the projected figures are gross pre-tax estimates that do not separately deduct Total Expense Ratio (TER), stamp duty (0.005%), or applicable exit loads. To account for fund charges when comparing direct versus regular plans, simply enter a slightly lower expected annual return rate in the Expected Rate of Return field.
                                     </p>
                                 </div>
                             </div>
                         </div>
-        
+            
+                        <!-- FAQ 9 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    How are SIP returns taxed in India when I redeem in installments?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Mutual fund SIP redemptions are taxed on a First-In, First-Out (FIFO) basis, meaning each monthly installment has its own holding period. For equity mutual funds in India, gains on units held over 12 months qualify as Long-Term Capital Gains (taxed at 12.5% above ₹1.25 Lakh per financial year), while units held under 12 months attract 20% Short-Term Capital Gains tax.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 10 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    Can I pause, modify, or stop a SIP without affecting past compounding?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Yes, open-ended mutual fund SIPs let you pause, modify, or stop future installments anytime without penalty fees. Stopping new contributions only halts upcoming purchases; units already allotted remain invested in the fund and continue compounding with market movements until you choose to redeem them.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 11 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    What do the Year-by-Year Growth Schedule and CSV export show?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Clicking View Year-by-Year Growth Schedule opens a table showing your Year number, Yearly Deposit, cumulative Total Invested amount, and Total Wealth for each year of your tenure. You can click Export CSV to download these exact nominal yearly figures for spreadsheet tracking, budgeting, or financial review.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- FAQ 12 -->
+                        <div class="group border border-slate-200 rounded-xl bg-slate-50/60 transition-colors duration-200 ease-out hover:border-brand-500">
+                            <button type="button" aria-expanded="false" class="faq-btn flex items-center justify-between w-full px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none">
+                                <span class="text-sm sm:text-base font-semibold text-slate-900 transition-colors duration-200 ease-out group-hover:text-brand-600">
+                                    What happens if I switch to Goal-Based mode with inflation enabled?
+                                </span>
+                                <span class="icon-chevron-down w-4 h-4"></span>
+                            </button>
+                            <div class="faq-panel grid grid-rows-[0fr] transition-all duration-200 ease-out">
+                                <div class="overflow-hidden">
+                                    <p class="px-5 pb-4 sm:px-6 sm:pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
+                                        Goal-Based mode reverse-calculates the required monthly SIP to reach your entered target wealth corpus (defaulting to ₹1 Crore) assuming a regular fixed contribution over your chosen tenure. If you also enter an inflation rate, the summary displays the inflation-adjusted purchasing power of that target corpus alongside your total invested amount and wealth gain.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+            
                     </div>
                 </div>
             </section>
@@ -1116,19 +1265,19 @@
     </main>
 
     <!-- Multi-Column Footer (LOCKED) -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
     
                 <!-- Brand Column -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 text-white font-bold text-lg">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+                        <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white text-sm">
                             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span>Calculator<span class="text-indigo-400">-Pro</span></span>
+                        <span>Calculator<span class="text-brand-300">-Pro</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Calculator Pro provides free, fast, and clinically accurate online tools for health, financial,
@@ -1140,10 +1289,10 @@
                 <div>
                     <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
                     <ul class="mt-3 space-y-2 text-sm">
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
-                        <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
+                        <li><a href="emi-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Unit Converter</a></li>
+                        <li><a href="cgpa-to-percentage-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Length Converter</a></li>
+                        <li><a href="ratio-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Weight Converter</a></li>
+                        <li><a href="gst-calculator.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Temperature Converter</a></li>
                         <li><a href="unit-converter.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Volume &amp; Area Converter</a></li>
                     </ul>
                 </div>
