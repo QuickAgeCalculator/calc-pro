@@ -9,20 +9,20 @@
     <meta name="description" content="Contact Calculator Pro. Send feedback, report a bug, suggest a new calculator, or ask a question. We usually reply within 1–2 business days.">
     <meta name="robots" content="index, follow">
 
+    <!-- Favicon (Browser Tab Icon) -->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Contact Us | Calculator Pro – Get in Touch">
     <meta property="og:description" content="Contact Calculator Pro. Send feedback, report a bug, suggest a new calculator, or ask a question.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://yourdomain.com/contact">
 
-    <!-- Fonts and Icons -->
-    
-    
-
-    <!-- Tailwind CSS CDN -->
-    
-    <!-- Custom Styles -->
-    
 
     <link rel="stylesheet" href="./css/styles.min.css">
 
@@ -619,7 +619,7 @@
                   'Content-Type': 'application/json',
                   'Accept': 'application/json'
                 },
-                body: JSON.stringify(object)
+                body: JSON.stringify(object)   // ← yahan change karo
               });
               
               const result = await response.json();

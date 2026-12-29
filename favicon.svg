@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><defs>
+    <linearGradient id="leftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--left-start, #0099C6)"></stop>
+      <stop offset="100%" stop-color="var(--left-end, #006C91)"></stop>
+    </linearGradient>
+
+    <linearGradient id="rightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--right-start, #F59E0B)"></stop>
+      <stop offset="100%" stop-color="var(--right-end, #D97706)"></stop>
+    </linearGradient>
+
+    <style>
+      /* Default (Light Mode) */
+      :root {
+        --left-start: #0099C6;
+        --left-end: #006C91;
+        --right-start: #F59E0B;
+        --right-end: #D97706;
+      }
+
+      /* Dark Mode होने पर ब्राइट और वाइब्रेंट रंग */
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --left-start: #19C6F7;
+          --left-end: #0092BD;
+          --right-start: #FFC125;
+          --right-end: #F59611;
+        }
+      }
+    </style>
+  </defs><g fill="url(#leftGrad)">
+    <!-- टॉप-लेफ्ट बाहरी बॉर्डर -->
+    <path d="M 47.5 1 L 1 47.5 L 16 47.5 L 47.5 16 Z"></path>
+    <!-- बॉटम-लेफ्ट बाहरी बॉर्डर -->
+    <path d="M 1 52.5 L 47.5 99 L 47.5 84 L 16 52.5 Z"></path>
+    <!-- अंदरूनी बायां डायमंड (मोटे 'I' कटआउट के साथ) -->
+    <path d="M 50 22 L 22 50 L 50 78 L 50 61.5 L 33.5 61.5 L 36 54.5 L 47.5 54.5 L 47.5 45.5 L 33.5 45.5 L 36 38.5 L 50 38.5 Z"></path>
+  </g><g fill="url(#rightGrad)">
+    <!-- टॉप-राइट बाहरी बॉर्डर -->
+    <path d="M 52.5 1 L 99 47.5 L 84 47.5 L 52.5 16 Z"></path>
+    <!-- बॉटम-राइट बाहरी बॉर्डर -->
+    <path d="M 99 52.5 L 52.5 99 L 52.5 84 L 84 52.5 Z"></path>
+    <!-- अंदरूनी दायां डायमंड (मोटे 'I' कटआउट के साथ) -->
+    <path d="M 50 22 L 50 38.5 L 66.5 38.5 L 64 45.5 L 52.5 45.5 L 52.5 54.5 L 66.5 54.5 L 64 61.5 L 50 61.5 L 50 78 L 78 50 Z"></path>
+  </g></svg>

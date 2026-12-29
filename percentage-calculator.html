@@ -14,6 +14,7 @@
     <meta name="keywords" content="percentage calculator, percent calculator, percentage calculator online, free percentage calculator, calculate percentage, percentage formula calculator, percentage increase calculator, percentage decrease calculator, percentage change calculator, percentage difference calculator, percentage of a number calculator, what percent of a number, percent increase, percent decrease, percentage discount calculator, percentage calculator for math">
     <meta name="author" content="Calculator Pro">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://calculatorpro.com/percentage-calculator">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -34,115 +35,132 @@
         <link rel="stylesheet" href="./css/styles.min.css">
     </noscript>
 
+    <!-- JSON-LD Structured Data for FAQ Schema -->
     <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
         {
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What is the difference between percentage change and percentage difference?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Percentage change measures directional growth or drop from an original baseline over time using ((New − Old) ÷ Old) × 100. Percentage difference compares two independent peer numbers relative to their average using (|A − B| ÷ ((A + B) ÷ 2)) × 100. Use Mode 6 when tracking a before-and-after value, and Mode 5 when neither figure is the starting point."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you reverse a percentage to find the original price?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "To reverse a percentage and find the original pre-discount or pre-tax price, divide the final value by 1 ± (Rate ÷ 100). Use minus after a discount and plus after a tax or markup. For example, if an item costs $80 after a 20% discount, the original price is 80 ÷ 0.80 = $100. If a bill is ₹118 with 18% GST included, the base price is 118 ÷ 1.18 = ₹100."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Why doesn't a 20% increase followed by a 20% decrease return to the original value?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sequential percentage shifts do not cancel out because the second rate applies to the updated total, not the original amount. For example, increasing $100 by 20% gives $120. Decreasing $120 by 20% subtracts $24, leaving $96—a net −4% change overall."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you calculate percentage increase or decrease with negative numbers?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "When the starting value is negative, divide the difference by the absolute value of the original baseline: ((New − Old) ÷ |Old|) × 100. Using the absolute value ensures the sign reflects true direction. For instance, moving from −50 to −25 is a 50% improvement, not a decline."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What happens if you enter 0 as the baseline value in a percentage calculation?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Percentage change and part-to-whole ratios cannot use zero as the denominator because division by zero is mathematically undefined. When a zero baseline is entered in Mode 2, Mode 3, Mode 4, or Mode 6, the calculator stops the equation rather than returning an infinite or misleading percentage."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you calculate exam marks percentage in this calculator?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Select Mode 2 ('X is what % of Y'), enter your obtained marks as Part Value (X), and enter the maximum total marks as Total Whole (Y). For example, scoring 45 out of 60 calculates (45 ÷ 60) × 100 = 75.00%. You can use this same method for tests out of 80, 100, or 500."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you calculate a discount and final sale price?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Select Mode 7 (Discount Calculator), enter the original price in the first field, and enter the discount percentage in the second field. The tool uses Original Price − ((Discount % ÷ 100) × Original Price) to show both your savings and final price—for example, 15% off ₹2,000 saves ₹300, leaving ₹1,700 before any applicable GST."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you calculate 20% (or any rate) of a number quickly?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Multiply the number by the percentage expressed as a decimal, or use Mode 1 ('X% of Y'). To find 20% of 500, calculate 500 × 0.20 = 100. For decimal rates like 12.5% of 400, multiply 400 × 0.125 = 50."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How do you convert a decimal to a percentage and back?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "To convert a decimal to a percentage, multiply by 100 and add the '%' sign (for example, 0.25 × 100 = 25%). To convert a percentage back to a decimal, divide by 100 by moving the decimal point two places left (25% ÷ 100 = 0.25)."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How accurate is the calculator with decimals and rounding?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The calculator accepts full decimal inputs (step='any') and performs intermediate math with JavaScript IEEE 754 floating-point precision before rounding outputs for display. Mode 1 shows up to 6 decimal places, while percentage rates and discount totals are cleanly formatted to 2 decimal places."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can you use this percentage calculator for tips, taxes, and budgets?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Use Mode 1 ('X% of Y') to calculate a restaurant tip, sales tax, GST amount, or budget allocation from a total bill. For example, finding a 10% tip on a ₹1,500 bill gives ₹150. Add that amount to the subtotal for your final bill, or divide by the number of diners to split it evenly."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Is the Percentage Calculator free and usable on mobile browsers?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Calculator Pro provides this percentage calculator completely free with no registration required, and it works directly in your browser on mobile phones, tablets, and desktop devices. All calculations run locally in your browser without sending your entered numbers to an external server."
-                  }
-                }
-              ]
+          "@type": "WebApplication",
+          "name": "Percentage Calculator",
+          "url": "https://calculatorpro.com/percentage-calculator",
+          "description": "Free online percentage calculator to find percentage, percentage increase/decrease, of a number & more. Fast, accurate & easy-to-use math tool by Calculator Pro.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between percentage change and percentage difference?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Percentage change measures directional growth or drop from an original baseline over time using ((New − Old) ÷ Old) × 100. Percentage difference compares two independent peer numbers relative to their average using (|A − B| ÷ ((A + B) ÷ 2)) × 100. Use Mode 6 when tracking a before-and-after value, and Mode 5 when neither figure is the starting point."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you reverse a percentage to find the original price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To reverse a percentage and find the original pre-discount or pre-tax price, divide the final value by 1 ± (Rate ÷ 100). Use minus after a discount and plus after a tax or markup. For example, if an item costs $80 after a 20% discount, the original price is 80 ÷ 0.80 = $100. If a bill is ₹118 with 18% GST included, the base price is 118 ÷ 1.18 = ₹100."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why doesn't a 20% increase followed by a 20% decrease return to the original value?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sequential percentage shifts do not cancel out because the second rate applies to the updated total, not the original amount. For example, increasing $100 by 20% gives $120. Decreasing $120 by 20% subtracts $24, leaving $96—a net −4% change overall."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you calculate percentage increase or decrease with negative numbers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When the starting value is negative, divide the difference by the absolute value of the original baseline: ((New − Old) ÷ |Old|) × 100. Using the absolute value ensures the sign reflects true direction. For instance, moving from −50 to −25 is a 50% improvement, not a decline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if you enter 0 as the baseline value in a percentage calculation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Percentage change and part-to-whole ratios cannot use zero as the denominator because division by zero is mathematically undefined. When a zero baseline is entered in Mode 2, Mode 3, Mode 4, or Mode 6, the calculator stops the equation rather than returning an infinite or misleading percentage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you calculate exam marks percentage in this calculator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Select Mode 2 ('X is what % of Y'), enter your obtained marks as Part Value (X), and enter the maximum total marks as Total Whole (Y). For example, scoring 45 out of 60 calculates (45 ÷ 60) × 100 = 75.00%. You can use this same method for tests out of 80, 100, or 500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you calculate a discount and final sale price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Select Mode 7 (Discount Calculator), enter the original price in the first field, and enter the discount percentage in the second field. The tool uses Original Price − ((Discount % ÷ 100) × Original Price) to show both your savings and final price—for example, 15% off ₹2,000 saves ₹300, leaving ₹1,700 before any applicable GST."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you calculate 20% (or any rate) of a number quickly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Multiply the number by the percentage expressed as a decimal, or use Mode 1 ('X% of Y'). To find 20% of 500, calculate 500 × 0.20 = 100. For decimal rates like 12.5% of 400, multiply 400 × 0.125 = 50."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you convert a decimal to a percentage and back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To convert a decimal to a percentage, multiply by 100 and add the '%' sign (for example, 0.25 × 100 = 25%). To convert a percentage back to a decimal, divide by 100 by moving the decimal point two places left (25% ÷ 100 = 0.25)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How accurate is the calculator with decimals and rounding?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculator accepts full decimal inputs (step='any') and performs intermediate math with JavaScript IEEE 754 floating-point precision before rounding outputs for display. Mode 1 shows up to 6 decimal places, while percentage rates and discount totals are cleanly formatted to 2 decimal places."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you use this percentage calculator for tips, taxes, and budgets?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Use Mode 1 ('X% of Y') to calculate a restaurant tip, sales tax, GST amount, or budget allocation from a total bill. For example, finding a 10% tip on a ₹1,500 bill gives ₹150. Add that amount to the subtotal for your final bill, or divide by the number of diners to split it evenly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the Percentage Calculator free and usable on mobile browsers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Calculator Pro provides this percentage calculator completely free with no registration required, and it works directly in your browser on mobile phones, tablets, and desktop devices. All calculations run locally in your browser without sending your entered numbers to an external server."
+              }
             }
-    </script>
-    
+          ]
+        }
+      ]
+    }
+    </script>    
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
-
-    
+   
     <!-- Site Branding & Navigation Header -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -530,8 +548,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
-                
+                </div>            
             </div>
         </section>
 
@@ -560,7 +577,6 @@
                     </div>
                 </div>
             </section>
-
             
             <!-- Section D: How to Use the Percentage Calculator -->
             <section id="how-to-use" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
@@ -598,8 +614,6 @@
                 </ol>
             </section>
 
-            
-            <!-- Section E: Types of Percentage Calculations You Can Do -->
             <!-- Section E: Types of Percentage Calculations You Can Do -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -679,8 +693,6 @@
                 </div>
             </section>
 
-            
-            <!-- Section F: Percentage Formulas Table -->
             <!-- Section F: Percentage Formulas Table -->
             <section id="formulas" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -751,8 +763,6 @@
                 </p>
             </section>
 
-            
-            <!-- Section G: Real-World Percentage Calculation Examples -->
             <!-- Section G: Real-World Percentage Calculation Examples -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -828,8 +838,6 @@
                 </div>
             </section>
 
-            
-            <!-- Section H: What Can You Use a Percentage Calculator For? -->
             <!-- Section H: What Can You Use a Percentage Calculator For? -->
             <section id="applications" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -882,8 +890,6 @@
                 </div>
             </section>
 
-            
-            <!-- Section I: Common Percentage Quick Reference -->
             <!-- Section I: Common Percentage Quick Reference -->
             <section id="common-calculations" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -929,8 +935,6 @@
                 </dl>
             </section>
 
-            
-            <!-- Section K: Why Use Our Percentage Calculator? -->
             <!-- Section K: Why Use Our Percentage Calculator? -->
             <section id="why-use-us" class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 space-y-6">
                 <header class="space-y-2">
@@ -971,8 +975,6 @@
                 </ul>
             </section>
 
-            
-            <!-- Section M: Where is Percentage Calculator Used? -->
             <!-- Section M: Percentage Calculation Rules, Rounding & Precision Tips -->
             <section id="where-used" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <header class="space-y-2">
@@ -1001,11 +1003,6 @@
                 </ul>
             </section>
 
-
-           
-
-            
-            <!-- Section I: Frequently Asked Questions (FAQ) -->
             <!-- Section I: Frequently Asked Questions (FAQ) -->
             <section id="faq" aria-labelledby="faq-heading" class="py-12 sm:py-16 lg:py-20 bg-white">
                 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1218,15 +1215,12 @@
                                     </p>
                                 </div>
                             </div>
-                        </div>
-            
+                        </div>            
                     </div>
                 </div>
-            </section>
-            
+            </section>            
         </div>
     </main>
-
     
     <!-- Section J: Related Calculators Grid -->
     <aside class="py-4 bg-white border-t border-slate-200">
@@ -1326,8 +1320,7 @@
                         <li><a href="contact-us.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Contact Us</a></li>
                         <li><a href="disclaimer.html" class="text-slate-400 transition-colors duration-200 ease-out hover:text-brand-300">Disclaimer</a></li>
                     </ul>
-                </div>
-    
+                </div>    
             </div>
     
             <!-- Bottom Copyright Bar -->
@@ -1337,10 +1330,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- Shared Navigation & FAQ Script (LOCKED) -->
-    
-    
 
     <!-- === EDITABLE: TOOL JAVASCRIPT === -->
     <script>
