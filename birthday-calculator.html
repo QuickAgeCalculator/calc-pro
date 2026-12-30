@@ -13,27 +13,30 @@
     <link rel="canonical" href="https://calculatorpro.com/birthday-calculator">
 
     <!-- Favicon (Browser Tab Icon) -->
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="MyWebSite" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="manifest" href="site.webmanifest" />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://calculatorpro.com/birthday-calculator">
     <meta property="og:title" content="Birthday Calculator - Calculate Age & Next Birthday Countdown | Calculator Pro">
-    <meta property="og:description" content="Free online Birthday Calculator to calculate your exact age in years, months, days, plus live birthday countdown, zodiac sign, and birthstone.">
-    <meta property="og:site_name" content="Calculator Pro">
-    <meta property="og:image" content="https://placehold.co/1200x630/2563eb/ffffff?text=Birthday+Calculator+Pro">
-
-    <!-- Twitter -->
+    <meta property="og:description" ccontent="Calculate your exact age, next birthday countdown, zodiac, and birth stats instantly.">
+    <meta property="og:image" content="https://quickagecalculator.github.io/calc-pro/">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://calculatorpro.com/birthday-calculator">
     <meta name="twitter:title" content="Birthday Calculator - Calculate Age & Next Birthday Countdown | Calculator Pro">
     <meta name="twitter:description" content="Calculate your exact age, next birthday countdown, zodiac, and birth stats instantly.">
-    <meta name="twitter:image" content="https://placehold.co/1200x630/2563eb/ffffff?text=Birthday+Calculator+Pro">
-      
+    <meta name="twitter:image" content="https://quickagecalculator.github.io/calc-pro/">
+    <meta name="twitter:image:alt" content="Calculator Pro">
+    
     <!-- Tailwind CSS v4 Browser Script -->
    
     <link rel="preload" href="./css/styles.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -1073,39 +1076,51 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900">
-                            <span class="icon icon-bolt text-amber-600 mr-1.5" aria-hidden="true"></span>Instant Live Countdown &amp; Insights
+                            <svg class="w-4 h-4 text-amber-600 mr-1.5 inline-block align-[-2px]" width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                                <path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S50.7 288 64 288H175.5L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.7-30-20.7H272.5L349.4 44.6z" />
+                            </svg>Instant Live Countdown &amp; Insights
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
                             Updates your next birthday countdown second by second alongside your zodiac sign, birthstone, and milestone dates without page reloads.
                         </p>
                     </div>
+
             
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900">
-                            <span class="icon icon-shield-halved text-emerald-600 mr-1.5" aria-hidden="true"></span>100% Free &amp; Browser-Private
+                            <svg class="w-4 h-4 text-emerald-600 mr-1.5 inline-block align-[-2px]" width="16" height="16" xmlns="http://w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true">
+                                <path d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8V444.8C394 378 431.1 230.1 432 141.4L256 66.8l0 0z" />
+                            </svg>100% Free &amp; Browser-Private
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
                             All calculations run locally on your device with zero sign-ups, zero fees, and no birth dates ever stored or sent to external servers.
                         </p>
                     </div>
+
             
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900">
-                            <span class="icon icon-calculator text-brand-600 mr-1.5" aria-hidden="true"></span>Gregorian &amp; Leap Year Precision
+                            <svg class="w-4 h-4 text-brand-600 mr-1.5 inline-block align-[-2px]" width="16" height="16" xmlns="http://w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">
+                                <path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H64zM96 64H288c17.7 0 32 14.3 32 32v32c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V96c0-17.7 14.3-32 32-32zm32 160a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zM96 352a32 32 0 1 1 0-64 32 32 0 1 1 0 64zM64 416c0-17.7 14.3-32 32-32h96c17.7 0 32 14.3 32 32s-14.3 32-32 32H96c-17.7 0-32-14.3-32-32zM192 256a32 32 0 1 1 0-64 32 32 0 1 1 0 64zm32 64a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zm64-64a32 32 0 1 1 0-64 32 32 0 1 1 0 64zm32 64a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zM288 448a32 32 0 1 1 0-64 32 32 0 1 1 0 64z" />
+                            </svg>Gregorian &amp; Leap Year Precision
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
                             Accurately handles February 29 leap-year birthdays and varying 28-to-31-day calendar months for error-free age breakdowns.
                         </p>
                     </div>
+
             
                     <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
                         <h3 class="text-base font-bold text-slate-900">
-                            <span class="icon icon-mobile-screen-button text-brand-600 mr-1.5" aria-hidden="true"></span>Fast &amp; Mobile-Responsive
+                            <svg class="w-4 h-4 text-amber-600 mr-1.5 inline-block align-[-2px]" width="16" height="16" xmlns="http://w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">
+                                <path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM224 448a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM304 64H80V384H304V64z" />
+                            </svg>Fast &amp; Mobile-Responsive
                         </h3>
                         <p class="text-xs leading-relaxed text-slate-600">
                             Lightweight, distraction-free interface optimized for smooth touch interaction across smartphones, tablets, and desktop browsers.
                         </p>
                     </div>
+
                 </div>
             </section>
 
