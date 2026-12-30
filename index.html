@@ -19,18 +19,23 @@
     <meta name="apple-mobile-web-app-title" content="MyWebSite" />
     <link rel="manifest" href="site.webmanifest" />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://calculatorpro.com/">
+    <meta property="og:url" content="https://quickagecalculator.github.io/calc-pro/">
     <meta property="og:title" content="Free Online Calculators & Converters Tools | Calculator Pro">
-    <meta property="og:description" content="Use 100+ free online calculators & converters tools instantly. Percentage, age, BMI, currency, unit converters and more. No signup needed – Calculator Pro.">
-    <meta property="og:image" content="https://placehold.co/1200x630/2563eb/ffffff?text=Calculator+Pro">
-
-    <!-- Twitter Meta -->
+    <meta property="og:description" content="Use 100+ free online calculators & converters instantly. Percentage, age, BMI, currency, unit tools & more - Calculator Pro.">
+    <meta property="og:image" content="https://quickagecalculator.github.io/calc-pro/">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://quickagecalculator.github.io/calc-pro/">
     <meta name="twitter:title" content="Free Online Calculators & Converters Tools | Calculator Pro">
-    <meta name="twitter:description" content="Use 100+ free online calculators & converters tools instantly. Percentage, age, BMI, currency, unit converters and more. No signup needed – Calculator Pro.">
-
+    <meta name="twitter:description" content="Use 100+ free online calculators & converters instantly. Percentage, age, BMI, currency, unit tools & more - Calculator Pro.">
+    <meta name="twitter:image" content="https://quickagecalculator.github.io/calc-pro/">
+    <meta name="twitter:image:alt" content="Calculator Pro">
+    
     <!-- Tailwind CSS v4 CDN & @theme -->
     <link rel="preload" href="./css/styles.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
@@ -421,9 +426,12 @@
                     <div class="pt-4 flex flex-wrap gap-4 items-center">
                         <a href="#categories" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-lg shadow-indigo-200 transition-all duration-200 hover:shadow-indigo-300 transform hover:-translate-y-0.5 focus:ring-4 focus:ring-indigo-300">
                             Explore All Tools
-                            <span class="icon icon-arrow-down ml-2 text-sm"></span>
+                            <svg class="w-3.5 h-3.5 ml-2 shrink-0" width="14" height="14" xmlns="http://w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">
+                                <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z" />
+                            </svg>
                         </a>
                     </div>
+
                 </div>
 
                 <!-- Hero Right Column: Popular Tools Highlights -->
